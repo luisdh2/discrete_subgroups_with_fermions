@@ -15,15 +15,36 @@ Usage: python3 gen_spinor.py OUTDIR      -> OUTDIR/su{N}_W{i}{pm}.qasm, verified
 """
 import sys, os, numpy as np
 pi = np.pi; s2 = np.sqrt(2); I = 1j
-ANG = {'1+': (pi, pi/2, pi, pi/2, 0, 0, -pi), '1-': (pi, pi/2, pi, pi/2, 0, 0, pi),
-       '2+': (pi, pi/2, pi, pi/2, 0, 0, 2*pi), '2-': (pi, pi/2, pi, pi/2, 0, 0, 0),
-       '3+': (0, pi/2, pi, pi/2, 0, pi, -pi), '3-': (0, pi/2, pi, pi/2, 0, pi, pi),
-       '4+': (0, pi/2, pi, pi/2, 0, pi, 2*pi), '4-': (0, pi/2, pi, pi/2, 0, pi, 0)}
-WMAT = {'1+': [[I,0,0,-I],[0,-I,-I,0],[0,-1,1,0],[1,0,0,1]], '1-': [[-I,0,0,I],[0,I,I,0],[0,-1,1,0],[1,0,0,1]],
-        '2+': [[1,0,0,-1],[0,1,1,0],[0,-1,1,0],[1,0,0,1]],   '2-': [[-1,0,0,1],[0,-1,-1,0],[0,-1,1,0],[1,0,0,1]],
-        '3+': [[-I,0,-I,0],[0,I,0,I],[-1,0,1,0],[0,-1,0,1]], '3-': [[I,0,I,0],[0,-I,0,-I],[-1,0,1,0],[0,-1,0,1]],
-        '4+': [[1,0,1,0],[0,1,0,1],[-1,0,1,0],[0,-1,0,1]],   '4-': [[-1,0,-1,0],[0,-1,0,-1],[-1,0,1,0],[0,-1,0,1]]}
+ANG = {'1+': (pi, pi/2, pi, pi/2, 0, 0, -pi), '2+': (pi, pi/2, pi, pi/2, 0, 0, 2*pi),
+       '3+': (0, pi/2, pi, pi/2, 0, pi, -pi),  '4+': (0, pi/2, pi, pi/2, 0, pi, 2*pi)}
+# W_- := gamma0 W_+ gamma0 (same column rescaling M as W_+), so that W_-^dag gamma0 (i gamma^i - r) W_+ = 1 - r gamma0 exactly.
+# Its Euler angles are those of W_+ with theta2, theta4 -> -theta2, -theta4.
+for _k in '1234':
+    _a = ANG[_k + '+']; ANG[_k + '-'] = (_a[0], -_a[1], _a[2], -_a[3], _a[4], _a[5], _a[6])
+ANG = {k: ANG[k] for k in ('1+', '1-', '2+', '2-', '3+', '3-', '4+', '4-')}
+WMAT = {'1+': [[I,0,0,-I],[0,-I,-I,0],[0,-1,1,0],[1,0,0,1]], '2+': [[1,0,0,-1],[0,1,1,0],[0,-1,1,0],[1,0,0,1]],
+        '3+': [[-I,0,-I,0],[0,I,0,I],[-1,0,1,0],[0,-1,0,1]], '4+': [[1,0,1,0],[0,1,0,1],[-1,0,1,0],[0,-1,0,1]]}
 WMAT = {k: np.array(v, complex) / s2 for k, v in WMAT.items()}
+G0 = np.diag([1, 1, -1, -1]).astype(complex)
+for _k in '1234': WMAT[_k + '-'] = G0 @ WMAT[_k + '+'] @ G0
+GAMMA = {1: np.array([[0,0,0,1],[0,0,1,0],[0,-1,0,0],[-1,0,0,0]]), 2: np.array([[0,0,0,-I],[0,0,I,0],[0,I,0,0],[-I,0,0,0]]),
+         3: np.array([[0,0,1,0],[0,0,0,-1],[-1,0,0,0],[0,1,0,0]]), 4: np.array([[0,0,I,0],[0,0,0,I],[I,0,0,0],[0,I,0,0]])}
+def check_tables(r=0.37):
+    """Euler angles reproduce W exactly, and W_-^dag g0 (i g^i - r) W_+ = 1 - r g0 (the paper's diagonalized hopping)."""
+    E = lambda L, x: _expm(0.5j * L * x)
+    for k, (t1, t2, t3, t4, t5, t6, p7) in ANG.items():
+        W = E(L2, t6) @ E(L5, t5) @ E(L3, p7) @ E(L10, t4) @ E(L2, t3) @ E(L5, t2) @ E(L2, t1)
+        assert np.allclose(W, WMAT[k]), ('euler', k)
+    for i in range(1, 5):
+        B = WMAT[f'{i}-'].conj().T @ G0 @ (I * GAMMA[i] - r * np.eye(4)) @ WMAT[f'{i}+']
+        assert np.allclose(B, np.eye(4) - r * G0), ('hopping', i)
+from scipy.linalg import expm as _expm
+def _lam(a, b, z=False):
+    L = np.zeros((4, 4), complex)
+    if z: L[a, a], L[b, b] = 1, -1
+    else: L[a, b], L[b, a] = -I, I
+    return L
+L2, L5, L10, L3 = _lam(0, 1), _lam(0, 2), _lam(0, 3), _lam(0, 1, True)
 
 def ry(a, t):                       # Ry(a) = S H Rz(a) H Sdg  (time order: sdg, h, rz, h, s); a in {+-pi/4, +-pi/2, 0}
     if abs(a) < 1e-12: return []
@@ -97,6 +118,7 @@ def verify(key, N, qasm, trials=3, rng=np.random.default_rng(1)):
     return worst
 
 if __name__ == '__main__':
+    check_tables(); print('tables: Euler angles exact, hopping -> 1 - r gamma0 for i = 1..4')
     out = sys.argv[1]; os.makedirs(out, exist_ok=True)
     for N in (2, 3):
         for key in ANG:
