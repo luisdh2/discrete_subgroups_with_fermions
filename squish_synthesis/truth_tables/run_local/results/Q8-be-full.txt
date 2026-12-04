@@ -1,0 +1,5 @@
+pla/Q8-be-full.pla: exorcism best 2 cubes 4 lits (zero); all: [(2, 4, 'rand0'), (2, 4, 'rand1'), (2, 4, 'zero')]
+pla/Q8-be-full.pla: 2 cubes (optimal), 4 literals, 0s
+exor/Q8-be-full.pla: Q8-be-full-0,tcount_zx=12,tcount_in=14,qubits=5,cse=True,multi=anc,seed=None,deterministic={(True, 'anc'): 12, (True, 'direct'): 12, (False, 'anc'): 12, (False, 'direct'): 12},secs=1
+cand/Q8-be-full-sat.pla: Q8-be-full-1,tcount_zx=12,tcount_in=14,qubits=5,cse=True,multi=anc,seed=None,deterministic={(True, 'anc'): 12, (True, 'direct'): 12, (False, 'anc'): 12, (False, 'direct'): 12},secs=1
+BEST Q8-be-full T=12 from exor/Q8-be-full.pla

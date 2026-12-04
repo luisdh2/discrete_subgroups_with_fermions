@@ -1,0 +1,2 @@
+exor/S108-p5-full.pla: S108-p5-full-0,tcount_zx=645,tcount_in=1393,cse=True,multi=direct,seed=None,via=full_optimize,variants=28,deterministic_teleport={(True, 'direct'): 663, (True, 'anc'): 787, (False, 'direct'): 2096, (False, 'anc'): 2192},secs=8340
+BEST S108-p5-full T=645 from exor/S108-p5-full.pla

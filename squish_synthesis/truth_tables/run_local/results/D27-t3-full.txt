@@ -1,0 +1,6 @@
+pla/D27-t3-full.pla: exorcism best 4 cubes 10 lits (from:D27-t3-full.pla); all: [(4, 10, 'from:D27-t3-full.pla'), (10, 36, 'zero'), (16, 68, 'rand0'), (17, 63, 'rand1')]
+pla/D27-t3-full.pla: 4 cubes (optimal), 10 literals, 0s
+out/D27-t3-full.pla: D27-t3-full-0,tcount_zx=32,tcount_in=56,qubits=11,cse=True,multi=anc,seed=None,deterministic={(True, 'anc'): 32, (True, 'direct'): 32, (False, 'anc'): 40, (False, 'direct'): 40},secs=10
+exor/D27-t3-full.pla: D27-t3-full-1,tcount_zx=32,tcount_in=56,qubits=11,cse=True,multi=anc,seed=None,deterministic={(True, 'anc'): 32, (True, 'direct'): 32, (False, 'anc'): 40, (False, 'direct'): 40},secs=9
+cand/D27-t3-full-sat.pla: D27-t3-full-2,tcount_zx=32,tcount_in=56,qubits=11,cse=True,multi=anc,seed=None,deterministic={(True, 'anc'): 32, (True, 'direct'): 32, (False, 'anc'): 40, (False, 'direct'): 40},secs=8
+BEST D27-t3-full T=32 from out/D27-t3-full.pla

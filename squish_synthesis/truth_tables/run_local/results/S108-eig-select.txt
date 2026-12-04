@@ -1,0 +1,4 @@
+pla/S108-eig-select.pla: exorcism best 16 cubes 72 lits (zero); all: [(16, 72, 'zero'), (104, 592, 'rand0'), (109, 619, 'rand1')]
+pla/S108-eig-select.pla: no solution with K<=16 (None)
+exor/S108-eig-select.pla: S108-eig-select-0,tcount_zx=144,tcount_in=308,qubits=26,cse=True,multi=direct,seed=0,deterministic={(True, 'direct'): 150, (True, 'anc'): 160, (False, 'direct'): 362, (False, 'anc'): 375},secs=3187
+BEST S108-eig-select T=144 from exor/S108-eig-select.pla

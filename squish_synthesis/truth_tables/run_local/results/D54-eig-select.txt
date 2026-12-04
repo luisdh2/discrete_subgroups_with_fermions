@@ -1,0 +1,6 @@
+pla/D54-eig-select.pla: exorcism best 14 cubes 49 lits (from:D54-eig-select.pla); all: [(14, 49, 'from:D54-eig-select.pla'), (15, 78, 'zero'), (41, 192, 'rand1'), (44, 221, 'rand0')]
+pla/D54-eig-select.pla: 14 cubes (timeout), 50 literals, 2413s
+out/D54-eig-select.pla: D54-eig-select-0,tcount_zx=146,tcount_in=343,qubits=21,cse=True,multi=direct,seed=5,deterministic={(True, 'direct'): 167, (True, 'anc'): 184, (False, 'direct'): 274, (False, 'anc'): 310},secs=3037
+exor/D54-eig-select.pla: D54-eig-select-1,tcount_zx=121,tcount_in=273,qubits=20,cse=True,multi=direct,seed=3,deterministic={(True, 'direct'): 125, (True, 'anc'): 143, (False, 'direct'): 223, (False, 'anc'): 243},secs=1154
+cand/D54-eig-select-sat.pla: D54-eig-select-2,tcount_zx=85,tcount_in=210,qubits=19,cse=True,multi=direct,seed=None,deterministic={(True, 'direct'): 85, (True, 'anc'): 109, (False, 'direct'): 225, (False, 'anc'): 236},secs=959
+BEST D54-eig-select T=85 from cand/D54-eig-select-sat.pla

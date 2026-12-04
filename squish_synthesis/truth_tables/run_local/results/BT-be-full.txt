@@ -1,0 +1,5 @@
+pla/BT-be-full.pla: exorcism best 9 cubes 24 lits (zero); all: [(9, 24, 'zero'), (11, 32, 'rand1'), (13, 38, 'rand0')]
+pla/BT-be-full.pla: 9 cubes (optimal), 20 literals, 204s
+exor/BT-be-full.pla: BT-be-full-0,tcount_zx=61,tcount_in=133,qubits=13,cse=True,multi=direct,seed=8,deterministic={(True, 'direct'): 70, (True, 'anc'): 74, (False, 'direct'): 75, (False, 'anc'): 92},secs=82
+cand/BT-be-full-sat.pla: BT-be-full-1,tcount_zx=53,tcount_in=119,qubits=12,cse=True,multi=direct,seed=9,deterministic={(True, 'direct'): 55, (False, 'direct'): 60, (True, 'anc'): 63, (False, 'anc'): 80},secs=52
+BEST BT-be-full T=53 from cand/BT-be-full-sat.pla

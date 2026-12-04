@@ -1,0 +1,13 @@
+# from pla/BO-eig-select.pla: 7 cubes (optimal), 23 literals, 4s
+.i 6
+.o 3
+.type esop
+.p 7
+----01 111
+-0--01 101
+--00-1 101
+1-00-1 010
+01--01 010
+-01001 010
+---0-1 010
+.e

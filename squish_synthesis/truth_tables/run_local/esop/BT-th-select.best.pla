@@ -1,0 +1,13 @@
+# from pla/BT-th-select.pla: 7 cubes (optimal), 13 literals, 8s
+.i 5
+.o 3
+.type esop
+.p 7
+---00 101
+----- 101
+0--1- 001
+0---1 001
+-101- 001
+-1--1 001
+--0-1 001
+.e

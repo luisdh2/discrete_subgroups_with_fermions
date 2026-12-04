@@ -1,0 +1,6 @@
+pla/D54-t1-select.pla: exorcism best 4 cubes 13 lits (from:D54-t1-select.pla); all: [(4, 13, 'from:D54-t1-select.pla'), (10, 52, 'zero'), (25, 120, 'rand1'), (29, 148, 'rand0')]
+pla/D54-t1-select.pla: 4 cubes (optimal), 13 literals, 0s
+out/D54-t1-select.pla: D54-t1-select-0,tcount_zx=54,tcount_in=91,qubits=14,cse=True,multi=anc,seed=7,deterministic={(True, 'anc'): 55, (True, 'direct'): 55, (False, 'anc'): 62, (False, 'direct'): 62},secs=36
+exor/D54-t1-select.pla: D54-t1-select-1,tcount_zx=53,tcount_in=91,qubits=14,cse=True,multi=anc,seed=None,deterministic={(True, 'anc'): 53, (True, 'direct'): 53, (False, 'anc'): 58, (False, 'direct'): 58},secs=26
+cand/D54-t1-select-sat.pla: D54-t1-select-2,tcount_zx=52,tcount_in=91,qubits=14,cse=True,multi=direct,seed=7,deterministic={(True, 'anc'): 55, (True, 'direct'): 55, (False, 'anc'): 62, (False, 'direct'): 62},secs=24
+BEST D54-t1-select T=52 from cand/D54-t1-select-sat.pla

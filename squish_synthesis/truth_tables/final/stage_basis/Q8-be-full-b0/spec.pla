@@ -1,0 +1,14 @@
+# Q8 be; inputs p q r s0 s1 o; paper codes low 2 bits
+.i 3
+.o 2
+.type fr
+.p 8
+000 00
+001 00
+010 11
+011 00
+100 00
+101 00
+110 01
+111 10
+.e

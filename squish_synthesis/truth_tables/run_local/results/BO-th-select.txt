@@ -1,0 +1,5 @@
+pla/BO-th-select.pla: exorcism best 9 cubes 35 lits (zero); all: [(9, 35, 'zero'), (15, 61, 'rand0'), (16, 67, 'rand1')]
+pla/BO-th-select.pla: 9 cubes (optimal), 30 literals, 282s
+exor/BO-th-select.pla: BO-th-select-0,tcount_zx=73,tcount_in=154,qubits=15,cse=True,multi=direct,seed=5,deterministic={(True, 'direct'): 89, (True, 'anc'): 96, (False, 'direct'): 156, (False, 'anc'): 172},secs=156
+cand/BO-th-select-sat.pla: BO-th-select-1,tcount_zx=76,tcount_in=154,qubits=18,cse=True,multi=anc,seed=6,deterministic={(True, 'anc'): 80, (True, 'direct'): 87, (False, 'direct'): 132, (False, 'anc'): 144},secs=146
+BEST BO-th-select T=73 from exor/BO-th-select.pla

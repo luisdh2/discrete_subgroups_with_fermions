@@ -1,0 +1,14 @@
+# from pla/BO-be-select.pla: 8 cubes (optimal), 25 literals, 29s
+.i 6
+.o 3
+.type esop
+.p 8
+-0-1-1 111
+0----1 011
+--0--1 011
+-10-11 010
+--1001 010
+0--0-1 001
+-001-1 001
+-0--01 001
+.e

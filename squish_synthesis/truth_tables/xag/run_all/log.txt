@@ -1,0 +1,405 @@
+BO-be-full {'esop-cse': 20, 'esop-aig': 15, 'esop-exor': 17, 'zero-aig': 15, 'zero-exor': 17}
+BO-be-select {'esop-cse': 10, 'esop-aig': 9, 'esop-exor': 9, 'zero-aig': 11, 'zero-exor': 13}
+BO-eig-full {'esop-cse': 14, 'esop-aig': 18, 'esop-exor': 14, 'zero-aig': 18, 'zero-exor': 14}
+BO-eig-select {'esop-cse': 6, 'esop-aig': 12, 'esop-exor': 6, 'zero-aig': 12, 'zero-exor': 6}
+BO-th-full {'esop-cse': 19, 'esop-aig': 22, 'esop-exor': 17, 'zero-aig': 22, 'zero-exor': 17}
+BO-th-select {'esop-cse': 10, 'esop-aig': 17, 'esop-exor': 11, 'zero-aig': 17, 'zero-exor': 11}
+BT-be-full {'esop-cse': 7, 'esop-aig': 7, 'esop-exor': 8, 'zero-aig': 15, 'zero-exor': 7}
+BT-be-select {'esop-cse': 6, 'esop-aig': 9, 'esop-exor': 5, 'zero-aig': 5, 'zero-exor': 6}
+BT-eig-full {'esop-cse': 5, 'esop-aig': 5, 'esop-exor': 5, 'zero-aig': 5, 'zero-exor': 5}
+BT-eig-select {'esop-cse': 4, 'esop-aig': 4, 'esop-exor': 4, 'zero-aig': 3, 'zero-exor': 3}
+BT-th-full {'esop-cse': 6, 'esop-aig': 6, 'esop-exor': 6, 'zero-aig': 8, 'zero-exor': 8}
+BT-th-select {'esop-cse': 4, 'esop-aig': 5, 'esop-exor': 4, 'zero-aig': 4, 'zero-exor': 3}
+D27-eig-full {'esop-cse': 5, 'esop-aig': 5, 'esop-exor': 5, 'zero-aig': 8, 'zero-exor': 8}
+D27-p2-full {'esop-cse': 9, 'esop-aig': 10, 'esop-exor': 9, 'zero-aig': 16, 'zero-exor': 19}
+D27-p4-full {'esop-cse': 14, 'esop-aig': 16, 'esop-exor': 13, 'zero-aig': 21, 'zero-exor': 25}
+D27-p5-full {'esop-cse': 14, 'esop-aig': 11, 'esop-exor': 13, 'zero-aig': 28, 'zero-exor': 25}
+D27-t1-full {'esop-cse': 4, 'esop-aig': 4, 'esop-exor': 4, 'zero-aig': 8, 'zero-exor': 11}
+D27-t2-full {'esop-cse': 4, 'esop-aig': 4, 'esop-exor': 4, 'zero-aig': 8, 'zero-exor': 8}
+D27-t3-full {'esop-cse': 4, 'esop-aig': 4, 'esop-exor': 4, 'zero-aig': 8, 'zero-exor': 8}
+D54-eig-full {'esop-cse': 31, 'esop-aig': 25, 'esop-exor': 31, 'zero-aig': 17, 'zero-exor': 37}
+D54-eig-select {'esop-cse': 14, 'esop-aig': 17, 'esop-exor': 12, 'zero-aig': 13, 'zero-exor': 29}
+D54-p2-full {'esop-cse': 45, 'esop-aig': 43, 'esop-exor': 40, 'zero-aig': 43, 'zero-exor': 40}
+D54-p2-select {'esop-cse': 21, 'esop-aig': 35, 'esop-exor': 21, 'zero-aig': 28, 'zero-exor': 31}
+D54-p4-full {'esop-cse': 46, 'esop-aig': 47, 'esop-exor': 50, 'zero-aig': 47, 'zero-exor': 50}
+D54-p4-select {'esop-cse': 33, 'esop-aig': 31, 'esop-exor': 33, 'zero-aig': 31, 'zero-exor': 33}
+D54-p5-full {'esop-cse': 51, 'esop-aig': 54, 'esop-exor': 54, 'zero-aig': 54, 'zero-exor': 54}
+D54-p5-select {'esop-cse': 36, 'esop-aig': 33, 'esop-exor': 33, 'zero-aig': 33, 'zero-exor': 33}
+D54-t1-full {'esop-cse': 10, 'esop-aig': 9, 'esop-exor': 10, 'zero-aig': 16, 'zero-exor': 28}
+D54-t1-select {'esop-cse': 7, 'esop-aig': 6, 'esop-exor': 7, 'zero-aig': 11, 'zero-exor': 16}
+D54-t2-full {'esop-cse': 18, 'esop-aig': 20, 'esop-exor': 16, 'zero-aig': 19, 'zero-exor': 30}
+D54-t2-select {'esop-cse': 10, 'esop-aig': 17, 'esop-exor': 12, 'zero-aig': 15, 'zero-exor': 11}
+D54-t3-full {'esop-cse': 12, 'esop-aig': 10, 'esop-exor': 10, 'zero-aig': 16, 'zero-exor': 23}
+D54-t3-select {'esop-cse': 9, 'esop-aig': 9, 'esop-exor': 8, 'zero-aig': 15, 'zero-exor': 14}
+Q8-be-full {'esop-cse': 2, 'esop-aig': 2, 'esop-exor': 2, 'zero-aig': 2, 'zero-exor': 2}
+Q8-eig-full {'esop-cse': 2, 'esop-aig': 2, 'esop-exor': 2, 'zero-aig': 2, 'zero-exor': 2}
+Q8-th-full {'esop-cse': 2, 'esop-aig': 2, 'esop-exor': 2, 'zero-aig': 2, 'zero-exor': 2}
+S108-eig-full {'esop-cse': 51, 'esop-aig': 28, 'esop-exor': 56, 'zero-aig': 28, 'zero-exor': 56}
+S108-eig-select {'esop-cse': 21, 'esop-aig': 14, 'esop-exor': 21, 'zero-aig': 14, 'zero-exor': 21}
+S108-p2-select {'esop-cse': 52, 'esop-aig': 51, 'esop-exor': 55, 'zero-aig': 51, 'zero-exor': 55}
+S108-p4-select {'esop-cse': 56, 'esop-aig': 73, 'esop-exor': 51, 'zero-aig': 73, 'zero-exor': 51}
+S108-p5-select {'esop-cse': 49, 'esop-aig': 63, 'esop-exor': 52, 'zero-aig': 63, 'zero-exor': 52}
+S108-t1-select {'esop-cse': 41, 'esop-aig': 43, 'esop-exor': 47, 'zero-aig': 43, 'zero-exor': 47}
+S108-t2-select {'esop-cse': 44, 'esop-aig': 52, 'esop-exor': 47, 'zero-aig': 46, 'zero-exor': 47}
+S108-t3-select {'esop-cse': 49, 'esop-aig': 21, 'esop-exor': 48, 'zero-aig': 21, 'zero-exor': 48}
+S216-eig-select {'esop-cse': 36, 'esop-aig': 43, 'esop-exor': 33, 'zero-aig': 43, 'zero-exor': 33}
+S216-p5-select {'esop-cse': 95, 'esop-aig': 116, 'esop-exor': 96, 'zero-aig': 107, 'zero-exor': 96}
+S216-t1-select {'esop-cse': 63, 'esop-aig': 52, 'esop-exor': 59, 'zero-aig': 52, 'zero-exor': 59}
+S216-t2-select {'esop-cse': 54, 'esop-aig': 66, 'esop-exor': 55, 'zero-aig': 66, 'zero-exor': 55}
+S216-t3-select {'esop-cse': 75, 'esop-aig': 75, 'esop-exor': 69, 'zero-aig': 75, 'zero-exor': 69}
+cheap ('BO-be-select', 'esop-cse', 0) 80 0s
+cheap ('BO-be-full', 'esop-aig', 0) 120 0s
+cheap ('BO-be-full', 'esop-aig', 1) 103 0s
+cheap ('BO-be-full', 'esop-aig', 99) 97 0s
+cheap ('BO-be-select', 'esop-cse', 1) 73 0s
+cheap ('BO-be-select', 'esop-cse', 99) 74 0s
+cheap ('BO-be-select', 'esop-aig', 1) 67 0s
+cheap ('BO-be-select', 'esop-aig', 0) 72 0s
+cheap ('BO-be-select', 'esop-exor', 0) 72 0s
+cheap ('BO-be-select', 'esop-exor', 1) 65 0s
+cheap ('BO-be-select', 'esop-exor', 99) 65 0s
+cheap ('BO-eig-select', 'esop-cse', 0) 48 0s
+cheap ('BO-eig-full', 'esop-cse', 99) 94 0s
+cheap ('BO-eig-full', 'esop-cse', 1) 106 0s
+cheap ('BO-eig-select', 'esop-cse', 1) 47 0s
+cheap ('BO-eig-full', 'esop-cse', 0) 112 0s
+cheap ('BO-th-select', 'esop-cse', 0) 80 0s
+cheap ('BO-th-full', 'esop-exor', 0) 136 0s
+cheap ('BO-th-full', 'esop-exor', 1) 125 0s
+cheap ('BO-th-full', 'esop-exor', 99) 115 0s
+cheap ('BO-th-select', 'esop-cse', 1) 74 0s
+cheap ('BO-th-select', 'esop-exor', 0) 88 0s
+cheap ('BO-th-select', 'esop-exor', 1) 75 0s
+cheap ('BT-be-full', 'esop-cse', 99) 50 0s
+cheap ('BT-be-full', 'esop-cse', 1) 54 0s
+cheap ('BT-be-full', 'esop-cse', 0) 56 0s
+cheap ('BT-be-full', 'esop-aig', 0) 56 0s
+cheap ('BT-be-full', 'esop-aig', 1) 48 0s
+cheap ('BT-be-full', 'esop-exor', 0) 64 0s
+cheap ('BT-be-full', 'esop-exor', 1) 62 0s
+cheap ('BT-be-full', 'esop-exor', 99) 44 0s
+cheap ('BT-be-full', 'zero-exor', 1) 49 0s
+cheap ('BT-be-full', 'zero-exor', 0) 56 0s
+cheap ('BT-be-select', 'esop-cse', 1) 44 0s
+cheap ('BT-be-select', 'esop-cse', 99) 26 0s
+cheap ('BT-be-select', 'esop-exor', 0) 40 0s
+cheap ('BT-be-select', 'esop-cse', 0) 48 0s
+cheap ('BT-be-select', 'esop-exor', 1) 33 0s
+cheap ('BT-be-select', 'zero-aig', 0) 40 0s
+cheap ('BT-be-select', 'esop-exor', 99) 31 0s
+cheap ('BT-be-select', 'zero-aig', 1) 36 0s
+cheap ('BT-be-select', 'zero-exor', 1) 44 0s
+cheap ('BT-be-select', 'zero-exor', 0) 48 0s
+cheap ('BT-be-select', 'zero-exor', 99) 38 0s
+cheap ('BT-eig-full', 'esop-cse', 0) 40 0s
+cheap ('BT-eig-full', 'esop-cse', 1) 38 0s
+cheap ('BT-eig-full', 'esop-aig', 0) 40 0s
+cheap ('BT-eig-full', 'esop-exor', 0) 40 0s
+cheap ('BT-eig-full', 'esop-exor', 1) 38 0s
+cheap ('BT-eig-full', 'esop-aig', 1) 39 0s
+cheap ('BT-eig-select', 'esop-cse', 1) 23 0s
+cheap ('BT-eig-select', 'zero-aig', 0) 24 0s
+cheap ('BT-eig-select', 'esop-cse', 0) 32 0s
+cheap ('BT-eig-select', 'zero-exor', 0) 24 0s
+cheap ('BT-eig-select', 'zero-exor', 1) 23 0s
+cheap ('BT-th-full', 'esop-cse', 1) 43 0s
+cheap ('BT-th-full', 'esop-cse', 0) 48 0s
+cheap ('BT-eig-select', 'zero-aig', 1) 23 0s
+cheap ('BT-th-full', 'esop-aig', 0) 48 0s
+cheap ('BT-th-full', 'esop-aig', 1) 46 0s
+cheap ('BT-th-full', 'esop-exor', 0) 48 0s
+cheap ('BT-th-select', 'esop-cse', 0) 32 0s
+cheap ('BT-th-full', 'esop-exor', 1) 43 0s
+cheap ('BT-th-select', 'esop-cse', 1) 23 0s
+cheap ('BT-th-select', 'esop-exor', 0) 32 0s
+cheap ('BT-th-select', 'esop-exor', 1) 23 0s
+cheap ('BT-th-select', 'zero-aig', 1) 28 0s
+cheap ('BT-th-select', 'zero-exor', 1) 23 0s
+cheap ('BT-th-select', 'zero-aig', 0) 32 0s
+cheap ('BT-th-select', 'zero-exor', 0) 24 0s
+cheap ('D27-eig-full', 'esop-cse', 1) 36 0s
+cheap ('D27-eig-full', 'esop-cse', 0) 40 0s
+cheap ('D27-p2-full', 'esop-cse', 1) 70 0s
+cheap ('D27-p2-full', 'esop-cse', 99) 62 0s
+cheap ('D27-p2-full', 'esop-aig', 0) 80 0s
+cheap ('D27-p2-full', 'esop-cse', 0) 72 0s
+cheap ('D27-p2-full', 'esop-aig', 99) 71 0s
+cheap ('D27-p2-full', 'esop-aig', 1) 75 0s
+cheap ('D27-p2-full', 'esop-exor', 99) 65 0s
+cheap ('D27-p2-full', 'esop-exor', 0) 72 0s
+cheap ('D27-p2-full', 'esop-exor', 1) 71 0s
+cheap ('D27-p4-full', 'esop-cse', 99) 88 0s
+cheap ('D27-p4-full', 'esop-cse', 0) 112 0s
+cheap ('D27-p4-full', 'esop-cse', 1) 104 0s
+cheap ('D27-p4-full', 'esop-exor', 1) 101 0s
+cheap ('D27-p4-full', 'esop-exor', 0) 104 0s
+cheap ('D27-t1-full', 'esop-cse', 0) 32 0s
+cheap ('D27-p5-full', 'esop-aig', 0) 88 0s
+cheap ('D27-p4-full', 'esop-exor', 99) 94 0s
+cheap ('D27-t1-full', 'esop-exor', 1) 31 0s
+cheap ('D27-p5-full', 'esop-aig', 1) 77 0s
+cheap ('D27-t1-full', 'esop-cse', 1) 31 0s
+cheap ('D27-t1-full', 'esop-exor', 0) 32 0s
+cheap ('D27-t2-full', 'esop-cse', 1) 31 0s
+cheap ('D27-t2-full', 'esop-cse', 0) 32 0s
+cheap ('D27-t3-full', 'esop-cse', 1) 31 0s
+cheap ('D27-t3-full', 'esop-aig', 0) 32 0s
+cheap ('D27-t3-full', 'esop-aig', 1) 31 0s
+cheap ('D27-t3-full', 'esop-cse', 0) 32 0s
+cheap ('D54-eig-select', 'esop-exor', 1) 86 0s
+cheap ('D54-eig-select', 'esop-exor', 0) 96 0s
+cheap ('D54-eig-full', 'zero-aig', 0) 136 0s
+cheap ('D54-eig-select', 'esop-exor', 99) 76 0s
+cheap ('D54-eig-full', 'zero-aig', 1) 134 0s
+cheap ('D54-eig-select', 'zero-aig', 0) 104 0s
+cheap ('D54-eig-select', 'zero-aig', 1) 102 0s
+cheap ('D54-p2-select', 'esop-cse', 0) 168 0s
+cheap ('D54-p2-select', 'esop-cse', 1) 164 0s
+cheap ('D54-p2-full', 'esop-exor', 1) 300 0s
+cheap ('D54-p2-full', 'esop-exor', 99) 267 0s
+cheap ('D54-p2-select', 'esop-exor', 0) 168 0s
+cheap ('D54-p2-select', 'esop-cse', 99) 165 0s
+cheap ('D54-p2-select', 'esop-exor', 1) 164 0s
+cheap ('D54-p2-full', 'esop-exor', 0) 320 0s
+cheap ('D54-p2-select', 'esop-exor', 99) 169 0s
+cheap ('D54-p4-full', 'esop-cse', 99) 337 0s
+cheap ('D54-p4-full', 'esop-cse', 1) 354 0s
+cheap ('D54-p4-full', 'esop-aig', 0) 376 0s
+cheap ('D54-p4-full', 'esop-cse', 0) 368 0s
+cheap ('D54-p4-select', 'esop-aig', 1) 244 0s
+cheap ('D54-p4-select', 'esop-aig', 0) 248 0s
+cheap ('D54-p5-full', 'esop-cse', 99) 351 0s
+cheap ('D54-p4-full', 'esop-aig', 1) 372 0s
+cheap ('D54-p5-full', 'esop-cse', 0) 408 0s
+cheap ('D54-p5-select', 'esop-aig', 0) 264 0s
+cheap ('D54-p5-select', 'esop-aig', 1) 261 0s
+cheap ('D54-p5-full', 'esop-cse', 1) 383 0s
+cheap ('D54-t1-full', 'esop-cse', 0) 80 0s
+cheap ('D54-p5-select', 'esop-exor', 99) 243 0s
+cheap ('D54-t1-full', 'esop-cse', 1) 73 0s
+cheap ('D54-t1-full', 'esop-aig', 0) 72 0s
+cheap ('D54-t1-full', 'esop-aig', 1) 70 0s
+cheap ('D54-p5-select', 'esop-exor', 0) 264 0s
+cheap ('D54-p5-select', 'esop-exor', 1) 262 0s
+cheap ('D54-t1-select', 'esop-cse', 0) 56 0s
+cheap ('D54-t1-full', 'esop-exor', 0) 80 0s
+cheap ('D54-t1-full', 'esop-exor', 1) 73 0s
+cheap ('D54-t1-select', 'esop-cse', 1) 52 0s
+cheap ('D54-t1-select', 'esop-aig', 1) 47 0s
+cheap ('D54-t1-select', 'esop-aig', 0) 48 0s
+cheap ('D54-t1-select', 'esop-exor', 0) 56 0s
+cheap ('D54-t1-select', 'esop-exor', 1) 52 0s
+cheap ('D54-t2-select', 'esop-cse', 0) 80 0s
+cheap ('D54-t2-select', 'esop-cse', 1) 78 0s
+cheap ('D54-t2-full', 'esop-exor', 1) 119 0s
+cheap ('D54-t2-full', 'esop-exor', 0) 128 0s
+cheap ('D54-t2-select', 'zero-exor', 1) 83 0s
+cheap ('D54-t2-select', 'zero-exor', 0) 88 0s
+cheap ('D54-t3-full', 'esop-aig', 0) 80 0s
+cheap ('D54-t3-full', 'esop-aig', 1) 76 0s
+cheap ('D54-t3-full', 'esop-exor', 1) 76 0s
+cheap ('D54-t3-full', 'esop-exor', 0) 80 0s
+cheap ('D54-t3-select', 'esop-cse', 0) 72 0s
+cheap ('D54-t3-select', 'esop-cse', 1) 67 0s
+cheap ('D54-t3-select', 'esop-aig', 1) 70 0s
+cheap ('D54-t3-select', 'esop-aig', 0) 72 0s
+cheap ('D54-t3-select', 'esop-exor', 0) 64 0s
+cheap ('Q8-be-full', 'esop-cse', 0) 16 0s
+cheap ('Q8-be-full', 'esop-cse', 1) 12 0s
+cheap ('D54-t3-select', 'esop-exor', 1) 59 0s
+cheap ('Q8-eig-full', 'esop-cse', 1) 15 0s
+cheap ('Q8-eig-full', 'esop-cse', 0) 16 0s
+cheap ('Q8-th-full', 'esop-cse', 0) 16 0s
+cheap ('Q8-th-full', 'esop-cse', 1) 15 0s
+cheap ('Q8-th-full', 'esop-aig', 1) 15 0s
+cheap ('Q8-th-full', 'esop-aig', 0) 16 0s
+cheap ('S108-eig-select', 'esop-aig', 1) 108 0s
+cheap ('S108-eig-select', 'esop-aig', 0) 112 0s
+cheap ('S108-eig-full', 'esop-aig', 1) 215 0s
+cheap ('S108-eig-full', 'esop-aig', 0) 224 0s
+cheap ('S108-p2-select', 'esop-cse', 99) 405 0s
+cheap ('S108-p2-select', 'esop-cse', 0) 416 0s
+cheap ('S108-p2-select', 'esop-aig', 0) 408 0s
+cheap ('S108-p2-select', 'esop-cse', 1) 412 0s
+cheap ('S108-p2-select', 'esop-aig', 1) 403 0s
+cheap ('S108-p4-select', 'esop-exor', 99) 375 0s
+cheap ('S108-p4-select', 'esop-exor', 0) 408 0s
+cheap ('S108-p4-select', 'esop-exor', 1) 393 0s
+cheap ('S108-p5-select', 'esop-cse', 99) 345 0s
+cheap ('S108-t1-select', 'esop-cse', 0) 328 0s
+cheap ('S108-p5-select', 'esop-cse', 0) 392 0s
+cheap ('S108-p5-select', 'esop-cse', 1) 379 0s
+cheap ('S108-t1-select', 'esop-cse', 99) 268 0s
+cheap ('S108-t1-select', 'esop-cse', 1) 306 0s
+cheap ('S108-t3-select', 'esop-aig', 0) 168 0s
+cheap ('S108-t3-select', 'esop-aig', 1) 166 0s
+cheap ('S108-t2-select', 'esop-cse', 99) 310 0s
+cheap ('S108-t2-select', 'esop-cse', 1) 326 0s
+cheap ('S216-eig-select', 'esop-exor', 1) 237 0s
+cheap ('S216-eig-select', 'esop-exor', 99) 211 0s
+cheap ('S216-eig-select', 'esop-exor', 0) 264 0s
+cheap ('S108-t2-select', 'esop-cse', 0) 352 0s
+cheap ('S216-p5-select', 'esop-cse', 99) 649 1s
+cheap ('S216-p5-select', 'esop-cse', 1) 728 1s
+cheap ('S216-p5-select', 'esop-cse', 0) 760 1s
+cheap ('S216-t1-select', 'esop-aig', 0) 416 0s
+cheap ('S216-p5-select', 'esop-exor', 0) 768 1s
+cheap ('S216-p5-select', 'esop-exor', 1) 730 1s
+cheap ('S216-p5-select', 'esop-exor', 99) 697 1s
+cheap ('S216-t1-select', 'esop-aig', 1) 413 0s
+cheap ('S216-t2-select', 'esop-cse', 1) 391 0s
+cheap ('S216-t2-select', 'esop-cse', 99) 353 0s
+cheap ('S216-t2-select', 'esop-cse', 0) 432 0s
+cheap ('S216-t2-select', 'esop-exor', 1) 403 0s
+cheap ('S216-t2-select', 'esop-exor', 99) 379 0s
+cheap ('S216-t2-select', 'esop-exor', 0) 440 0s
+cheap ('S216-t3-select', 'esop-exor', 99) 447 0s
+cheap ('S216-t3-select', 'esop-exor', 0) 552 0s
+cheap ('S216-t3-select', 'esop-exor', 1) 520 0s
+full ('BO-be-select', 'esop-exor', 1) 61 2s
+full ('BO-be-select', 'esop-exor', 99) 65 2s
+full ('BO-eig-full', 'esop-cse', 99) 93 4s
+full ('BO-be-full', 'esop-aig', 99) 97 6s
+full ('BO-eig-select', 'esop-cse', 1) 47 1s
+full ('BO-eig-select', 'esop-cse', 0) 48 1s
+full ('BO-eig-full', 'esop-cse', 1) 106 7s
+full ('BO-be-full', 'esop-aig', 1) 97 10s
+full ('BO-th-select', 'esop-cse', 1) 73 2s
+full ('BO-th-select', 'esop-exor', 1) 75 2s
+full ('BT-be-full', 'esop-exor', 99) 44 1s
+full ('BT-be-select', 'esop-cse', 99) 26 1s
+full ('BT-be-full', 'esop-aig', 1) 47 1s
+full ('BT-be-select', 'esop-exor', 99) 28 1s
+full ('BT-eig-full', 'esop-cse', 1) 36 0s
+full ('BT-eig-full', 'esop-exor', 1) 36 0s
+full ('BT-eig-select', 'esop-cse', 1) 23 0s
+full ('BT-eig-select', 'zero-exor', 1) 23 0s
+full ('BO-th-full', 'esop-exor', 99) 115 8s
+full ('BT-th-full', 'esop-exor', 1) 42 1s
+full ('BT-th-select', 'esop-cse', 1) 23 0s
+full ('BT-th-full', 'esop-cse', 1) 43 1s
+full ('BT-th-select', 'esop-exor', 1) 23 0s
+full ('D27-eig-full', 'esop-cse', 1) 36 0s
+full ('D27-eig-full', 'esop-cse', 0) 40 1s
+full ('D27-p2-full', 'esop-cse', 99) 62 2s
+full ('D27-p2-full', 'esop-exor', 99) 65 3s
+full ('BO-th-full', 'esop-exor', 1) 123 13s
+full ('D27-p4-full', 'esop-cse', 99) 88 4s
+full ('D27-t1-full', 'esop-exor', 1) 31 0s
+full ('D27-t1-full', 'esop-cse', 1) 31 0s
+full ('D27-t2-full', 'esop-cse', 1) 31 0s
+full ('D27-t2-full', 'esop-cse', 0) 32 0s
+full ('D27-p5-full', 'esop-aig', 1) 77 3s
+full ('D27-t3-full', 'esop-cse', 1) 31 0s
+full ('D27-t3-full', 'esop-aig', 1) 31 0s
+full ('D27-p4-full', 'esop-exor', 99) 94 5s
+full ('D27-p5-full', 'esop-aig', 0) 76 5s
+full ('D54-eig-select', 'esop-exor', 99) 68 4s
+full ('D54-eig-select', 'esop-exor', 1) 66 6s
+full ('D54-eig-full', 'zero-aig', 1) 134 14s
+full ('D54-eig-full', 'zero-aig', 0) 136 16s
+full ('D54-p2-select', 'esop-cse', 1) 164 62s
+full ('D54-p2-select', 'esop-exor', 1) 146 105s
+full ('D54-p4-full', 'esop-cse', 99) 336 289s
+full ('D54-p4-select', 'esop-aig', 1) 240 125s
+full ('D54-p2-full', 'esop-exor', 99) 263 579s
+full ('D54-p4-full', 'esop-cse', 1) 350 523s
+full ('D54-p4-select', 'esop-aig', 0) 244 173s
+full ('D54-p2-full', 'esop-exor', 1) 300 673s
+full ('D54-p5-select', 'esop-exor', 99) 241 113s
+full ('D54-t1-full', 'esop-aig', 1) 69 4s
+full ('D54-t1-full', 'esop-aig', 0) 72 5s
+full ('D54-t1-select', 'esop-aig', 1) 47 2s
+full ('D54-t1-select', 'esop-aig', 0) 48 2s
+full ('D54-t2-full', 'esop-exor', 1) 118 16s
+full ('D54-p5-select', 'esop-aig', 1) 257 138s
+full ('D54-t2-full', 'esop-exor', 0) 128 16s
+full ('D54-t2-select', 'esop-cse', 1) 76 7s
+full ('D54-t3-full', 'esop-aig', 1) 76 5s
+full ('D54-t2-select', 'esop-cse', 0) 80 12s
+full ('D54-t3-select', 'esop-exor', 1) 59 3s
+full ('D54-t3-full', 'esop-exor', 1) 76 7s
+full ('Q8-be-full', 'esop-cse', 1) 12 0s
+full ('Q8-be-full', 'esop-cse', 0) 12 0s
+full ('Q8-eig-full', 'esop-cse', 1) 15 0s
+full ('D54-t3-select', 'esop-exor', 0) 56 4s
+full ('Q8-eig-full', 'esop-cse', 0) 16 0s
+full ('Q8-th-full', 'esop-cse', 1) 15 0s
+full ('Q8-th-full', 'esop-aig', 1) 15 0s
+full ('S108-eig-full', 'esop-aig', 1) 214 97s
+full ('S108-eig-select', 'esop-aig', 1) 108 15s
+full ('D54-p5-full', 'esop-cse', 99) 351 369s
+full ('S108-eig-full', 'esop-aig', 0) 224 114s
+full ('S108-eig-select', 'esop-aig', 0) 112 18s
+full ('S108-p4-select', 'esop-exor', 99) 375 294s
+full ('S108-p2-select', 'esop-cse', 99) 404 671s
+full ('S108-p2-select', 'esop-aig', 1) 401 807s
+full ('D54-p5-full', 'esop-cse', 1) 379 1149s
+full ('S108-t1-select', 'esop-cse', 99) 267 172s
+full ('S108-p5-select', 'esop-cse', 99) 345 381s
+full ('S108-p4-select', 'esop-exor', 1) 393 779s
+full ('S108-t2-select', 'esop-cse', 99) 307 274s
+full ('S108-t1-select', 'esop-cse', 1) 303 342s
+full ('S108-t3-select', 'esop-aig', 1) 163 46s
+full ('S108-p5-select', 'esop-cse', 1) 379 588s
+full ('S108-t3-select', 'esop-aig', 0) 168 48s
+full ('S216-eig-select', 'esop-exor', 99) 211 85s
+full ('S216-eig-select', 'esop-exor', 1) 229 95s
+full ('S108-t2-select', 'esop-cse', 1) 326 451s
+full ('S216-t1-select', 'esop-aig', 1) 412 576s
+full ('S216-t2-select', 'esop-cse', 99) 350 345s
+full ('S216-t1-select', 'esop-aig', 0) 414 891s
+full ('S216-t3-select', 'esop-exor', 99) 446 245s
+full ('S216-t2-select', 'esop-exor', 99) 377 297s
+full ('S216-p5-select', 'esop-cse', 99) 649 2054s
+full ('S216-t3-select', 'esop-exor', 1) 516 1209s
+full ('S216-p5-select', 'esop-exor', 99) 696 2625s
+RESULT BO-be-full ands=15 T_teleport=97 T_full=97 (esop-aig/d99)
+RESULT BO-be-select ands=9 T_teleport=65 T_full=61 (esop-exor/d1)
+RESULT BO-eig-full ands=14 T_teleport=94 T_full=93 (esop-cse/d99)
+RESULT BO-eig-select ands=6 T_teleport=47 T_full=47 (esop-cse/d1)
+RESULT BO-th-full ands=17 T_teleport=115 T_full=115 (esop-exor/d99)
+RESULT BO-th-select ands=10 T_teleport=74 T_full=73 (esop-cse/d1)
+RESULT BT-be-full ands=7 T_teleport=44 T_full=44 (esop-exor/d99)
+RESULT BT-be-select ands=5 T_teleport=26 T_full=26 (esop-cse/d99)
+RESULT BT-eig-full ands=5 T_teleport=38 T_full=36 (esop-cse/d1)
+RESULT BT-eig-select ands=3 T_teleport=23 T_full=23 (esop-cse/d1)
+RESULT BT-th-full ands=6 T_teleport=43 T_full=42 (esop-exor/d1)
+RESULT BT-th-select ands=3 T_teleport=23 T_full=23 (esop-cse/d1)
+RESULT D27-eig-full ands=5 T_teleport=36 T_full=36 (esop-cse/d1)
+RESULT D27-p2-full ands=9 T_teleport=62 T_full=62 (esop-cse/d99)
+RESULT D27-p4-full ands=13 T_teleport=88 T_full=88 (esop-cse/d99)
+RESULT D27-p5-full ands=11 T_teleport=77 T_full=76 (esop-aig/d0)
+RESULT D27-t1-full ands=4 T_teleport=31 T_full=31 (esop-exor/d1)
+RESULT D27-t2-full ands=4 T_teleport=31 T_full=31 (esop-cse/d1)
+RESULT D27-t3-full ands=4 T_teleport=31 T_full=31 (esop-cse/d1)
+RESULT D54-eig-full ands=17 T_teleport=134 T_full=134 (zero-aig/d1)
+RESULT D54-eig-select ands=12 T_teleport=76 T_full=66 (esop-exor/d1)
+RESULT D54-p2-full ands=40 T_teleport=267 T_full=263 (esop-exor/d99)
+RESULT D54-p2-select ands=21 T_teleport=164 T_full=146 (esop-exor/d1)
+RESULT D54-p4-full ands=46 T_teleport=337 T_full=336 (esop-cse/d99)
+RESULT D54-p4-select ands=31 T_teleport=244 T_full=240 (esop-aig/d1)
+RESULT D54-p5-full ands=51 T_teleport=351 T_full=351 (esop-cse/d99)
+RESULT D54-p5-select ands=33 T_teleport=243 T_full=241 (esop-exor/d99)
+RESULT D54-t1-full ands=9 T_teleport=70 T_full=69 (esop-aig/d1)
+RESULT D54-t1-select ands=6 T_teleport=47 T_full=47 (esop-aig/d1)
+RESULT D54-t2-full ands=16 T_teleport=119 T_full=118 (esop-exor/d1)
+RESULT D54-t2-select ands=10 T_teleport=78 T_full=76 (esop-cse/d1)
+RESULT D54-t3-full ands=10 T_teleport=76 T_full=76 (esop-aig/d1)
+RESULT D54-t3-select ands=8 T_teleport=59 T_full=56 (esop-exor/d0)
+RESULT Q8-be-full ands=2 T_teleport=12 T_full=12 (esop-cse/d1)
+RESULT Q8-eig-full ands=2 T_teleport=15 T_full=15 (esop-cse/d1)
+RESULT Q8-th-full ands=2 T_teleport=15 T_full=15 (esop-cse/d1)
+RESULT S108-eig-full ands=28 T_teleport=215 T_full=214 (esop-aig/d1)
+RESULT S108-eig-select ands=14 T_teleport=108 T_full=108 (esop-aig/d1)
+RESULT S108-p2-select ands=51 T_teleport=403 T_full=401 (esop-aig/d1)
+RESULT S108-p4-select ands=51 T_teleport=375 T_full=375 (esop-exor/d99)
+RESULT S108-p5-select ands=49 T_teleport=345 T_full=345 (esop-cse/d99)
+RESULT S108-t1-select ands=41 T_teleport=268 T_full=267 (esop-cse/d99)
+RESULT S108-t2-select ands=44 T_teleport=310 T_full=307 (esop-cse/d99)
+RESULT S108-t3-select ands=21 T_teleport=166 T_full=163 (esop-aig/d1)
+RESULT S216-eig-select ands=33 T_teleport=211 T_full=211 (esop-exor/d99)
+RESULT S216-p5-select ands=95 T_teleport=649 T_full=649 (esop-cse/d99)
+RESULT S216-t1-select ands=52 T_teleport=413 T_full=412 (esop-aig/d1)
+RESULT S216-t2-select ands=54 T_teleport=353 T_full=350 (esop-cse/d99)
+RESULT S216-t3-select ands=69 T_teleport=447 T_full=446 (esop-exor/d99)

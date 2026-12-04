@@ -1,0 +1,14 @@
+# Q8 eig; inputs p q r s0 s1 o; paper codes low 2 bits
+.i 3
+.o 2
+.type fr
+.p 8
+000 00
+001 10
+010 10
+011 10
+100 01
+101 10
+110 10
+111 10
+.e

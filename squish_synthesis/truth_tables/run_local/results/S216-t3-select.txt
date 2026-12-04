@@ -1,0 +1,10 @@
+pla/S216-t3-select.pla: 38 cubes (timeout), 250 literals, 1801s
+exor/S216-t3-select.pla: S216-t3-select-0,tcount_zx=572,tcount_in=1134,cse=True,multi=direct,seed=6,via=full_optimize,variants=28,deterministic_teleport={(True, 'direct'): 607, (True, 'anc'): 657, (False, 'direct'): 1584, (False, 'anc'): 1644},secs=2441
+cand/S216-t3-select-sat.pla: uth); t0 = time.time()
+                  ^^^^^^^^^^^^^^^
+  File "/home/hlamm/Desktop/QC/fermion_primitives/truth_tables/run_local/synth.py", line 15, in read_esop
+    for ln in open(path):
+              ^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'cand/S216-t3-select-sat.pla'
+
+BEST S216-t3-select T=572 from exor/S216-t3-select.pla

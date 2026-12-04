@@ -1,0 +1,392 @@
+{
+ "BO-be-full": {
+  "T": 28,
+  "method": "quizx",
+  "origin": "su2deep/BO-be-full-dcc01/best.qasm"
+ },
+ "BO-be-select": {
+  "T": 32,
+  "method": "pyzx",
+  "origin": "su2deep/BO-be-select-dcbin/best.qasm"
+ },
+ "BO-eig-full": {
+  "T": 66,
+  "method": "pyzx",
+  "origin": "su2sweep/BO-eig-full-c21/best.qasm"
+ },
+ "BO-eig-select": {
+  "T": 44,
+  "method": "quizx",
+  "origin": "su2sweep/BO-eig-select-c01/best.qasm"
+ },
+ "BO-th-full": {
+  "T": 97,
+  "method": "pyzx",
+  "origin": "su2deep/BO-th-full-c19/best.qasm"
+ },
+ "BO-th-select": {
+  "T": 48,
+  "method": "pyzx",
+  "origin": "su2deep/BO-th-select-c03/best.qasm"
+ },
+ "BT-be-full": {
+  "T": 15,
+  "method": "quizx",
+  "origin": "su2sweep/BT-be-full-c01/best.qasm"
+ },
+ "BT-be-select": {
+  "T": 26,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "BT-eig-full": {
+  "T": 35,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "BT-eig-select": {
+  "T": 23,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "BT-th-full": {
+  "T": 37,
+  "method": "pyzx",
+  "origin": "su2sweep/BT-th-full-c04/best.qasm"
+ },
+ "BT-th-select": {
+  "T": 20,
+  "method": "quizx",
+  "origin": "su2sweep/BT-th-select-orig/best.qasm"
+ },
+ "D27-eig-full": {
+  "T": 20,
+  "method": "hand-built, verified on all care rows",
+  "origin": "hand/D27-eig-full/best.qasm"
+ },
+ "D27-p2-full": {
+  "T": 16,
+  "method": "pyzx",
+  "origin": "su3deep/D27-p2-full-r18/best.qasm"
+ },
+ "D27-p4-full": {
+  "T": 31,
+  "method": "pyzx",
+  "origin": "su3deep/D27-p4-full-c14/best.qasm"
+ },
+ "D27-p5-full": {
+  "T": 55,
+  "method": "quizx",
+  "origin": "su3deep/D27-p5-full-c01/best.qasm"
+ },
+ "D27-t1-full": {
+  "T": 23,
+  "method": "quizx",
+  "origin": "su3dc/D27-t1-full/best.qasm"
+ },
+ "D27-t2-full": {
+  "T": 23,
+  "method": "quizx",
+  "origin": "su3dc/D27-t2-full/best.qasm"
+ },
+ "D27-t3-full": {
+  "T": 31,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "D54-eig-full": {
+  "T": 106,
+  "method": "pyzx",
+  "origin": "ls1deep/D54-eig-full-an08/best.qasm"
+ },
+ "D54-eig-select": {
+  "T": 65,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "D54-p2-full": {
+  "T": 50,
+  "method": "pyzx",
+  "origin": "su3dc/D54-p2-full/best.qasm"
+ },
+ "D54-p2-select": {
+  "T": 24,
+  "method": "quizx",
+  "origin": "su3deep/D54-p2-select-r07/best.qasm"
+ },
+ "D54-p4-full": {
+  "T": 235,
+  "method": "pyzx",
+  "origin": "su3codes/D54-p4-full-r42/best.qasm"
+ },
+ "D54-p4-select": {
+  "T": 84,
+  "method": "quizx",
+  "origin": "su3deep/D54-p4-select-r07/best.qasm"
+ },
+ "D54-p5-full": {
+  "T": 252,
+  "method": "pyzx",
+  "origin": "su3codes/D54-p5-full-r57/best.qasm"
+ },
+ "D54-p5-select": {
+  "T": 171,
+  "method": "pyzx",
+  "origin": "ls1deep/D54-p5-select-an03/best.qasm"
+ },
+ "D54-t1-full": {
+  "T": 69,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "D54-t1-select": {
+  "T": 47,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "D54-t2-full": {
+  "T": 37,
+  "method": "quizx",
+  "origin": "su3dc/D54-t2-full/best.qasm"
+ },
+ "D54-t2-select": {
+  "T": 8,
+  "method": "quizx",
+  "origin": "su3dc/D54-t2-select/best.qasm"
+ },
+ "D54-t3-full": {
+  "T": 68,
+  "method": "quizx",
+  "origin": "su3dc/D54-t3-full/best.qasm"
+ },
+ "D54-t3-select": {
+  "T": 56,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "Q8-be-full": {
+  "T": 7,
+  "method": "quizx",
+  "origin": "su2sweep/Q8-be-full-orig/best.qasm"
+ },
+ "Q8-eig-full": {
+  "T": 15,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "Q8-th-full": {
+  "T": 15,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "S108-eig-full": {
+  "T": 214,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "S108-eig-select": {
+  "T": 104,
+  "method": "quizx",
+  "origin": "s108deep/S108-eig-select-r15/best.qasm"
+ },
+ "S108-p2-full": {
+  "T": 442,
+  "method": "pyzx",
+  "origin": "s108deep/S108-p2-full-r28/best.qasm"
+ },
+ "S108-p2-select": {
+  "T": 223,
+  "method": "quizx",
+  "origin": "s108deep/S108-p2-select-r00/best.qasm"
+ },
+ "S108-p4-full": {
+  "T": 588,
+  "method": "quizx",
+  "origin": "s108deep/S108-p4-full-r16/best.qasm"
+ },
+ "S108-p4-select": {
+  "T": 363,
+  "method": "pyzx",
+  "origin": "s108deep/S108-p4-select-r13/best.qasm"
+ },
+ "S108-p5-full": {
+  "T": 449,
+  "method": "quizx",
+  "origin": "s108deep/S108-p5-full-r00/best.qasm"
+ },
+ "S108-p5-select": {
+  "T": 328,
+  "method": "quizx",
+  "origin": "s108deep/S108-p5-select-r13/best.qasm"
+ },
+ "S108-t1-full": {
+  "T": 315,
+  "method": "quizx",
+  "origin": "s108deep/S108-t1-full-c12/best.qasm"
+ },
+ "S108-t1-select": {
+  "T": 122,
+  "method": "quizx",
+  "origin": "s108deep/S108-t1-select-c15/best.qasm"
+ },
+ "S108-t2-full": {
+  "T": 381,
+  "method": "quizx",
+  "origin": "s108deep/S108-t2-full-c05/best.qasm"
+ },
+ "S108-t2-select": {
+  "T": 181,
+  "method": "pyzx",
+  "origin": "s108deep/S108-t2-select-c02/best.qasm"
+ },
+ "S108-t3-full": {
+  "T": 225,
+  "method": "pyzx",
+  "origin": "s108deep/S108-t3-full-c19/best.qasm"
+ },
+ "S108-t3-select": {
+  "T": 115,
+  "method": "quizx",
+  "origin": "s108deep/S108-t3-select-c11/best.qasm"
+ },
+ "S216-eig-full": {
+  "T": 343,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "S216-eig-select": {
+  "T": 211,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "S216-p2-full": {
+  "T": 1047,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "S216-p2-select": {
+  "T": 591,
+  "method": "quizx",
+  "origin": "s216/dc-S216-p2-select/best.qasm"
+ },
+ "S216-p4-full": {
+  "T": 1200,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "S216-p4-select": {
+  "T": 674,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "S216-p5-full": {
+  "T": 1131,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "S216-p5-select": {
+  "T": 649,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "S216-t1-full": {
+  "T": 526,
+  "method": "quizx",
+  "origin": "s216/S216-t1-full-c27/best.qasm"
+ },
+ "S216-t1-select": {
+  "T": 240,
+  "method": "quizx",
+  "origin": "s216/S216-t1-select-c13/best.qasm"
+ },
+ "S216-t2-full": {
+  "T": 689,
+  "method": "quizx",
+  "origin": "s216/S216-t2-full-c18/best.qasm"
+ },
+ "S216-t2-select": {
+  "T": 350,
+  "method": "min(quizx,pyzx)",
+  "origin": "consolidation"
+ },
+ "S216-t3-full": {
+  "T": 651,
+  "method": "quizx",
+  "origin": "s216/S216-t3-full-c18/best.qasm"
+ },
+ "S216-t3-select": {
+  "T": 171,
+  "method": "quizx",
+  "origin": "s216/S216-t3-select-c00/best.qasm"
+ },
+ "S648-eig-full": {
+  "T": 2252,
+  "method": "quizx",
+  "origin": "s648/S648-eig-full/best.qasm"
+ },
+ "S648-eig-select": {
+  "T": 1602,
+  "method": "quizx",
+  "origin": "s648/S648-eig-select/best.qasm"
+ },
+ "S648-p2-full": {
+  "T": 3208,
+  "method": "quizx",
+  "origin": "s648/dc-S648-p2-full/best.qasm"
+ },
+ "S648-p2-select": {
+  "T": 1755,
+  "method": "quizx",
+  "origin": "s648/dc-S648-p2-select/best.qasm"
+ },
+ "S648-p4-full": {
+  "T": 3070,
+  "method": "quizx",
+  "origin": "s648/dc-S648-p4-full/best.qasm"
+ },
+ "S648-p4-select": {
+  "T": 1954,
+  "method": "quizx",
+  "origin": "s648/S648-p4-select/best.qasm"
+ },
+ "S648-p5-full": {
+  "T": 3065,
+  "method": "quizx",
+  "origin": "s648/S648-p5-full/best.qasm"
+ },
+ "S648-p5-select": {
+  "T": 1596,
+  "method": "quizx",
+  "origin": "s648/dc-S648-p5-select/best.qasm"
+ },
+ "S648-t1-full": {
+  "T": 2716,
+  "method": "quizx",
+  "origin": "s648/dc-S648-t1-full/best.qasm"
+ },
+ "S648-t1-select": {
+  "T": 1596,
+  "method": "quizx",
+  "origin": "s648/S648-t1-select/best.qasm"
+ },
+ "S648-t2-full": {
+  "T": 2471,
+  "method": "quizx",
+  "origin": "s648/S648-t2-full/best.qasm"
+ },
+ "S648-t2-select": {
+  "T": 1639,
+  "method": "quizx",
+  "origin": "s648/S648-t2-select/best.qasm"
+ },
+ "S648-t3-full": {
+  "T": 2573,
+  "method": "quizx",
+  "origin": "s648/S648-t3-full/best.qasm"
+ },
+ "S648-t3-select": {
+  "T": 1691,
+  "method": "quizx",
+  "origin": "s648/S648-t3-select/best.qasm"
+ }
+}

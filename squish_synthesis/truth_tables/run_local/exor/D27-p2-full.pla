@@ -1,0 +1,14 @@
+# exorcism -Q 4 from pla/D27-p2-full.pla: 8 cubes, 18 literals (fill from:D27-p2-full.pla)
+.i 6
+.o 4
+.type esop
+.p 8
+--0--- 0111
+----1- 0001
+------ 0100
+---0-1 0010
+--001- 1011
+0-1-00 1100
+--0-00 0011
+-0-100 0111
+.e

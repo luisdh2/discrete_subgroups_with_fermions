@@ -1,0 +1,13 @@
+# exorcism -Q 4 from pla/D54-t3-full.pla: 7 cubes, 26 literals (fill from:D54-t3-full.pla)
+.i 7
+.o 2
+.type esop
+.p 7
+-----1- 10
+----1-0 10
+1--1000 01
+-11-000 01
+0-0-1-1 01
+-0-01-1 01
+00--001 01
+.e

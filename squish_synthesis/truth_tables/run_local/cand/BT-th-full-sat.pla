@@ -1,0 +1,14 @@
+# from pla/BT-th-full.pla: 8 cubes (optimal), 17 literals, 35s
+.i 5
+.o 3
+.type esop
+.p 8
+---0- 101
+----0 101
+10100 010
+1---0 001
+0--0- 001
+-111- 001
+-0--- 001
+--1-1 001
+.e

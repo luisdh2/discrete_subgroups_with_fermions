@@ -1,0 +1,8 @@
+# exorcism -Q 4 from pla/Q8-th-full.pla: 2 cubes, 4 literals (fill zero)
+.i 3
+.o 2
+.type esop
+.p 2
+-1- 01
+101 10
+.e

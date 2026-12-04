@@ -1,0 +1,954 @@
+[
+ {
+  "name": "Q8-be-full",
+  "src": "su2sweep/Q8-be-full-orig/best.qasm",
+  "spec": "final/stage/su2sweep/Q8-be-full-orig/spec.pla",
+  "fails": 0,
+  "T": 7,
+  "T_pyzx": 7
+ },
+ {
+  "name": "Q8-be-full",
+  "src": "lenore/cand/Q8-be-full-1.qasm",
+  "spec": "run_local/pla/Q8-be-full.pla",
+  "fails": 0,
+  "T": 12,
+  "T_pyzx": 12
+ },
+ {
+  "name": "BT-be-full",
+  "src": "su2sweep/BT-be-full-c01/best.qasm",
+  "spec": "final/stage/su2sweep/BT-be-full-c01/spec.pla",
+  "fails": 0,
+  "T": 15,
+  "T_pyzx": 15
+ },
+ {
+  "name": "Q8-eig-full",
+  "src": "lenore/cand/Q8-eig-full-1.qasm",
+  "spec": "run_local/pla/Q8-eig-full.pla",
+  "fails": 0,
+  "T": 15,
+  "T_pyzx": 15
+ },
+ {
+  "name": "Q8-eig-full",
+  "src": "lenore/qasm/Q8-eig-full.qasm",
+  "spec": "run_local/pla/Q8-eig-full.pla",
+  "fails": 0,
+  "T": 15,
+  "T_pyzx": 15
+ },
+ {
+  "name": "Q8-th-full",
+  "src": "lenore/cand/Q8-th-full-1.qasm",
+  "spec": "run_local/pla/Q8-th-full.pla",
+  "fails": 0,
+  "T": 15,
+  "T_pyzx": 15
+ },
+ {
+  "name": "Q8-th-full",
+  "src": "lenore/qasm/Q8-th-full.qasm",
+  "spec": "run_local/pla/Q8-th-full.pla",
+  "fails": 0,
+  "T": 15,
+  "T_pyzx": 15
+ },
+ {
+  "name": "BT-th-select",
+  "src": "su2sweep/BT-th-select-orig/best.qasm",
+  "spec": "final/stage/su2sweep/BT-th-select-orig/spec.pla",
+  "fails": 0,
+  "T": 20,
+  "T_pyzx": 20
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3dc/D27-p2-full/best.qasm",
+  "spec": "final/dc_pla/D27-p2-full.pla",
+  "fails": 0,
+  "T": 23,
+  "T_pyzx": 23
+ },
+ {
+  "name": "BT-eig-select",
+  "src": "lenore/qasm/BT-eig-select.qasm",
+  "spec": "run_local/pla/BT-eig-select.pla",
+  "fails": 0,
+  "T": 24,
+  "T_pyzx": 23
+ },
+ {
+  "name": "BT-be-select",
+  "src": "lenore/qasm/BT-be-select.qasm",
+  "spec": "run_local/pla/BT-be-select.pla",
+  "fails": 0,
+  "T": 26,
+  "T_pyzx": 26
+ },
+ {
+  "name": "BO-be-full",
+  "src": "su2deep/BO-be-full-dcc01/best.qasm",
+  "spec": "final/stage/su2deep/BO-be-full-dcc01/spec.pla",
+  "fails": 0,
+  "T": 28,
+  "T_pyzx": 28
+ },
+ {
+  "name": "BT-be-select",
+  "src": "su2sweep/BT-be-select-orig/best.qasm",
+  "spec": "final/stage/su2sweep/BT-be-select-orig/spec.pla",
+  "fails": 0,
+  "T": 28,
+  "T_pyzx": 28
+ },
+ {
+  "name": "BT-be-full",
+  "src": "su2sweep/BT-be-full-orig/best.qasm",
+  "spec": "final/stage/su2sweep/BT-be-full-orig/spec.pla",
+  "fails": 0,
+  "T": 29,
+  "T_pyzx": 27
+ },
+ {
+  "name": "BT-th-select",
+  "src": "lenore/qasm/BT-th-select.qasm",
+  "spec": "run_local/pla/BT-th-select.pla",
+  "fails": 0,
+  "T": 29,
+  "T_pyzx": 26
+ },
+ {
+  "name": "BO-be-select",
+  "src": "su2deep/BO-be-select-dcbin/best.qasm",
+  "spec": "final/stage/su2deep/BO-be-select-dcbin/spec.pla",
+  "fails": 0,
+  "T": 35,
+  "T_pyzx": 32
+ },
+ {
+  "name": "BO-be-select",
+  "src": "su2deep/BO-be-select-dcc04/best.qasm",
+  "spec": "final/stage/su2deep/BO-be-select-dcc04/spec.pla",
+  "fails": 0,
+  "T": 35,
+  "T_pyzx": 32
+ },
+ {
+  "name": "BT-eig-select",
+  "src": "lenore/cand/BT-eig-select-0.qasm",
+  "spec": "run_local/pla/BT-eig-select.pla",
+  "fails": 0,
+  "T": 35,
+  "T_pyzx": 31
+ },
+ {
+  "name": "BT-th-full",
+  "src": "su2sweep/BT-th-full-c04/best.qasm",
+  "spec": "final/stage/su2sweep/BT-th-full-c04/spec.pla",
+  "fails": 0,
+  "T": 38,
+  "T_pyzx": 37
+ },
+ {
+  "name": "BT-eig-full",
+  "src": "lenore/qasm/BT-eig-full.qasm",
+  "spec": "run_local/pla/BT-eig-full.pla",
+  "fails": 0,
+  "T": 39,
+  "T_pyzx": 36
+ },
+ {
+  "name": "BT-eig-full",
+  "src": "lenore/cand/BT-eig-full-1.qasm",
+  "spec": "run_local/pla/BT-eig-full.pla",
+  "fails": 0,
+  "T": 40,
+  "T_pyzx": 40
+ },
+ {
+  "name": "BO-be-full",
+  "src": "su2deep/BO-be-full-dcbin/best.qasm",
+  "spec": "final/stage/su2deep/BO-be-full-dcbin/spec.pla",
+  "fails": 0,
+  "T": 43,
+  "T_pyzx": 42
+ },
+ {
+  "name": "BO-eig-select",
+  "src": "su2sweep/BO-eig-select-c01/best.qasm",
+  "spec": "final/stage/su2sweep/BO-eig-select-c01/spec.pla",
+  "fails": 0,
+  "T": 44,
+  "T_pyzx": 44
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3dc/D54-p2-select/best.qasm",
+  "spec": "final/dc_pla/D54-p2-select.pla",
+  "fails": 0,
+  "T": 46,
+  "T_pyzx": 46
+ },
+ {
+  "name": "BO-th-select",
+  "src": "su2deep/BO-th-select-c03/best.qasm",
+  "spec": "final/stage/su2deep/BO-th-select-c03/spec.pla",
+  "fails": 0,
+  "T": 52,
+  "T_pyzx": 48
+ },
+ {
+  "name": "BT-th-full",
+  "src": "lenore/qasm/BT-th-full.qasm",
+  "spec": "run_local/pla/BT-th-full.pla",
+  "fails": 0,
+  "T": 54,
+  "T_pyzx": 47
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "lenore/qasm/D27-p2-full.qasm",
+  "spec": "run_local/pla/D27-p2-full.pla",
+  "fails": 0,
+  "T": 62,
+  "T_pyzx": 56
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3dc/D54-p2-full/best.qasm",
+  "spec": "final/dc_pla/D54-p2-full.pla",
+  "fails": 0,
+  "T": 62,
+  "T_pyzx": 50
+ },
+ {
+  "name": "BO-eig-select",
+  "src": "lenore/qasm/BO-eig-select.qasm",
+  "spec": "run_local/pla/BO-eig-select.pla",
+  "fails": 0,
+  "T": 63,
+  "T_pyzx": 59
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3dc/D27-p5-full/best.qasm",
+  "spec": "final/dc_pla/D27-p5-full.pla",
+  "fails": 0,
+  "T": 66,
+  "T_pyzx": 66
+ },
+ {
+  "name": "BO-eig-full",
+  "src": "su2sweep/BO-eig-full-c21/best.qasm",
+  "spec": "final/stage/su2sweep/BO-eig-full-c21/spec.pla",
+  "fails": 0,
+  "T": 73,
+  "T_pyzx": 66
+ },
+ {
+  "name": "BO-th-select",
+  "src": "lenore/qasm/BO-th-select.qasm",
+  "spec": "run_local/pla/BO-th-select.pla",
+  "fails": 0,
+  "T": 82,
+  "T_pyzx": 73
+ },
+ {
+  "name": "D54-t2-select",
+  "src": "lenore/qasm/D54-t2-select.qasm",
+  "spec": "run_local/pla/D54-t2-select.pla",
+  "fails": 0,
+  "T": 84,
+  "T_pyzx": 79
+ },
+ {
+  "name": "BO-th-full",
+  "src": "su2deep/BO-th-full-c19/best.qasm",
+  "spec": "final/stage/su2deep/BO-th-full-c19/spec.pla",
+  "fails": 0,
+  "T": 98,
+  "T_pyzx": 97
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "lenore/cand/D27-p4-full-0.qasm",
+  "spec": "run_local/pla/D27-p4-full.pla",
+  "fails": 0,
+  "T": 98,
+  "T_pyzx": 92
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "lenore/qasm/D27-p5-full.qasm",
+  "spec": "run_local/pla/D27-p5-full.pla",
+  "fails": 0,
+  "T": 99,
+  "T_pyzx": 89
+ },
+ {
+  "name": "D54-eig-select",
+  "src": "lenore/qasm/D54-eig-select.qasm",
+  "spec": "run_local/pla/D54-eig-select.pla",
+  "fails": 0,
+  "T": 104,
+  "T_pyzx": 85
+ },
+ {
+  "name": "S108-eig-select",
+  "src": "s108deep/S108-eig-select-r15/best.qasm",
+  "spec": "final/stage/s108deep/S108-eig-select-r15/spec.pla",
+  "fails": 0,
+  "T": 104,
+  "T_pyzx": 104
+ },
+ {
+  "name": "BO-eig-full",
+  "src": "lenore/qasm/BO-eig-full.qasm",
+  "spec": "run_local/pla/BO-eig-full.pla",
+  "fails": 0,
+  "T": 111,
+  "T_pyzx": 109
+ },
+ {
+  "name": "S108-t3-select",
+  "src": "s108deep/S108-t3-select-c11/best.qasm",
+  "spec": "final/stage/s108deep/S108-t3-select-c11/spec.pla",
+  "fails": 0,
+  "T": 115,
+  "T_pyzx": 115
+ },
+ {
+  "name": "S108-t1-select",
+  "src": "s108deep/S108-t1-select-c15/best.qasm",
+  "spec": "final/stage/s108deep/S108-t1-select-c15/spec.pla",
+  "fails": 0,
+  "T": 122,
+  "T_pyzx": 122
+ },
+ {
+  "name": "BO-th-full",
+  "src": "lenore/qasm/BO-th-full.qasm",
+  "spec": "run_local/pla/BO-th-full.pla",
+  "fails": 0,
+  "T": 129,
+  "T_pyzx": 126
+ },
+ {
+  "name": "D54-eig-select",
+  "src": "lenore/cand/D54-eig-select-1.qasm",
+  "spec": "run_local/pla/D54-eig-select.pla",
+  "fails": 0,
+  "T": 131,
+  "T_pyzx": 121
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3dc/D54-p4-select/best.qasm",
+  "spec": "final/dc_pla/D54-p4-select.pla",
+  "fails": 0,
+  "T": 134,
+  "T_pyzx": 133
+ },
+ {
+  "name": "S108-eig-select",
+  "src": "lenore/qasm/S108-eig-select.qasm",
+  "spec": "run_local/pla/S108-eig-select.pla",
+  "fails": 0,
+  "T": 152,
+  "T_pyzx": 144
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "lenore/cand/D54-p2-select-2.qasm",
+  "spec": "run_local/pla/D54-p2-select.pla",
+  "fails": 0,
+  "T": 164,
+  "T_pyzx": 160
+ },
+ {
+  "name": "S108-t2-select",
+  "src": "s108deep/S108-t2-select-c02/best.qasm",
+  "spec": "final/stage/s108deep/S108-t2-select-c02/spec.pla",
+  "fails": 0,
+  "T": 182,
+  "T_pyzx": 181
+ },
+ {
+  "name": "S108-p2-select",
+  "src": "s108deep/S108-p2-select-r00/best.qasm",
+  "spec": "final/stage/s108deep/S108-p2-select-r00/spec.pla",
+  "fails": 0,
+  "T": 223,
+  "T_pyzx": 223
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "lenore/qasm/D54-eig-full.qasm",
+  "spec": "run_local/pla/D54-eig-full.pla",
+  "fails": 0,
+  "T": 225,
+  "T_pyzx": 220
+ },
+ {
+  "name": "S108-t3-full",
+  "src": "s108deep/S108-t3-full-c19/best.qasm",
+  "spec": "final/stage/s108deep/S108-t3-full-c19/spec.pla",
+  "fails": 0,
+  "T": 227,
+  "T_pyzx": 225
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3dc/D54-p4-full/best.qasm",
+  "spec": "final/dc_pla/D54-p4-full.pla",
+  "fails": 0,
+  "T": 256,
+  "T_pyzx": 256
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "lenore/qasm/D54-p4-select.qasm",
+  "spec": "run_local/pla/D54-p4-select.pla",
+  "fails": 0,
+  "T": 265,
+  "T_pyzx": 248
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "lenore/qasm/D54-p5-select.qasm",
+  "spec": "run_local/pla/D54-p5-select.pla",
+  "fails": 0,
+  "T": 265,
+  "T_pyzx": 261
+ },
+ {
+  "name": "S108-p2-select",
+  "src": "su3dc/S108-p2-select/best.qasm",
+  "spec": "final/dc_pla/S108-p2-select.pla",
+  "fails": 0,
+  "T": 299,
+  "T_pyzx": 298
+ },
+ {
+  "name": "S108-t1-select",
+  "src": "lenore/qasm/S108-t1-select.qasm",
+  "spec": "run_local/pla/S108-t1-select.pla",
+  "fails": 0,
+  "T": 302,
+  "T_pyzx": 294
+ },
+ {
+  "name": "S108-t1-full",
+  "src": "s108deep/S108-t1-full-c12/best.qasm",
+  "spec": "final/stage/s108deep/S108-t1-full-c12/spec.pla",
+  "fails": 0,
+  "T": 315,
+  "T_pyzx": 315
+ },
+ {
+  "name": "S108-p5-select",
+  "src": "s108deep/S108-p5-select-r13/best.qasm",
+  "spec": "final/stage/s108deep/S108-p5-select-r13/spec.pla",
+  "fails": 0,
+  "T": 328,
+  "T_pyzx": 328
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3dc/D54-p5-full/best.qasm",
+  "spec": "final/dc_pla/D54-p5-full.pla",
+  "fails": 0,
+  "T": 340,
+  "T_pyzx": 340
+ },
+ {
+  "name": "S108-t2-select",
+  "src": "lenore/qasm/S108-t2-select.qasm",
+  "spec": "run_local/pla/S108-t2-select.pla",
+  "fails": 0,
+  "T": 352,
+  "T_pyzx": 348
+ },
+ {
+  "name": "S108-t3-select",
+  "src": "lenore/qasm/S108-t3-select.qasm",
+  "spec": "run_local/pla/S108-t3-select.pla",
+  "fails": 0,
+  "T": 352,
+  "T_pyzx": 338
+ },
+ {
+  "name": "S108-p4-select",
+  "src": "s108deep/S108-p4-select-r13/best.qasm",
+  "spec": "final/stage/s108deep/S108-p4-select-r13/spec.pla",
+  "fails": 0,
+  "T": 366,
+  "T_pyzx": 363
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "lenore/qasm/D54-p4-full.qasm",
+  "spec": "run_local/pla/D54-p4-full.pla",
+  "fails": 0,
+  "T": 372,
+  "T_pyzx": 370
+ },
+ {
+  "name": "S108-t2-full",
+  "src": "s108deep/S108-t2-full-c05/best.qasm",
+  "spec": "final/stage/s108deep/S108-t2-full-c05/spec.pla",
+  "fails": 0,
+  "T": 381,
+  "T_pyzx": 381
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "lenore/qasm/D54-p5-full.qasm",
+  "spec": "run_local/pla/D54-p5-full.pla",
+  "fails": 0,
+  "T": 385,
+  "T_pyzx": 373
+ },
+ {
+  "name": "S108-eig-full",
+  "src": "lenore/qasm/S108-eig-full.qasm",
+  "spec": "run_local/pla/S108-eig-full.pla",
+  "fails": 0,
+  "T": 391,
+  "T_pyzx": 386
+ },
+ {
+  "name": "S108-p4-select",
+  "src": "lenore/qasm/S108-p4-select.qasm",
+  "spec": "run_local/pla/S108-p4-select.pla",
+  "fails": 0,
+  "T": 397,
+  "T_pyzx": 397
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "lenore/qasm/D54-p2-full.qasm",
+  "spec": "run_local/pla/D54-p2-full.pla",
+  "fails": 0,
+  "T": 404,
+  "T_pyzx": 392
+ },
+ {
+  "name": "S108-t3-full",
+  "src": "su3dc/S108-t3-full/best.qasm",
+  "spec": "final/dc_pla/S108-t3-full.pla",
+  "fails": 0,
+  "T": 421,
+  "T_pyzx": 419
+ },
+ {
+  "name": "S108-p2-full",
+  "src": "s108deep/S108-p2-full-r28/best.qasm",
+  "spec": "final/stage/s108deep/S108-p2-full-r28/spec.pla",
+  "fails": 0,
+  "T": 445,
+  "T_pyzx": 442
+ },
+ {
+  "name": "S108-p5-select",
+  "src": "lenore/qasm/S108-p5-select.qasm",
+  "spec": "run_local/pla/S108-p5-select.pla",
+  "fails": 0,
+  "T": 446,
+  "T_pyzx": 429
+ },
+ {
+  "name": "S108-p5-full",
+  "src": "s108deep/S108-p5-full-r00/best.qasm",
+  "spec": "final/stage/s108deep/S108-p5-full-r00/spec.pla",
+  "fails": 0,
+  "T": 449,
+  "T_pyzx": null
+ },
+ {
+  "name": "S108-t1-full",
+  "src": "su3dc/S108-t1-full/best.qasm",
+  "spec": "final/dc_pla/S108-t1-full.pla",
+  "fails": 0,
+  "T": 454,
+  "T_pyzx": 454
+ },
+ {
+  "name": "S108-p5-full",
+  "src": "lenore/run11/S108-p5-full/best_cheap.qasm",
+  "spec": "run_local/pla/S108-p5-full.pla",
+  "fails": 0,
+  "T": 462,
+  "T_pyzx": 462
+ },
+ {
+  "name": "S108-t2-full",
+  "src": "su3dc/S108-t2-full/best.qasm",
+  "spec": "final/dc_pla/S108-t2-full.pla",
+  "fails": 0,
+  "T": 487,
+  "T_pyzx": 487
+ },
+ {
+  "name": "S108-p2-full",
+  "src": "su3dc/S108-p2-full/best.qasm",
+  "spec": "final/dc_pla/S108-p2-full.pla",
+  "fails": 0,
+  "T": 553,
+  "T_pyzx": 547
+ },
+ {
+  "name": "S108-p4-full",
+  "src": "s108deep/S108-p4-full-r16/best.qasm",
+  "spec": "final/stage/s108deep/S108-p4-full-r16/spec.pla",
+  "fails": 0,
+  "T": 588,
+  "T_pyzx": null
+ },
+ {
+  "name": "S108-p4-full",
+  "src": "su3dc/S108-p4-full/best.qasm",
+  "spec": "final/dc_pla/S108-p4-full.pla",
+  "fails": 0,
+  "T": 598,
+  "T_pyzx": null
+ },
+ {
+  "name": "D54-t2-select",
+  "src": "su3dc/D54-t2-select/best.qasm",
+  "spec": "final/dc_pla/D54-t2-select.pla",
+  "fails": 0,
+  "T": 8,
+  "T_pyzx": 8
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3deep/D27-p2-full-r24/best.qasm",
+  "spec": "final/stage/su3deep/D27-p2-full-r24/spec.pla",
+  "fails": 0,
+  "T": 20,
+  "T_pyzx": 20
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3deep/D27-p2-full-r18/best.qasm",
+  "spec": "final/stage/su3deep/D27-p2-full-r18/spec.pla",
+  "fails": 0,
+  "T": 21,
+  "T_pyzx": 16
+ },
+ {
+  "name": "D27-t1-full",
+  "src": "su3dc/D27-t1-full/best.qasm",
+  "spec": "final/dc_pla/D27-t1-full.pla",
+  "fails": 0,
+  "T": 23,
+  "T_pyzx": 23
+ },
+ {
+  "name": "D27-t2-full",
+  "src": "su3dc/D27-t2-full/best.qasm",
+  "spec": "final/dc_pla/D27-t2-full.pla",
+  "fails": 0,
+  "T": 23,
+  "T_pyzx": 23
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3deep/D54-p2-select-r07/best.qasm",
+  "spec": "final/stage/su3deep/D54-p2-select-r07/spec.pla",
+  "fails": 0,
+  "T": 24,
+  "T_pyzx": 24
+ },
+ {
+  "name": "D27-t3-full",
+  "src": "su3dc/D27-t3-full/best.qasm",
+  "spec": "final/dc_pla/D27-t3-full.pla",
+  "fails": 0,
+  "T": 31,
+  "T_pyzx": 31
+ },
+ {
+  "name": "D27-t1-full",
+  "src": "lenore/cand/D27-t1-full-1.qasm",
+  "spec": "run_local/pla/D27-t1-full.pla",
+  "fails": 0,
+  "T": 32,
+  "T_pyzx": 32
+ },
+ {
+  "name": "D27-t3-full",
+  "src": "lenore/cand/D27-t3-full-1.qasm",
+  "spec": "run_local/pla/D27-t3-full.pla",
+  "fails": 0,
+  "T": 32,
+  "T_pyzx": 32
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3deep/D27-p4-full-c14/best.qasm",
+  "spec": "final/stage/su3deep/D27-p4-full-c14/spec.pla",
+  "fails": 0,
+  "T": 34,
+  "T_pyzx": 31
+ },
+ {
+  "name": "D27-t2-full",
+  "src": "lenore/qasm/D27-t2-full.qasm",
+  "spec": "run_local/pla/D27-t2-full.pla",
+  "fails": 0,
+  "T": 35,
+  "T_pyzx": 35
+ },
+ {
+  "name": "D27-eig-full",
+  "src": "lenore/cand/D27-eig-full-1.qasm",
+  "spec": "run_local/pla/D27-eig-full.pla",
+  "fails": 0,
+  "T": 36,
+  "T_pyzx": 36
+ },
+ {
+  "name": "D27-eig-full",
+  "src": "lenore/cand/D27-eig-full-2.qasm",
+  "spec": "run_local/pla/D27-eig-full.pla",
+  "fails": 0,
+  "T": 36,
+  "T_pyzx": 36
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3dc/D27-p4-full/best.qasm",
+  "spec": "final/dc_pla/D27-p4-full.pla",
+  "fails": 0,
+  "T": 37,
+  "T_pyzx": 37
+ },
+ {
+  "name": "D54-t2-full",
+  "src": "su3dc/D54-t2-full/best.qasm",
+  "spec": "final/dc_pla/D54-t2-full.pla",
+  "fails": 0,
+  "T": 37,
+  "T_pyzx": 37
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3deep/D54-p2-select-r13/best.qasm",
+  "spec": "final/stage/su3deep/D54-p2-select-r13/spec.pla",
+  "fails": 0,
+  "T": 40,
+  "T_pyzx": 34
+ },
+ {
+  "name": "D54-t1-select",
+  "src": "su3dc/D54-t1-select/best.qasm",
+  "spec": "final/dc_pla/D54-t1-select.pla",
+  "fails": 0,
+  "T": 47,
+  "T_pyzx": 47
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3deep/D54-p2-full-r18/best.qasm",
+  "spec": "final/stage/su3deep/D54-p2-full-r18/spec.pla",
+  "fails": 0,
+  "T": 54,
+  "T_pyzx": 54
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3deep/D27-p5-full-c01/best.qasm",
+  "spec": "final/stage/su3deep/D27-p5-full-c01/spec.pla",
+  "fails": 0,
+  "T": 55,
+  "T_pyzx": 55
+ },
+ {
+  "name": "D54-t1-select",
+  "src": "lenore/cand/D54-t1-select-1.qasm",
+  "spec": "run_local/pla/D54-t1-select.pla",
+  "fails": 0,
+  "T": 55,
+  "T_pyzx": 53
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3deep/D54-p2-full-r17/best.qasm",
+  "spec": "final/stage/su3deep/D54-p2-full-r17/spec.pla",
+  "fails": 0,
+  "T": 59,
+  "T_pyzx": 52
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3deep/D27-p5-full-c07/best.qasm",
+  "spec": "final/stage/su3deep/D27-p5-full-c07/spec.pla",
+  "fails": 0,
+  "T": 62,
+  "T_pyzx": 62
+ },
+ {
+  "name": "D54-t3-full",
+  "src": "su3dc/D54-t3-full/best.qasm",
+  "spec": "final/dc_pla/D54-t3-full.pla",
+  "fails": 0,
+  "T": 68,
+  "T_pyzx": 68
+ },
+ {
+  "name": "D54-t3-select",
+  "src": "lenore/cand/D54-t3-select-2.qasm",
+  "spec": "run_local/pla/D54-t3-select.pla",
+  "fails": 0,
+  "T": 68,
+  "T_pyzx": 67
+ },
+ {
+  "name": "D54-t3-select",
+  "src": "lenore/qasm/D54-t3-select.qasm",
+  "spec": "run_local/pla/D54-t3-select.pla",
+  "fails": 0,
+  "T": 68,
+  "T_pyzx": 64
+ },
+ {
+  "name": "D54-t1-full",
+  "src": "lenore/cand/D54-t1-full-0.qasm",
+  "spec": "run_local/pla/D54-t1-full.pla",
+  "fails": 0,
+  "T": 75,
+  "T_pyzx": 74
+ },
+ {
+  "name": "D54-t1-full",
+  "src": "lenore/cand/D54-t1-full-2.qasm",
+  "spec": "run_local/pla/D54-t1-full.pla",
+  "fails": 0,
+  "T": 75,
+  "T_pyzx": 72
+ },
+ {
+  "name": "D54-t2-select",
+  "src": "su3codes/D54-t2-select-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-t2-select-orig/spec.pla",
+  "fails": 0,
+  "T": 83,
+  "T_pyzx": 82
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3deep/D54-p4-select-r07/best.qasm",
+  "spec": "final/stage/su3deep/D54-p4-select-r07/spec.pla",
+  "fails": 0,
+  "T": 84,
+  "T_pyzx": 84
+ },
+ {
+  "name": "D54-eig-select",
+  "src": "su3codes/D54-eig-select-c00/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-select-c00/spec.pla",
+  "fails": 0,
+  "T": 94,
+  "T_pyzx": 90
+ },
+ {
+  "name": "D54-eig-select",
+  "src": "su3deep/D54-eig-select-c00/best.qasm",
+  "spec": "final/stage/su3deep/D54-eig-select-c00/spec.pla",
+  "fails": 0,
+  "T": 94,
+  "T_pyzx": 90
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3deep/D54-p4-select-r45/best.qasm",
+  "spec": "final/stage/su3deep/D54-p4-select-r45/spec.pla",
+  "fails": 0,
+  "T": 103,
+  "T_pyzx": 95
+ },
+ {
+  "name": "D54-t3-full",
+  "src": "lenore/cand/D54-t3-full-1.qasm",
+  "spec": "run_local/pla/D54-t3-full.pla",
+  "fails": 0,
+  "T": 106,
+  "T_pyzx": 98
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "ls1deep/D54-eig-full-an08/best.qasm",
+  "spec": "final/stage/ls1deep/D54-eig-full-an08/spec.pla",
+  "fails": 0,
+  "T": 107,
+  "T_pyzx": 106
+ },
+ {
+  "name": "D54-t2-full",
+  "src": "lenore/qasm/D54-t2-full.qasm",
+  "spec": "run_local/pla/D54-t2-full.pla",
+  "fails": 0,
+  "T": 116,
+  "T_pyzx": 115
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c24/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c24/spec.pla",
+  "fails": 0,
+  "T": 124,
+  "T_pyzx": 124
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "ls1deep/D54-p5-select-an03/best.qasm",
+  "spec": "final/stage/ls1deep/D54-p5-select-an03/spec.pla",
+  "fails": 0,
+  "T": 181,
+  "T_pyzx": 173
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r22/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r22/spec.pla",
+  "fails": 0,
+  "T": 183,
+  "T_pyzx": 183
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r42/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r42/spec.pla",
+  "fails": 0,
+  "T": 237,
+  "T_pyzx": 235
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r52/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r52/spec.pla",
+  "fails": 0,
+  "T": 237,
+  "T_pyzx": 236
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r57/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r57/spec.pla",
+  "fails": 0,
+  "T": 255,
+  "T_pyzx": 252
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3deep/D54-p5-full-r57/best.qasm",
+  "spec": "final/stage/su3deep/D54-p5-full-r57/spec.pla",
+  "fails": 0,
+  "T": 255,
+  "T_pyzx": 254
+ }
+]

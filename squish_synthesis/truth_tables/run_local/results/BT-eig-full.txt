@@ -1,0 +1,5 @@
+pla/BT-eig-full.pla: exorcism best 6 cubes 14 lits (zero); all: [(6, 14, 'zero'), (10, 28, 'rand1'), (10, 32, 'rand0')]
+pla/BT-eig-full.pla: 6 cubes (optimal), 14 literals, 1s
+exor/BT-eig-full.pla: BT-eig-full-0,tcount_zx=36,tcount_in=63,qubits=11,cse=True,multi=anc,seed=11,deterministic={(True, 'anc'): 41, (True, 'direct'): 41, (False, 'anc'): 49, (False, 'direct'): 49},secs=11
+cand/BT-eig-full-sat.pla: BT-eig-full-1,tcount_zx=40,tcount_in=70,qubits=11,cse=True,multi=anc,seed=10,deterministic={(True, 'anc'): 42, (True, 'direct'): 42, (False, 'anc'): 53, (False, 'direct'): 53},secs=15
+BEST BT-eig-full T=36 from exor/BT-eig-full.pla

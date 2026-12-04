@@ -1,0 +1,711 @@
+{
+ "BO-be-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 20,
+    "secs": 0.7490270137786865,
+    "line": "ands_in=25 ands=20 xors=26 secs=0.744774"
+   },
+   "esop-aig": {
+    "ands": 21,
+    "secs": 3.7467212677001953,
+    "line": "ands_in=39 ands=21 xors=33 secs=3.74186"
+   },
+   "esop-exor": {
+    "ands": 17,
+    "secs": 1.4740049839019775,
+    "line": "ands_in=23 ands=17 xors=34 secs=1.46929"
+   },
+   "zero-aig": {
+    "ands": 21,
+    "secs": 5.989640712738037,
+    "line": "ands_in=39 ands=21 xors=33 secs=5.98364"
+   },
+   "zero-exor": {
+    "ands": 17,
+    "secs": 2.0536468029022217,
+    "line": "ands_in=23 ands=17 xors=34 secs=2.04793"
+   }
+  },
+  "cheap": {
+   "esop-exor/d99": 120,
+   "esop-exor/d1": 131,
+   "esop-exor/d0": 136
+  },
+  "full": {
+   "esop-exor/d99": 120,
+   "esop-exor/d1": 127
+  },
+  "best_cheap": [
+   120,
+   "esop-exor/d99"
+  ],
+  "best_full": [
+   120,
+   "esop-exor/d99"
+  ]
+ },
+ "BO-be-select": {
+  "starts": {
+   "esop-cse": {
+    "ands": 11,
+    "secs": 0.2917513847351074,
+    "line": "ands_in=14 ands=11 xors=12 secs=0.287495"
+   },
+   "esop-aig": {
+    "ands": 10,
+    "secs": 0.41565728187561035,
+    "line": "ands_in=24 ands=10 xors=20 secs=0.411595"
+   },
+   "esop-exor": {
+    "ands": 13,
+    "secs": 0.10343575477600098,
+    "line": "ands_in=14 ands=13 xors=9 secs=0.098363"
+   },
+   "zero-aig": {
+    "ands": 10,
+    "secs": 0.6202199459075928,
+    "line": "ands_in=24 ands=10 xors=20 secs=0.615097"
+   },
+   "zero-exor": {
+    "ands": 13,
+    "secs": 0.11549997329711914,
+    "line": "ands_in=14 ands=13 xors=9 secs=0.110745"
+   }
+  },
+  "cheap": {
+   "esop-cse/d99": 81,
+   "esop-cse/d1": 85,
+   "esop-cse/d0": 88,
+   "esop-aig/d0": 80,
+   "esop-aig/d1": 72
+  },
+  "full": {
+   "esop-aig/d1": 72,
+   "esop-aig/d0": 78
+  },
+  "best_cheap": [
+   72,
+   "esop-aig/d1"
+  ],
+  "best_full": [
+   72,
+   "esop-aig/d1"
+  ]
+ },
+ "BO-eig-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 14,
+    "secs": 0.3376610279083252,
+    "line": "ands_in=19 ands=14 xors=20 secs=0.332352"
+   },
+   "esop-aig": {
+    "ands": 18,
+    "secs": 2.919528007507324,
+    "line": "ands_in=29 ands=18 xors=21 secs=2.91413"
+   },
+   "esop-exor": {
+    "ands": 14,
+    "secs": 0.3310716152191162,
+    "line": "ands_in=19 ands=14 xors=20 secs=0.325937"
+   },
+   "zero-aig": {
+    "ands": 18,
+    "secs": 2.959157943725586,
+    "line": "ands_in=29 ands=18 xors=21 secs=2.95398"
+   },
+   "zero-exor": {
+    "ands": 14,
+    "secs": 0.3357880115509033,
+    "line": "ands_in=19 ands=14 xors=20 secs=0.330487"
+   }
+  },
+  "cheap": {
+   "esop-cse/d99": 94,
+   "esop-cse/d0": 112,
+   "esop-cse/d1": 106
+  },
+  "full": {
+   "esop-cse/d99": 93,
+   "esop-cse/d1": 106
+  },
+  "best_cheap": [
+   94,
+   "esop-cse/d99"
+  ],
+  "best_full": [
+   93,
+   "esop-cse/d99"
+  ]
+ },
+ "BO-eig-select": {
+  "starts": {
+   "esop-cse": {
+    "ands": 6,
+    "secs": 0.5411152839660645,
+    "line": "ands_in=9 ands=6 xors=7 secs=0.535841"
+   },
+   "esop-aig": {
+    "ands": 12,
+    "secs": 0.5643186569213867,
+    "line": "ands_in=16 ands=12 xors=8 secs=0.559175"
+   },
+   "esop-exor": {
+    "ands": 6,
+    "secs": 0.807652473449707,
+    "line": "ands_in=9 ands=6 xors=7 secs=0.802667"
+   },
+   "zero-aig": {
+    "ands": 12,
+    "secs": 0.5743851661682129,
+    "line": "ands_in=16 ands=12 xors=8 secs=0.569142"
+   },
+   "zero-exor": {
+    "ands": 6,
+    "secs": 0.8183865547180176,
+    "line": "ands_in=9 ands=6 xors=7 secs=0.813292"
+   }
+  },
+  "cheap": {
+   "esop-cse/d0": 48,
+   "esop-cse/d1": 47
+  },
+  "full": {
+   "esop-cse/d1": 47,
+   "esop-cse/d0": 48
+  },
+  "best_cheap": [
+   47,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   47,
+   "esop-cse/d1"
+  ]
+ },
+ "BO-th-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 19,
+    "secs": 2.2695505619049072,
+    "line": "ands_in=24 ands=19 xors=28 secs=2.26382"
+   },
+   "esop-aig": {
+    "ands": 22,
+    "secs": 2.5357983112335205,
+    "line": "ands_in=39 ands=22 xors=28 secs=2.53001"
+   },
+   "esop-exor": {
+    "ands": 17,
+    "secs": 0.7466549873352051,
+    "line": "ands_in=24 ands=17 xors=23 secs=0.741002"
+   },
+   "zero-aig": {
+    "ands": 22,
+    "secs": 2.51815128326416,
+    "line": "ands_in=39 ands=22 xors=28 secs=2.51238"
+   },
+   "zero-exor": {
+    "ands": 17,
+    "secs": 0.7003178596496582,
+    "line": "ands_in=24 ands=17 xors=23 secs=0.695079"
+   }
+  },
+  "cheap": {
+   "esop-exor/d0": 136,
+   "esop-exor/d1": 125,
+   "esop-exor/d99": 115
+  },
+  "full": {
+   "esop-exor/d99": 115,
+   "esop-exor/d1": 123
+  },
+  "best_cheap": [
+   115,
+   "esop-exor/d99"
+  ],
+  "best_full": [
+   115,
+   "esop-exor/d99"
+  ]
+ },
+ "BO-th-select": {
+  "starts": {
+   "esop-cse": {
+    "ands": 10,
+    "secs": 0.46502065658569336,
+    "line": "ands_in=15 ands=10 xors=14 secs=0.460657"
+   },
+   "esop-aig": {
+    "ands": 11,
+    "secs": 1.084974765777588,
+    "line": "ands_in=22 ands=11 xors=13 secs=1.08076"
+   },
+   "esop-exor": {
+    "ands": 11,
+    "secs": 0.49237871170043945,
+    "line": "ands_in=15 ands=11 xors=15 secs=0.488297"
+   },
+   "zero-aig": {
+    "ands": 11,
+    "secs": 1.0854923725128174,
+    "line": "ands_in=22 ands=11 xors=13 secs=1.08135"
+   },
+   "zero-exor": {
+    "ands": 11,
+    "secs": 0.5016915798187256,
+    "line": "ands_in=15 ands=11 xors=15 secs=0.497588"
+   }
+  },
+  "cheap": {
+   "esop-cse/d1": 74,
+   "esop-cse/d0": 80,
+   "esop-aig/d0": 88,
+   "esop-aig/d1": 86,
+   "esop-exor/d0": 88,
+   "esop-exor/d1": 75,
+   "esop-aig/d99": 84
+  },
+  "full": {
+   "esop-cse/d1": 73,
+   "esop-exor/d1": 75
+  },
+  "best_cheap": [
+   74,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   73,
+   "esop-cse/d1"
+  ]
+ },
+ "BT-be-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 7,
+    "secs": 0.16266202926635742,
+    "line": "ands_in=12 ands=7 xors=13 secs=0.156927"
+   },
+   "esop-aig": {
+    "ands": 6,
+    "secs": 0.07382512092590332,
+    "line": "ands_in=20 ands=6 xors=11 secs=0.0682078"
+   },
+   "esop-exor": {
+    "ands": 7,
+    "secs": 0.4159088134765625,
+    "line": "ands_in=12 ands=7 xors=15 secs=0.410153"
+   },
+   "zero-aig": {
+    "ands": 6,
+    "secs": 0.07336068153381348,
+    "line": "ands_in=20 ands=6 xors=11 secs=0.0678065"
+   },
+   "zero-exor": {
+    "ands": 7,
+    "secs": 0.4195253849029541,
+    "line": "ands_in=12 ands=7 xors=15 secs=0.415171"
+   }
+  },
+  "cheap": {
+   "esop-cse/d1": 46,
+   "esop-cse/d0": 56,
+   "esop-aig/d0": 48,
+   "esop-aig/d1": 46,
+   "esop-exor/d1": 49,
+   "esop-exor/d0": 56
+  },
+  "full": {
+   "esop-cse/d1": 46,
+   "esop-aig/d1": 43
+  },
+  "best_cheap": [
+   46,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   43,
+   "esop-aig/d1"
+  ]
+ },
+ "BT-be-select": {
+  "starts": {
+   "esop-cse": {
+    "ands": 6,
+    "secs": 0.056001901626586914,
+    "line": "ands_in=9 ands=6 xors=11 secs=0.0507039"
+   },
+   "esop-aig": {
+    "ands": 5,
+    "secs": 0.07545876502990723,
+    "line": "ands_in=17 ands=5 xors=11 secs=0.0698371"
+   },
+   "esop-exor": {
+    "ands": 6,
+    "secs": 0.06992530822753906,
+    "line": "ands_in=8 ands=6 xors=10 secs=0.0643867"
+   },
+   "zero-aig": {
+    "ands": 5,
+    "secs": 0.0742943286895752,
+    "line": "ands_in=17 ands=5 xors=11 secs=0.0688325"
+   },
+   "zero-exor": {
+    "ands": 6,
+    "secs": 0.06684231758117676,
+    "line": "ands_in=8 ands=6 xors=10 secs=0.0613132"
+   }
+  },
+  "cheap": {
+   "esop-cse/d1": 43,
+   "esop-cse/d99": 39,
+   "esop-cse/d0": 48,
+   "esop-aig/d0": 40,
+   "esop-aig/d1": 36,
+   "esop-exor/d99": 38,
+   "esop-exor/d1": 44,
+   "esop-exor/d0": 48
+  },
+  "full": {
+   "esop-aig/d1": 36,
+   "esop-exor/d99": 38
+  },
+  "best_cheap": [
+   36,
+   "esop-aig/d1"
+  ],
+  "best_full": [
+   36,
+   "esop-aig/d1"
+  ]
+ },
+ "BT-eig-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 5,
+    "secs": 0.024637460708618164,
+    "line": "ands_in=6 ands=5 xors=3 secs=0.0197214"
+   },
+   "esop-aig": {
+    "ands": 5,
+    "secs": 0.10711479187011719,
+    "line": "ands_in=11 ands=5 xors=2 secs=0.102444"
+   },
+   "esop-exor": {
+    "ands": 5,
+    "secs": 0.02093362808227539,
+    "line": "ands_in=6 ands=5 xors=3 secs=0.0161602"
+   },
+   "zero-aig": {
+    "ands": 5,
+    "secs": 0.1076500415802002,
+    "line": "ands_in=11 ands=5 xors=2 secs=0.103006"
+   },
+   "zero-exor": {
+    "ands": 5,
+    "secs": 0.020819664001464844,
+    "line": "ands_in=6 ands=5 xors=3 secs=0.0158682"
+   }
+  },
+  "cheap": {
+   "esop-cse/d0": 40,
+   "esop-cse/d1": 38,
+   "esop-aig/d0": 40,
+   "esop-aig/d1": 39,
+   "esop-exor/d1": 38,
+   "esop-exor/d0": 40
+  },
+  "full": {
+   "esop-exor/d1": 36,
+   "esop-cse/d1": 36
+  },
+  "best_cheap": [
+   38,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   36,
+   "esop-exor/d1"
+  ]
+ },
+ "BT-eig-select": {
+  "starts": {
+   "esop-cse": {
+    "ands": 3,
+    "secs": 0.02533698081970215,
+    "line": "ands_in=6 ands=3 xors=4 secs=0.0200719"
+   },
+   "esop-aig": {
+    "ands": 3,
+    "secs": 0.02936577796936035,
+    "line": "ands_in=9 ands=3 xors=5 secs=0.0242638"
+   },
+   "esop-exor": {
+    "ands": 3,
+    "secs": 0.02618098258972168,
+    "line": "ands_in=6 ands=3 xors=4 secs=0.021032"
+   },
+   "zero-aig": {
+    "ands": 3,
+    "secs": 0.029758691787719727,
+    "line": "ands_in=9 ands=3 xors=5 secs=0.024394"
+   },
+   "zero-exor": {
+    "ands": 3,
+    "secs": 0.026041269302368164,
+    "line": "ands_in=6 ands=3 xors=4 secs=0.0207769"
+   }
+  },
+  "cheap": {
+   "esop-cse/d0": 24,
+   "esop-cse/d1": 23,
+   "esop-aig/d0": 24,
+   "esop-aig/d1": 23
+  },
+  "full": {
+   "esop-cse/d1": 23,
+   "esop-aig/d1": 23
+  },
+  "best_cheap": [
+   23,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   23,
+   "esop-cse/d1"
+  ]
+ },
+ "BT-th-select": {
+  "starts": {
+   "esop-cse": {
+    "ands": 4,
+    "secs": 0.0323483943939209,
+    "line": "ands_in=8 ands=4 xors=5 secs=0.027459"
+   },
+   "esop-aig": {
+    "ands": 4,
+    "secs": 0.23182344436645508,
+    "line": "ands_in=15 ands=4 xors=10 secs=0.226715"
+   },
+   "esop-exor": {
+    "ands": 3,
+    "secs": 0.03792572021484375,
+    "line": "ands_in=9 ands=3 xors=5 secs=0.0331493"
+   },
+   "zero-aig": {
+    "ands": 4,
+    "secs": 0.232574462890625,
+    "line": "ands_in=15 ands=4 xors=10 secs=0.227669"
+   },
+   "zero-exor": {
+    "ands": 3,
+    "secs": 0.040128231048583984,
+    "line": "ands_in=9 ands=3 xors=5 secs=0.0352705"
+   }
+  },
+  "cheap": {
+   "esop-cse/d1": 28,
+   "esop-aig/d1": 28,
+   "esop-aig/d0": 32,
+   "esop-cse/d0": 32,
+   "esop-exor/d0": 24,
+   "esop-exor/d1": 23
+  },
+  "full": {
+   "esop-exor/d0": 24,
+   "esop-exor/d1": 23
+  },
+  "best_cheap": [
+   23,
+   "esop-exor/d1"
+  ],
+  "best_full": [
+   23,
+   "esop-exor/d1"
+  ]
+ },
+ "D27-p2-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 9,
+    "secs": 0.04565882682800293,
+    "line": "ands_in=9 ands=9 xors=11 secs=0.0405808"
+   },
+   "esop-aig": {
+    "ands": 11,
+    "secs": 0.6644504070281982,
+    "line": "ands_in=22 ands=11 xors=17 secs=0.65911"
+   },
+   "esop-exor": {
+    "ands": 9,
+    "secs": 0.04550909996032715,
+    "line": "ands_in=9 ands=9 xors=11 secs=0.0403146"
+   },
+   "zero-aig": {
+    "ands": 16,
+    "secs": 1.4618556499481201,
+    "line": "ands_in=24 ands=16 xors=19 secs=1.45642"
+   },
+   "zero-exor": {
+    "ands": 19,
+    "secs": 1.398090124130249,
+    "line": "ands_in=25 ands=19 xors=21 secs=1.39253"
+   }
+  },
+  "cheap": {
+   "esop-cse/d99": 69,
+   "esop-cse/d0": 72,
+   "esop-cse/d1": 71
+  },
+  "full": {
+   "esop-cse/d99": 68,
+   "esop-cse/d1": 67
+  },
+  "best_cheap": [
+   69,
+   "esop-cse/d99"
+  ],
+  "best_full": [
+   67,
+   "esop-cse/d1"
+  ]
+ },
+ "Q8-be-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 2,
+    "secs": 0.012558460235595703,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00807808"
+   },
+   "esop-aig": {
+    "ands": 2,
+    "secs": 0.01253652572631836,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00802352"
+   },
+   "esop-exor": {
+    "ands": 2,
+    "secs": 0.012438297271728516,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00805516"
+   },
+   "zero-aig": {
+    "ands": 2,
+    "secs": 0.012422561645507812,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00816787"
+   },
+   "zero-exor": {
+    "ands": 2,
+    "secs": 0.012286186218261719,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00802211"
+   }
+  },
+  "cheap": {
+   "esop-cse/d0": 16,
+   "esop-cse/d1": 12
+  },
+  "full": {
+   "esop-cse/d1": 12,
+   "esop-cse/d0": 12
+  },
+  "best_cheap": [
+   12,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   12,
+   "esop-cse/d1"
+  ]
+ },
+ "Q8-eig-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 2,
+    "secs": 0.012154340744018555,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00796561"
+   },
+   "esop-aig": {
+    "ands": 2,
+    "secs": 0.012433767318725586,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00802188"
+   },
+   "esop-exor": {
+    "ands": 2,
+    "secs": 0.009992122650146484,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00593662"
+   },
+   "zero-aig": {
+    "ands": 2,
+    "secs": 0.012068748474121094,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00785189"
+   },
+   "zero-exor": {
+    "ands": 2,
+    "secs": 0.012239456176757812,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00806839"
+   }
+  },
+  "cheap": {
+   "esop-cse/d1": 15,
+   "esop-cse/d0": 16
+  },
+  "full": {
+   "esop-cse/d1": 15,
+   "esop-cse/d0": 16
+  },
+  "best_cheap": [
+   15,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   15,
+   "esop-cse/d1"
+  ]
+ },
+ "Q8-th-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 2,
+    "secs": 0.008748531341552734,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00557194"
+   },
+   "esop-aig": {
+    "ands": 2,
+    "secs": 0.01121973991394043,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00737098"
+   },
+   "esop-exor": {
+    "ands": 2,
+    "secs": 0.008206844329833984,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.0051031"
+   },
+   "zero-aig": {
+    "ands": 2,
+    "secs": 0.008871316909790039,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00551994"
+   },
+   "zero-exor": {
+    "ands": 2,
+    "secs": 0.009112119674682617,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00573977"
+   }
+  },
+  "cheap": {
+   "esop-cse/d0": 16,
+   "esop-cse/d1": 15,
+   "esop-aig/d0": 16,
+   "esop-aig/d1": 15
+  },
+  "full": {
+   "esop-cse/d1": 15,
+   "esop-aig/d1": 15
+  },
+  "best_cheap": [
+   15,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   15,
+   "esop-cse/d1"
+  ]
+ }
+}
