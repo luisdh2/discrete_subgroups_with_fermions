@@ -1,0 +1,8 @@
+# from pla/Q8-th-full.pla: 2 cubes (optimal), 4 literals, 0s
+.i 3
+.o 2
+.type esop
+.p 2
+101 10
+-1- 01
+.e

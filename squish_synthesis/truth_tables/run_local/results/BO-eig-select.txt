@@ -1,0 +1,5 @@
+pla/BO-eig-select.pla: exorcism best 7 cubes 23 lits (zero); all: [(7, 23, 'zero'), (13, 51, 'rand0'), (15, 60, 'rand1')]
+pla/BO-eig-select.pla: 7 cubes (optimal), 23 literals, 4s
+exor/BO-eig-select.pla: BO-eig-select-0,tcount_zx=58,tcount_in=105,qubits=15,cse=True,multi=anc,seed=0,deterministic={(True, 'anc'): 61, (True, 'direct'): 61, (False, 'direct'): 100, (False, 'anc'): 106},secs=46
+cand/BO-eig-select-sat.pla: BO-eig-select-1,tcount_zx=62,tcount_in=119,qubits=15,cse=True,multi=direct,seed=4,deterministic={(True, 'direct'): 74, (True, 'anc'): 74, (False, 'direct'): 106, (False, 'anc'): 108},secs=59
+BEST BO-eig-select T=58 from exor/BO-eig-select.pla

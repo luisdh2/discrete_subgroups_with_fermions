@@ -1,0 +1,5504 @@
+[
+ {
+  "name": "BO-be-select",
+  "src": "lenore/cand/BO-be-select-0.qasm",
+  "spec": "run_local/pla/BO-be-select.pla",
+  "fails": 0,
+  "T": 85
+ },
+ {
+  "name": "BO-eig-select",
+  "src": "lenore/cand/BO-eig-select-1.qasm",
+  "spec": "run_local/pla/BO-eig-select.pla",
+  "fails": 0,
+  "T": 71
+ },
+ {
+  "name": "BO-th-select",
+  "src": "lenore/cand/BO-th-select-1.qasm",
+  "spec": "run_local/pla/BO-th-select.pla",
+  "fails": 0,
+  "T": 88
+ },
+ {
+  "name": "BT-be-full",
+  "src": "lenore/cand/BT-be-full-0.qasm",
+  "spec": "run_local/pla/BT-be-full.pla",
+  "fails": 0,
+  "T": 69
+ },
+ {
+  "name": "BT-be-select",
+  "src": "lenore/cand/BT-be-select-0.qasm",
+  "spec": "run_local/pla/BT-be-select.pla",
+  "fails": 0,
+  "T": 47
+ },
+ {
+  "name": "BT-eig-full",
+  "src": "lenore/cand/BT-eig-full-1.qasm",
+  "spec": "run_local/pla/BT-eig-full.pla",
+  "fails": 0,
+  "T": 40
+ },
+ {
+  "name": "BT-eig-select",
+  "src": "lenore/cand/BT-eig-select-0.qasm",
+  "spec": "run_local/pla/BT-eig-select.pla",
+  "fails": 0,
+  "T": 35
+ },
+ {
+  "name": "BT-th-full",
+  "src": "lenore/cand/BT-th-full-0.qasm",
+  "spec": "run_local/pla/BT-th-full.pla",
+  "fails": 0,
+  "T": 74
+ },
+ {
+  "name": "BT-th-select",
+  "src": "lenore/cand/BT-th-select-0.qasm",
+  "spec": "run_local/pla/BT-th-select.pla",
+  "fails": 0,
+  "T": 43
+ },
+ {
+  "name": "D27-eig-full",
+  "src": "lenore/cand/D27-eig-full-1.qasm",
+  "spec": "run_local/pla/D27-eig-full.pla",
+  "fails": 0,
+  "T": 36
+ },
+ {
+  "name": "D27-eig-full",
+  "src": "lenore/cand/D27-eig-full-2.qasm",
+  "spec": "run_local/pla/D27-eig-full.pla",
+  "fails": 0,
+  "T": 36
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "lenore/cand/D27-p2-full-0.qasm",
+  "spec": "run_local/pla/D27-p2-full.pla",
+  "fails": 0,
+  "T": 65
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "lenore/cand/D27-p2-full-1.qasm",
+  "spec": "run_local/pla/D27-p2-full.pla",
+  "fails": 0,
+  "T": 65
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "lenore/cand/D27-p4-full-0.qasm",
+  "spec": "run_local/pla/D27-p4-full.pla",
+  "fails": 0,
+  "T": 98
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "lenore/cand/D27-p4-full-2.qasm",
+  "spec": "run_local/pla/D27-p4-full.pla",
+  "fails": 0,
+  "T": 98
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "lenore/cand/D27-p5-full-1.qasm",
+  "spec": "run_local/pla/D27-p5-full.pla",
+  "fails": 0,
+  "T": 106
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "lenore/cand/D27-p5-full-2.qasm",
+  "spec": "run_local/pla/D27-p5-full.pla",
+  "fails": 0,
+  "T": 105
+ },
+ {
+  "name": "D27-t1-full",
+  "src": "lenore/cand/D27-t1-full-1.qasm",
+  "spec": "run_local/pla/D27-t1-full.pla",
+  "fails": 0,
+  "T": 32
+ },
+ {
+  "name": "D27-t1-full",
+  "src": "lenore/cand/D27-t1-full-2.qasm",
+  "spec": "run_local/pla/D27-t1-full.pla",
+  "fails": 0,
+  "T": 48
+ },
+ {
+  "name": "D27-t2-full",
+  "src": "lenore/cand/D27-t2-full-0.qasm",
+  "spec": "run_local/pla/D27-t2-full.pla",
+  "fails": 0,
+  "T": 40
+ },
+ {
+  "name": "D27-t2-full",
+  "src": "lenore/cand/D27-t2-full-1.qasm",
+  "spec": "run_local/pla/D27-t2-full.pla",
+  "fails": 0,
+  "T": 40
+ },
+ {
+  "name": "D27-t3-full",
+  "src": "lenore/cand/D27-t3-full-1.qasm",
+  "spec": "run_local/pla/D27-t3-full.pla",
+  "fails": 0,
+  "T": 32
+ },
+ {
+  "name": "D27-t3-full",
+  "src": "lenore/cand/D27-t3-full-2.qasm",
+  "spec": "run_local/pla/D27-t3-full.pla",
+  "fails": 0,
+  "T": 32
+ },
+ {
+  "name": "D54-eig-select",
+  "src": "lenore/cand/D54-eig-select-0.qasm",
+  "spec": "run_local/pla/D54-eig-select.pla",
+  "fails": 0,
+  "T": 149
+ },
+ {
+  "name": "D54-eig-select",
+  "src": "lenore/cand/D54-eig-select-1.qasm",
+  "spec": "run_local/pla/D54-eig-select.pla",
+  "fails": 0,
+  "T": 131
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "lenore/cand/D54-p2-select-0.qasm",
+  "spec": "run_local/pla/D54-p2-select.pla",
+  "fails": 0,
+  "T": 200
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "lenore/cand/D54-p2-select-2.qasm",
+  "spec": "run_local/pla/D54-p2-select.pla",
+  "fails": 0,
+  "T": 164
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "lenore/cand/D54-p4-select-0.qasm",
+  "spec": "run_local/pla/D54-p4-select.pla",
+  "fails": 0,
+  "T": 351
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "lenore/cand/D54-p5-select-0.qasm",
+  "spec": "run_local/pla/D54-p5-select.pla",
+  "fails": 0,
+  "T": 308
+ },
+ {
+  "name": "D54-t1-full",
+  "src": "lenore/cand/D54-t1-full-0.qasm",
+  "spec": "run_local/pla/D54-t1-full.pla",
+  "fails": 0,
+  "T": 75
+ },
+ {
+  "name": "D54-t1-full",
+  "src": "lenore/cand/D54-t1-full-2.qasm",
+  "spec": "run_local/pla/D54-t1-full.pla",
+  "fails": 0,
+  "T": 75
+ },
+ {
+  "name": "D54-t1-select",
+  "src": "lenore/cand/D54-t1-select-0.qasm",
+  "spec": "run_local/pla/D54-t1-select.pla",
+  "fails": 0,
+  "T": 59
+ },
+ {
+  "name": "D54-t1-select",
+  "src": "lenore/cand/D54-t1-select-1.qasm",
+  "spec": "run_local/pla/D54-t1-select.pla",
+  "fails": 0,
+  "T": 55
+ },
+ {
+  "name": "D54-t2-full",
+  "src": "lenore/cand/D54-t2-full-1.qasm",
+  "spec": "run_local/pla/D54-t2-full.pla",
+  "fails": 0,
+  "T": 120
+ },
+ {
+  "name": "D54-t2-full",
+  "src": "lenore/cand/D54-t2-full-2.qasm",
+  "spec": "run_local/pla/D54-t2-full.pla",
+  "fails": 0,
+  "T": 162
+ },
+ {
+  "name": "D54-t2-select",
+  "src": "lenore/cand/D54-t2-select-1.qasm",
+  "spec": "run_local/pla/D54-t2-select.pla",
+  "fails": 0,
+  "T": 86
+ },
+ {
+  "name": "D54-t2-select",
+  "src": "lenore/cand/D54-t2-select-2.qasm",
+  "spec": "run_local/pla/D54-t2-select.pla",
+  "fails": 0,
+  "T": 104
+ },
+ {
+  "name": "D54-t3-full",
+  "src": "lenore/cand/D54-t3-full-1.qasm",
+  "spec": "run_local/pla/D54-t3-full.pla",
+  "fails": 0,
+  "T": 106
+ },
+ {
+  "name": "D54-t3-full",
+  "src": "lenore/cand/D54-t3-full-2.qasm",
+  "spec": "run_local/pla/D54-t3-full.pla",
+  "fails": 0,
+  "T": 106
+ },
+ {
+  "name": "D54-t3-select",
+  "src": "lenore/cand/D54-t3-select-0.qasm",
+  "spec": "run_local/pla/D54-t3-select.pla",
+  "fails": 0,
+  "T": 74
+ },
+ {
+  "name": "D54-t3-select",
+  "src": "lenore/cand/D54-t3-select-2.qasm",
+  "spec": "run_local/pla/D54-t3-select.pla",
+  "fails": 0,
+  "T": 68
+ },
+ {
+  "name": "Q8-be-full",
+  "src": "lenore/cand/Q8-be-full-1.qasm",
+  "spec": "run_local/pla/Q8-be-full.pla",
+  "fails": 0,
+  "T": 12
+ },
+ {
+  "name": "Q8-eig-full",
+  "src": "lenore/cand/Q8-eig-full-1.qasm",
+  "spec": "run_local/pla/Q8-eig-full.pla",
+  "fails": 0,
+  "T": 15
+ },
+ {
+  "name": "Q8-th-full",
+  "src": "lenore/cand/Q8-th-full-1.qasm",
+  "spec": "run_local/pla/Q8-th-full.pla",
+  "fails": 0,
+  "T": 15
+ },
+ {
+  "name": "S108-t2-select",
+  "src": "lenore/cand/S108-t2-select-0.qasm",
+  "spec": "run_local/pla/S108-t2-select.pla",
+  "fails": 0,
+  "T": 451
+ },
+ {
+  "name": "S216-p2-full",
+  "src": "lenore/cand/S216-p2-full-0.qasm",
+  "spec": "run_local/pla/S216-p2-full.pla",
+  "fails": 0,
+  "T": 1435
+ },
+ {
+  "name": "S216-p4-full",
+  "src": "lenore/cand/S216-p4-full-0.qasm",
+  "spec": "run_local/pla/S216-p4-full.pla",
+  "fails": 0,
+  "T": 1376
+ },
+ {
+  "name": "S648-eig-select",
+  "src": "lenore/cand/S648-eig-select-0.qasm",
+  "spec": "run_local/pla/S648-eig-select.pla",
+  "fails": 0,
+  "T": 1817
+ },
+ {
+  "name": "S648-p5-select",
+  "src": "lenore/cand/S648-p5-select-0.qasm",
+  "spec": "run_local/pla/S648-p5-select.pla",
+  "fails": 0,
+  "T": 2526
+ },
+ {
+  "name": "BO-be-full",
+  "src": "lenore/qasm/BO-be-full.qasm",
+  "spec": "run_local/pla/BO-be-full.pla",
+  "fails": 0,
+  "T": 140
+ },
+ {
+  "name": "BO-be-select",
+  "src": "lenore/qasm/BO-be-select.qasm",
+  "spec": "run_local/pla/BO-be-select.pla",
+  "fails": 0,
+  "T": 91
+ },
+ {
+  "name": "BO-eig-full",
+  "src": "lenore/qasm/BO-eig-full.qasm",
+  "spec": "run_local/pla/BO-eig-full.pla",
+  "fails": 0,
+  "T": 111
+ },
+ {
+  "name": "BO-eig-select",
+  "src": "lenore/qasm/BO-eig-select.qasm",
+  "spec": "run_local/pla/BO-eig-select.pla",
+  "fails": 0,
+  "T": 63
+ },
+ {
+  "name": "BO-th-full",
+  "src": "lenore/qasm/BO-th-full.qasm",
+  "spec": "run_local/pla/BO-th-full.pla",
+  "fails": 0,
+  "T": 129
+ },
+ {
+  "name": "BO-th-select",
+  "src": "lenore/qasm/BO-th-select.qasm",
+  "spec": "run_local/pla/BO-th-select.pla",
+  "fails": 0,
+  "T": 82
+ },
+ {
+  "name": "BT-be-full",
+  "src": "lenore/qasm/BT-be-full.qasm",
+  "spec": "run_local/pla/BT-be-full.pla",
+  "fails": 0,
+  "T": 55
+ },
+ {
+  "name": "BT-be-select",
+  "src": "lenore/qasm/BT-be-select.qasm",
+  "spec": "run_local/pla/BT-be-select.pla",
+  "fails": 0,
+  "T": 26
+ },
+ {
+  "name": "BT-eig-full",
+  "src": "lenore/qasm/BT-eig-full.qasm",
+  "spec": "run_local/pla/BT-eig-full.pla",
+  "fails": 0,
+  "T": 39
+ },
+ {
+  "name": "BT-eig-select",
+  "src": "lenore/qasm/BT-eig-select.qasm",
+  "spec": "run_local/pla/BT-eig-select.pla",
+  "fails": 0,
+  "T": 24
+ },
+ {
+  "name": "BT-th-full",
+  "src": "lenore/qasm/BT-th-full.qasm",
+  "spec": "run_local/pla/BT-th-full.pla",
+  "fails": 0,
+  "T": 54
+ },
+ {
+  "name": "BT-th-select",
+  "src": "lenore/qasm/BT-th-select.qasm",
+  "spec": "run_local/pla/BT-th-select.pla",
+  "fails": 0,
+  "T": 29
+ },
+ {
+  "name": "D27-eig-full",
+  "src": "lenore/qasm/D27-eig-full.qasm",
+  "spec": "run_local/pla/D27-eig-full.pla",
+  "fails": 0,
+  "T": 36
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "lenore/qasm/D27-p2-full.qasm",
+  "spec": "run_local/pla/D27-p2-full.pla",
+  "fails": 0,
+  "T": 62
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "lenore/qasm/D27-p4-full.qasm",
+  "spec": "run_local/pla/D27-p4-full.pla",
+  "fails": 0,
+  "T": 98
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "lenore/qasm/D27-p5-full.qasm",
+  "spec": "run_local/pla/D27-p5-full.pla",
+  "fails": 0,
+  "T": 99
+ },
+ {
+  "name": "D27-t1-full",
+  "src": "lenore/qasm/D27-t1-full.qasm",
+  "spec": "run_local/pla/D27-t1-full.pla",
+  "fails": 0,
+  "T": 32
+ },
+ {
+  "name": "D27-t2-full",
+  "src": "lenore/qasm/D27-t2-full.qasm",
+  "spec": "run_local/pla/D27-t2-full.pla",
+  "fails": 0,
+  "T": 35
+ },
+ {
+  "name": "D27-t3-full",
+  "src": "lenore/qasm/D27-t3-full.qasm",
+  "spec": "run_local/pla/D27-t3-full.pla",
+  "fails": 0,
+  "T": 32
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "lenore/qasm/D54-eig-full.qasm",
+  "spec": "run_local/pla/D54-eig-full.pla",
+  "fails": 0,
+  "T": 225
+ },
+ {
+  "name": "D54-eig-select",
+  "src": "lenore/qasm/D54-eig-select.qasm",
+  "spec": "run_local/pla/D54-eig-select.pla",
+  "fails": 0,
+  "T": 104
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "lenore/qasm/D54-p2-full.qasm",
+  "spec": "run_local/pla/D54-p2-full.pla",
+  "fails": 0,
+  "T": 404
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "lenore/qasm/D54-p2-select.qasm",
+  "spec": "run_local/pla/D54-p2-select.pla",
+  "fails": 0,
+  "T": 176
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "lenore/qasm/D54-p4-full.qasm",
+  "spec": "run_local/pla/D54-p4-full.pla",
+  "fails": 0,
+  "T": 372
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "lenore/qasm/D54-p4-select.qasm",
+  "spec": "run_local/pla/D54-p4-select.pla",
+  "fails": 0,
+  "T": 265
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "lenore/qasm/D54-p5-full.qasm",
+  "spec": "run_local/pla/D54-p5-full.pla",
+  "fails": 0,
+  "T": 385
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "lenore/qasm/D54-p5-select.qasm",
+  "spec": "run_local/pla/D54-p5-select.pla",
+  "fails": 0,
+  "T": 265
+ },
+ {
+  "name": "D54-t1-full",
+  "src": "lenore/qasm/D54-t1-full.qasm",
+  "spec": "run_local/pla/D54-t1-full.pla",
+  "fails": 0,
+  "T": 75
+ },
+ {
+  "name": "D54-t1-select",
+  "src": "lenore/qasm/D54-t1-select.qasm",
+  "spec": "run_local/pla/D54-t1-select.pla",
+  "fails": 0,
+  "T": 59
+ },
+ {
+  "name": "D54-t2-full",
+  "src": "lenore/qasm/D54-t2-full.qasm",
+  "spec": "run_local/pla/D54-t2-full.pla",
+  "fails": 0,
+  "T": 116
+ },
+ {
+  "name": "D54-t2-select",
+  "src": "lenore/qasm/D54-t2-select.qasm",
+  "spec": "run_local/pla/D54-t2-select.pla",
+  "fails": 0,
+  "T": 84
+ },
+ {
+  "name": "D54-t3-full",
+  "src": "lenore/qasm/D54-t3-full.qasm",
+  "spec": "run_local/pla/D54-t3-full.pla",
+  "fails": 0,
+  "T": 106
+ },
+ {
+  "name": "D54-t3-select",
+  "src": "lenore/qasm/D54-t3-select.qasm",
+  "spec": "run_local/pla/D54-t3-select.pla",
+  "fails": 0,
+  "T": 68
+ },
+ {
+  "name": "Q8-be-full",
+  "src": "lenore/qasm/Q8-be-full.qasm",
+  "spec": "run_local/pla/Q8-be-full.pla",
+  "fails": 0,
+  "T": 12
+ },
+ {
+  "name": "Q8-eig-full",
+  "src": "lenore/qasm/Q8-eig-full.qasm",
+  "spec": "run_local/pla/Q8-eig-full.pla",
+  "fails": 0,
+  "T": 15
+ },
+ {
+  "name": "Q8-th-full",
+  "src": "lenore/qasm/Q8-th-full.qasm",
+  "spec": "run_local/pla/Q8-th-full.pla",
+  "fails": 0,
+  "T": 15
+ },
+ {
+  "name": "S108-eig-full",
+  "src": "lenore/qasm/S108-eig-full.qasm",
+  "spec": "run_local/pla/S108-eig-full.pla",
+  "fails": 0,
+  "T": 391
+ },
+ {
+  "name": "S108-eig-select",
+  "src": "lenore/qasm/S108-eig-select.qasm",
+  "spec": "run_local/pla/S108-eig-select.pla",
+  "fails": 0,
+  "T": 152
+ },
+ {
+  "name": "S108-p2-full",
+  "src": "lenore/qasm/S108-p2-full.qasm",
+  "spec": "run_local/pla/S108-p2-full.pla",
+  "fails": 0,
+  "T": 787
+ },
+ {
+  "name": "S108-p2-select",
+  "src": "lenore/qasm/S108-p2-select.qasm",
+  "spec": "run_local/pla/S108-p2-select.pla",
+  "fails": 0,
+  "T": 462
+ },
+ {
+  "name": "S108-p4-full",
+  "src": "lenore/qasm/S108-p4-full.qasm",
+  "spec": "run_local/pla/S108-p4-full.pla",
+  "fails": 0,
+  "T": 762
+ },
+ {
+  "name": "S108-p4-select",
+  "src": "lenore/qasm/S108-p4-select.qasm",
+  "spec": "run_local/pla/S108-p4-select.pla",
+  "fails": 0,
+  "T": 397
+ },
+ {
+  "name": "S108-p5-full",
+  "src": "lenore/qasm/S108-p5-full.qasm",
+  "spec": "run_local/pla/S108-p5-full.pla",
+  "fails": 0,
+  "T": 663
+ },
+ {
+  "name": "S108-p5-select",
+  "src": "lenore/qasm/S108-p5-select.qasm",
+  "spec": "run_local/pla/S108-p5-select.pla",
+  "fails": 0,
+  "T": 446
+ },
+ {
+  "name": "S108-t1-full",
+  "src": "lenore/qasm/S108-t1-full.qasm",
+  "spec": "run_local/pla/S108-t1-full.pla",
+  "fails": 0,
+  "T": 564
+ },
+ {
+  "name": "S108-t1-select",
+  "src": "lenore/qasm/S108-t1-select.qasm",
+  "spec": "run_local/pla/S108-t1-select.pla",
+  "fails": 0,
+  "T": 302
+ },
+ {
+  "name": "S108-t2-full",
+  "src": "lenore/qasm/S108-t2-full.qasm",
+  "spec": "run_local/pla/S108-t2-full.pla",
+  "fails": 0,
+  "T": 557
+ },
+ {
+  "name": "S108-t2-select",
+  "src": "lenore/qasm/S108-t2-select.qasm",
+  "spec": "run_local/pla/S108-t2-select.pla",
+  "fails": 0,
+  "T": 352
+ },
+ {
+  "name": "S108-t3-full",
+  "src": "lenore/qasm/S108-t3-full.qasm",
+  "spec": "run_local/pla/S108-t3-full.pla",
+  "fails": 0,
+  "T": 543
+ },
+ {
+  "name": "S108-t3-select",
+  "src": "lenore/qasm/S108-t3-select.qasm",
+  "spec": "run_local/pla/S108-t3-select.pla",
+  "fails": 0,
+  "T": 352
+ },
+ {
+  "name": "S216-eig-full",
+  "src": "lenore/qasm/S216-eig-full.qasm",
+  "spec": "run_local/pla/S216-eig-full.pla",
+  "fails": 0,
+  "T": 637
+ },
+ {
+  "name": "S216-eig-select",
+  "src": "lenore/qasm/S216-eig-select.qasm",
+  "spec": "run_local/pla/S216-eig-select.pla",
+  "fails": 0,
+  "T": 288
+ },
+ {
+  "name": "S216-p2-select",
+  "src": "lenore/qasm/S216-p2-select.qasm",
+  "spec": "run_local/pla/S216-p2-select.pla",
+  "fails": 0,
+  "T": 818
+ },
+ {
+  "name": "S216-p4-select",
+  "src": "lenore/qasm/S216-p4-select.qasm",
+  "spec": "run_local/pla/S216-p4-select.pla",
+  "fails": 0,
+  "T": 756
+ },
+ {
+  "name": "S216-p5-select",
+  "src": "lenore/qasm/S216-p5-select.qasm",
+  "spec": "run_local/pla/S216-p5-select.pla",
+  "fails": 0,
+  "T": 763
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "lenore/qasm/S216-t1-select.qasm",
+  "spec": "run_local/pla/S216-t1-select.pla",
+  "fails": 0,
+  "T": 458
+ },
+ {
+  "name": "S216-t2-select",
+  "src": "lenore/qasm/S216-t2-select.qasm",
+  "spec": "run_local/pla/S216-t2-select.pla",
+  "fails": 0,
+  "T": 412
+ },
+ {
+  "name": "S216-t3-select",
+  "src": "lenore/qasm/S216-t3-select.qasm",
+  "spec": "run_local/pla/S216-t3-select.pla",
+  "fails": 0,
+  "T": 580
+ },
+ {
+  "name": "S108-p2-full",
+  "src": "lenore/run11/S108-p2-full/best_cheap.qasm",
+  "spec": "run_local/pla/S108-p2-full.pla",
+  "fails": 0,
+  "T": 648
+ },
+ {
+  "name": "S108-p4-full",
+  "src": "lenore/run11/S108-p4-full/best_cheap.qasm",
+  "spec": "run_local/pla/S108-p4-full.pla",
+  "fails": 0,
+  "T": 704
+ },
+ {
+  "name": "S108-p5-full",
+  "src": "lenore/run11/S108-p5-full/best_cheap.qasm",
+  "spec": "run_local/pla/S108-p5-full.pla",
+  "fails": 0,
+  "T": 462
+ },
+ {
+  "name": "S216-p2-full",
+  "src": "lenore/run11/S216-p2-full/best_cheap.qasm",
+  "spec": "run_local/pla/S216-p2-full.pla",
+  "fails": 0,
+  "T": 1047
+ },
+ {
+  "name": "S216-p2-select",
+  "src": "lenore/run11/S216-p2-select/best_cheap.qasm",
+  "spec": "run_local/pla/S216-p2-select.pla",
+  "fails": 0,
+  "T": 657
+ },
+ {
+  "name": "S216-p4-full",
+  "src": "lenore/run11/S216-p4-full/best_cheap.qasm",
+  "spec": "run_local/pla/S216-p4-full.pla",
+  "fails": 0,
+  "T": 1200
+ },
+ {
+  "name": "S216-p4-select",
+  "src": "lenore/run11/S216-p4-select/best_cheap.qasm",
+  "spec": "run_local/pla/S216-p4-select.pla",
+  "fails": 0,
+  "T": 674
+ },
+ {
+  "name": "S216-p5-full",
+  "src": "lenore/run11/S216-p5-full/best_cheap.qasm",
+  "spec": "run_local/pla/S216-p5-full.pla",
+  "fails": 0,
+  "T": 1131
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "lenore/run11/S216-t1-full/best_cheap.qasm",
+  "spec": "run_local/pla/S216-t1-full.pla",
+  "fails": 0,
+  "T": 768
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "lenore/run11/S216-t2-full/best_cheap.qasm",
+  "spec": "run_local/pla/S216-t2-full.pla",
+  "fails": 0,
+  "T": 751
+ },
+ {
+  "name": "S216-t3-full",
+  "src": "lenore/run11/S216-t3-full/best_cheap.qasm",
+  "spec": "run_local/pla/S216-t3-full.pla",
+  "fails": 0,
+  "T": 923
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "ls1deep/D54-eig-full-an08/best.qasm",
+  "spec": "final/stage/ls1deep/D54-eig-full-an08/spec.pla",
+  "fails": 0,
+  "T": 107
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "ls1deep/D54-p5-select-an03/best.qasm",
+  "spec": "final/stage/ls1deep/D54-p5-select-an03/spec.pla",
+  "fails": 0,
+  "T": 181
+ },
+ {
+  "name": "S108-eig-select",
+  "src": "s108deep/S108-eig-select-r15/best.qasm",
+  "spec": "final/stage/s108deep/S108-eig-select-r15/spec.pla",
+  "fails": 0,
+  "T": 104
+ },
+ {
+  "name": "S108-p2-full",
+  "src": "s108deep/S108-p2-full-r28/best.qasm",
+  "spec": "final/stage/s108deep/S108-p2-full-r28/spec.pla",
+  "fails": 0,
+  "T": 445
+ },
+ {
+  "name": "S108-p2-select",
+  "src": "s108deep/S108-p2-select-r00/best.qasm",
+  "spec": "final/stage/s108deep/S108-p2-select-r00/spec.pla",
+  "fails": 0,
+  "T": 223
+ },
+ {
+  "name": "S108-p4-full",
+  "src": "s108deep/S108-p4-full-r16/best.qasm",
+  "spec": "final/stage/s108deep/S108-p4-full-r16/spec.pla",
+  "fails": 0,
+  "T": 588
+ },
+ {
+  "name": "S108-p4-select",
+  "src": "s108deep/S108-p4-select-r13/best.qasm",
+  "spec": "final/stage/s108deep/S108-p4-select-r13/spec.pla",
+  "fails": 0,
+  "T": 366
+ },
+ {
+  "name": "S108-p5-full",
+  "src": "s108deep/S108-p5-full-r00/best.qasm",
+  "spec": "final/stage/s108deep/S108-p5-full-r00/spec.pla",
+  "fails": 0,
+  "T": 449
+ },
+ {
+  "name": "S108-p5-select",
+  "src": "s108deep/S108-p5-select-r13/best.qasm",
+  "spec": "final/stage/s108deep/S108-p5-select-r13/spec.pla",
+  "fails": 0,
+  "T": 328
+ },
+ {
+  "name": "S108-t1-full",
+  "src": "s108deep/S108-t1-full-c12/best.qasm",
+  "spec": "final/stage/s108deep/S108-t1-full-c12/spec.pla",
+  "fails": 0,
+  "T": 315
+ },
+ {
+  "name": "S108-t1-select",
+  "src": "s108deep/S108-t1-select-c15/best.qasm",
+  "spec": "final/stage/s108deep/S108-t1-select-c15/spec.pla",
+  "fails": 0,
+  "T": 122
+ },
+ {
+  "name": "S108-t2-full",
+  "src": "s108deep/S108-t2-full-c05/best.qasm",
+  "spec": "final/stage/s108deep/S108-t2-full-c05/spec.pla",
+  "fails": 0,
+  "T": 381
+ },
+ {
+  "name": "S108-t2-select",
+  "src": "s108deep/S108-t2-select-c02/best.qasm",
+  "spec": "final/stage/s108deep/S108-t2-select-c02/spec.pla",
+  "fails": 0,
+  "T": 182
+ },
+ {
+  "name": "S108-t3-full",
+  "src": "s108deep/S108-t3-full-c19/best.qasm",
+  "spec": "final/stage/s108deep/S108-t3-full-c19/spec.pla",
+  "fails": 0,
+  "T": 227
+ },
+ {
+  "name": "S108-t3-select",
+  "src": "s108deep/S108-t3-select-c11/best.qasm",
+  "spec": "final/stage/s108deep/S108-t3-select-c11/spec.pla",
+  "fails": 0,
+  "T": 115
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216/S216-t1-full-c27/best.qasm",
+  "spec": "final/stage/s216/S216-t1-full-c27/spec.pla",
+  "fails": 0,
+  "T": 526
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216/S216-t1-select-c13/best.qasm",
+  "spec": "final/stage/s216/S216-t1-select-c13/spec.pla",
+  "fails": 0,
+  "T": 240
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216/S216-t2-full-c18/best.qasm",
+  "spec": "final/stage/s216/S216-t2-full-c18/spec.pla",
+  "fails": 0,
+  "T": 689
+ },
+ {
+  "name": "S216-t3-full",
+  "src": "s216/S216-t3-full-c18/best.qasm",
+  "spec": "final/stage/s216/S216-t3-full-c18/spec.pla",
+  "fails": 0,
+  "T": 651
+ },
+ {
+  "name": "S216-t3-select",
+  "src": "s216/S216-t3-select-c00/best.qasm",
+  "spec": "final/stage/s216/S216-t3-select-c00/spec.pla",
+  "fails": 0,
+  "T": 171
+ },
+ {
+  "name": "S216-p2-full",
+  "src": "s216/dc-S216-p2-full/best.qasm",
+  "spec": "final/dc_pla/S216-p2-full.pla",
+  "fails": 0,
+  "T": 1047
+ },
+ {
+  "name": "S216-p2-select",
+  "src": "s216/dc-S216-p2-select/best.qasm",
+  "spec": "final/dc_pla/S216-p2-select.pla",
+  "fails": 0,
+  "T": 591
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-c16/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-c16/spec.pla",
+  "fails": 0,
+  "T": 746
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-c17/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-c17/spec.pla",
+  "fails": 0,
+  "T": 727
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-c18/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-c18/spec.pla",
+  "fails": 0,
+  "T": 809
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-c19/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-c19/spec.pla",
+  "fails": 0,
+  "T": 675
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-c20/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-c20/spec.pla",
+  "fails": 0,
+  "T": 802
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-c23/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-c23/spec.pla",
+  "fails": 0,
+  "T": 795
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-c24/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-c24/spec.pla",
+  "fails": 0,
+  "T": 777
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-c25/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-c25/spec.pla",
+  "fails": 0,
+  "T": 681
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-c26/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-c26/spec.pla",
+  "fails": 0,
+  "T": 716
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-c27/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-c27/spec.pla",
+  "fails": 0,
+  "T": 526
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-c28/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-c28/spec.pla",
+  "fails": 0,
+  "T": 864
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-c29/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-c29/spec.pla",
+  "fails": 0,
+  "T": 727
+ },
+ {
+  "name": "S216-t1-full",
+  "src": "s216L/S216-t1-full-orig/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-full-orig/spec.pla",
+  "fails": 0,
+  "T": 751
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c11/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c11/spec.pla",
+  "fails": 0,
+  "T": 333
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c12/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c12/spec.pla",
+  "fails": 0,
+  "T": 294
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c13/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c13/spec.pla",
+  "fails": 0,
+  "T": 258
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c14/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c14/spec.pla",
+  "fails": 0,
+  "T": 413
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c15/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c15/spec.pla",
+  "fails": 0,
+  "T": 318
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c16/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c16/spec.pla",
+  "fails": 0,
+  "T": 349
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c17/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c17/spec.pla",
+  "fails": 0,
+  "T": 307
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c18/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c18/spec.pla",
+  "fails": 0,
+  "T": 339
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c19/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c19/spec.pla",
+  "fails": 0,
+  "T": 370
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c20/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c20/spec.pla",
+  "fails": 0,
+  "T": 422
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c21/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c21/spec.pla",
+  "fails": 0,
+  "T": 355
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c22/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c22/spec.pla",
+  "fails": 0,
+  "T": 493
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c23/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c23/spec.pla",
+  "fails": 0,
+  "T": 341
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c24/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c24/spec.pla",
+  "fails": 0,
+  "T": 359
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c25/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c25/spec.pla",
+  "fails": 0,
+  "T": 311
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c26/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c26/spec.pla",
+  "fails": 0,
+  "T": 384
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c28/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c28/spec.pla",
+  "fails": 0,
+  "T": 382
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-c29/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-c29/spec.pla",
+  "fails": 0,
+  "T": 399
+ },
+ {
+  "name": "S216-t1-select",
+  "src": "s216L/S216-t1-select-orig/best.qasm",
+  "spec": "final/stage/s216L/S216-t1-select-orig/spec.pla",
+  "fails": 0,
+  "T": 429
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c00/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c00/spec.pla",
+  "fails": 0,
+  "T": 837
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c01/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c01/spec.pla",
+  "fails": 0,
+  "T": 825
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c02/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c02/spec.pla",
+  "fails": 0,
+  "T": 932
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c03/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c03/spec.pla",
+  "fails": 0,
+  "T": 881
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c04/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c04/spec.pla",
+  "fails": 0,
+  "T": 905
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c05/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c05/spec.pla",
+  "fails": 0,
+  "T": 891
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c06/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c06/spec.pla",
+  "fails": 0,
+  "T": 874
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c08/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c08/spec.pla",
+  "fails": 0,
+  "T": 813
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c09/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c09/spec.pla",
+  "fails": 0,
+  "T": 812
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c10/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c10/spec.pla",
+  "fails": 0,
+  "T": 739
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c11/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c11/spec.pla",
+  "fails": 0,
+  "T": 797
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c12/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c12/spec.pla",
+  "fails": 0,
+  "T": 729
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c13/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c13/spec.pla",
+  "fails": 0,
+  "T": 851
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c14/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c14/spec.pla",
+  "fails": 0,
+  "T": 800
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c16/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c16/spec.pla",
+  "fails": 0,
+  "T": 841
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c17/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c17/spec.pla",
+  "fails": 0,
+  "T": 750
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c18/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c18/spec.pla",
+  "fails": 0,
+  "T": 689
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c19/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c19/spec.pla",
+  "fails": 0,
+  "T": 873
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c20/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c20/spec.pla",
+  "fails": 0,
+  "T": 836
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c21/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c21/spec.pla",
+  "fails": 0,
+  "T": 843
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c22/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c22/spec.pla",
+  "fails": 0,
+  "T": 871
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c23/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c23/spec.pla",
+  "fails": 0,
+  "T": 711
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c24/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c24/spec.pla",
+  "fails": 0,
+  "T": 760
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c25/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c25/spec.pla",
+  "fails": 0,
+  "T": 699
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c27/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c27/spec.pla",
+  "fails": 0,
+  "T": 811
+ },
+ {
+  "name": "S216-t2-full",
+  "src": "s216L/S216-t2-full-c29/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-full-c29/spec.pla",
+  "fails": 0,
+  "T": 846
+ },
+ {
+  "name": "S216-t2-select",
+  "src": "s216L/S216-t2-select-c00/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-select-c00/spec.pla",
+  "fails": 0,
+  "T": 440
+ },
+ {
+  "name": "S216-t2-select",
+  "src": "s216L/S216-t2-select-c01/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-select-c01/spec.pla",
+  "fails": 0,
+  "T": 409
+ },
+ {
+  "name": "S216-t2-select",
+  "src": "s216L/S216-t2-select-c02/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-select-c02/spec.pla",
+  "fails": 0,
+  "T": 365
+ },
+ {
+  "name": "S216-t2-select",
+  "src": "s216L/S216-t2-select-orig/best.qasm",
+  "spec": "final/stage/s216L/S216-t2-select-orig/spec.pla",
+  "fails": 0,
+  "T": 390
+ },
+ {
+  "name": "S216-t3-full",
+  "src": "s216L/S216-t3-full-c01/best.qasm",
+  "spec": "final/stage/s216L/S216-t3-full-c01/spec.pla",
+  "fails": 0,
+  "T": 981
+ },
+ {
+  "name": "S216-t3-full",
+  "src": "s216L/S216-t3-full-c04/best.qasm",
+  "spec": "final/stage/s216L/S216-t3-full-c04/spec.pla",
+  "fails": 0,
+  "T": 698
+ },
+ {
+  "name": "S648-eig-full",
+  "src": "s648/S648-eig-full/best.qasm",
+  "spec": "run_local/pla/S648-eig-full.pla",
+  "fails": 0,
+  "T": 2252
+ },
+ {
+  "name": "S648-eig-select",
+  "src": "s648/S648-eig-select/best.qasm",
+  "spec": "run_local/pla/S648-eig-select.pla",
+  "fails": 0,
+  "T": 1602
+ },
+ {
+  "name": "S648-p4-select",
+  "src": "s648/S648-p4-select/best.qasm",
+  "spec": "run_local/pla/S648-p4-select.pla",
+  "fails": 0,
+  "T": 1954
+ },
+ {
+  "name": "S648-p5-full",
+  "src": "s648/S648-p5-full/best.qasm",
+  "spec": "run_local/pla/S648-p5-full.pla",
+  "fails": 0,
+  "T": 3065
+ },
+ {
+  "name": "S648-t1-select",
+  "src": "s648/S648-t1-select/best.qasm",
+  "spec": "run_local/pla/S648-t1-select.pla",
+  "fails": 0,
+  "T": 1596
+ },
+ {
+  "name": "S648-t2-full",
+  "src": "s648/S648-t2-full/best.qasm",
+  "spec": "run_local/pla/S648-t2-full.pla",
+  "fails": 0,
+  "T": 2471
+ },
+ {
+  "name": "S648-t2-select",
+  "src": "s648/S648-t2-select/best.qasm",
+  "spec": "run_local/pla/S648-t2-select.pla",
+  "fails": 0,
+  "T": 1639
+ },
+ {
+  "name": "S648-t3-full",
+  "src": "s648/S648-t3-full/best.qasm",
+  "spec": "run_local/pla/S648-t3-full.pla",
+  "fails": 0,
+  "T": 2573
+ },
+ {
+  "name": "S648-t3-select",
+  "src": "s648/S648-t3-select/best.qasm",
+  "spec": "run_local/pla/S648-t3-select.pla",
+  "fails": 0,
+  "T": 1691
+ },
+ {
+  "name": "S648-p2-full",
+  "src": "s648/dc-S648-p2-full/best.qasm",
+  "spec": "final/dc_pla/S648-p2-full.pla",
+  "fails": 0,
+  "T": 3208
+ },
+ {
+  "name": "S648-p2-select",
+  "src": "s648/dc-S648-p2-select/best.qasm",
+  "spec": "final/dc_pla/S648-p2-select.pla",
+  "fails": 0,
+  "T": 1755
+ },
+ {
+  "name": "S648-p4-full",
+  "src": "s648/dc-S648-p4-full/best.qasm",
+  "spec": "final/dc_pla/S648-p4-full.pla",
+  "fails": 0,
+  "T": 3070
+ },
+ {
+  "name": "S648-p5-select",
+  "src": "s648/dc-S648-p5-select/best.qasm",
+  "spec": "final/dc_pla/S648-p5-select.pla",
+  "fails": 0,
+  "T": 1596
+ },
+ {
+  "name": "S648-t1-full",
+  "src": "s648/dc-S648-t1-full/best.qasm",
+  "spec": "final/dc_pla/S648-t1-full.pla",
+  "fails": 0,
+  "T": 2716
+ },
+ {
+  "name": "BO-be-full",
+  "src": "su2deep/BO-be-full-dcbin/best.qasm",
+  "spec": "final/stage/su2deep/BO-be-full-dcbin/spec.pla",
+  "fails": 0,
+  "T": 43
+ },
+ {
+  "name": "BO-be-full",
+  "src": "su2deep/BO-be-full-dcc01/best.qasm",
+  "spec": "final/stage/su2deep/BO-be-full-dcc01/spec.pla",
+  "fails": 0,
+  "T": 28
+ },
+ {
+  "name": "BO-be-select",
+  "src": "su2deep/BO-be-select-dcbin/best.qasm",
+  "spec": "final/stage/su2deep/BO-be-select-dcbin/spec.pla",
+  "fails": 0,
+  "T": 35
+ },
+ {
+  "name": "BO-be-select",
+  "src": "su2deep/BO-be-select-dcc04/best.qasm",
+  "spec": "final/stage/su2deep/BO-be-select-dcc04/spec.pla",
+  "fails": 0,
+  "T": 35
+ },
+ {
+  "name": "BO-th-full",
+  "src": "su2deep/BO-th-full-c19/best.qasm",
+  "spec": "final/stage/su2deep/BO-th-full-c19/spec.pla",
+  "fails": 0,
+  "T": 98
+ },
+ {
+  "name": "BO-th-select",
+  "src": "su2deep/BO-th-select-c03/best.qasm",
+  "spec": "final/stage/su2deep/BO-th-select-c03/spec.pla",
+  "fails": 0,
+  "T": 52
+ },
+ {
+  "name": "BO-eig-full",
+  "src": "su2sweep/BO-eig-full-c21/best.qasm",
+  "spec": "final/stage/su2sweep/BO-eig-full-c21/spec.pla",
+  "fails": 0,
+  "T": 73
+ },
+ {
+  "name": "BO-eig-select",
+  "src": "su2sweep/BO-eig-select-c01/best.qasm",
+  "spec": "final/stage/su2sweep/BO-eig-select-c01/spec.pla",
+  "fails": 0,
+  "T": 44
+ },
+ {
+  "name": "BT-be-full",
+  "src": "su2sweep/BT-be-full-c01/best.qasm",
+  "spec": "final/stage/su2sweep/BT-be-full-c01/spec.pla",
+  "fails": 0,
+  "T": 15
+ },
+ {
+  "name": "BT-be-full",
+  "src": "su2sweep/BT-be-full-orig/best.qasm",
+  "spec": "final/stage/su2sweep/BT-be-full-orig/spec.pla",
+  "fails": 0,
+  "T": 29
+ },
+ {
+  "name": "BT-be-select",
+  "src": "su2sweep/BT-be-select-orig/best.qasm",
+  "spec": "final/stage/su2sweep/BT-be-select-orig/spec.pla",
+  "fails": 0,
+  "T": 28
+ },
+ {
+  "name": "BT-th-full",
+  "src": "su2sweep/BT-th-full-c04/best.qasm",
+  "spec": "final/stage/su2sweep/BT-th-full-c04/spec.pla",
+  "fails": 0,
+  "T": 38
+ },
+ {
+  "name": "BT-th-select",
+  "src": "su2sweep/BT-th-select-orig/best.qasm",
+  "spec": "final/stage/su2sweep/BT-th-select-orig/spec.pla",
+  "fails": 0,
+  "T": 20
+ },
+ {
+  "name": "Q8-be-full",
+  "src": "su2sweep/Q8-be-full-orig/best.qasm",
+  "spec": "final/stage/su2sweep/Q8-be-full-orig/spec.pla",
+  "fails": 0,
+  "T": 7
+ },
+ {
+  "name": "Q8-th-full",
+  "src": "su2sweep/Q8-th-full-orig/best.qasm",
+  "spec": "final/stage/su2sweep/Q8-th-full-orig/spec.pla",
+  "fails": 0,
+  "T": 15
+ },
+ {
+  "name": "D27-eig-full",
+  "src": "su3codes/D27-eig-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D27-eig-full-orig/spec.pla",
+  "fails": 0,
+  "T": 56
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-orig/spec.pla",
+  "fails": 0,
+  "T": 76
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r00/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r00/spec.pla",
+  "fails": 0,
+  "T": 98
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r01/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r01/spec.pla",
+  "fails": 0,
+  "T": 77
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r02/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r02/spec.pla",
+  "fails": 0,
+  "T": 62
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r03/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r03/spec.pla",
+  "fails": 0,
+  "T": 78
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r04/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r04/spec.pla",
+  "fails": 0,
+  "T": 70
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r05/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r05/spec.pla",
+  "fails": 0,
+  "T": 67
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r06/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r06/spec.pla",
+  "fails": 0,
+  "T": 89
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r07/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r07/spec.pla",
+  "fails": 0,
+  "T": 71
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r08/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r08/spec.pla",
+  "fails": 0,
+  "T": 70
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r09/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r09/spec.pla",
+  "fails": 0,
+  "T": 78
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r10/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r10/spec.pla",
+  "fails": 0,
+  "T": 68
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r11/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r11/spec.pla",
+  "fails": 0,
+  "T": 74
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r12/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r12/spec.pla",
+  "fails": 0,
+  "T": 65
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r13/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r13/spec.pla",
+  "fails": 0,
+  "T": 76
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r14/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r14/spec.pla",
+  "fails": 0,
+  "T": 86
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r15/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r15/spec.pla",
+  "fails": 0,
+  "T": 78
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r16/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r16/spec.pla",
+  "fails": 0,
+  "T": 75
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r17/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r17/spec.pla",
+  "fails": 0,
+  "T": 71
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r18/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r18/spec.pla",
+  "fails": 0,
+  "T": 59
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r19/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r19/spec.pla",
+  "fails": 0,
+  "T": 94
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r20/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r20/spec.pla",
+  "fails": 0,
+  "T": 70
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r21/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r21/spec.pla",
+  "fails": 0,
+  "T": 94
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r22/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r22/spec.pla",
+  "fails": 0,
+  "T": 79
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r23/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r23/spec.pla",
+  "fails": 0,
+  "T": 74
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r24/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r24/spec.pla",
+  "fails": 0,
+  "T": 59
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r25/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r25/spec.pla",
+  "fails": 0,
+  "T": 67
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r26/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r26/spec.pla",
+  "fails": 0,
+  "T": 59
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r27/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r27/spec.pla",
+  "fails": 0,
+  "T": 75
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r28/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r28/spec.pla",
+  "fails": 0,
+  "T": 70
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r29/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r29/spec.pla",
+  "fails": 0,
+  "T": 62
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r30/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r30/spec.pla",
+  "fails": 0,
+  "T": 62
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r31/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r31/spec.pla",
+  "fails": 0,
+  "T": 69
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r32/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r32/spec.pla",
+  "fails": 0,
+  "T": 73
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r33/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r33/spec.pla",
+  "fails": 0,
+  "T": 75
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r34/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r34/spec.pla",
+  "fails": 0,
+  "T": 73
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r35/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r35/spec.pla",
+  "fails": 0,
+  "T": 70
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r36/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r36/spec.pla",
+  "fails": 0,
+  "T": 72
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r37/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r37/spec.pla",
+  "fails": 0,
+  "T": 75
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r38/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r38/spec.pla",
+  "fails": 0,
+  "T": 75
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r39/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r39/spec.pla",
+  "fails": 0,
+  "T": 87
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r40/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r40/spec.pla",
+  "fails": 0,
+  "T": 84
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r41/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r41/spec.pla",
+  "fails": 0,
+  "T": 65
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r42/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r42/spec.pla",
+  "fails": 0,
+  "T": 62
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r43/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r43/spec.pla",
+  "fails": 0,
+  "T": 70
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r44/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r44/spec.pla",
+  "fails": 0,
+  "T": 88
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r45/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r45/spec.pla",
+  "fails": 0,
+  "T": 62
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r46/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r46/spec.pla",
+  "fails": 0,
+  "T": 63
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r47/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r47/spec.pla",
+  "fails": 0,
+  "T": 71
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r48/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r48/spec.pla",
+  "fails": 0,
+  "T": 74
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r49/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r49/spec.pla",
+  "fails": 0,
+  "T": 68
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r50/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r50/spec.pla",
+  "fails": 0,
+  "T": 76
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r51/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r51/spec.pla",
+  "fails": 0,
+  "T": 78
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r52/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r52/spec.pla",
+  "fails": 0,
+  "T": 62
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r53/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r53/spec.pla",
+  "fails": 0,
+  "T": 82
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r54/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r54/spec.pla",
+  "fails": 0,
+  "T": 79
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r55/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r55/spec.pla",
+  "fails": 0,
+  "T": 75
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r56/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r56/spec.pla",
+  "fails": 0,
+  "T": 59
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r57/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r57/spec.pla",
+  "fails": 0,
+  "T": 92
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r58/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r58/spec.pla",
+  "fails": 0,
+  "T": 82
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3codes/D27-p2-full-r59/best.qasm",
+  "spec": "final/stage/su3codes/D27-p2-full-r59/spec.pla",
+  "fails": 0,
+  "T": 74
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c00/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c00/spec.pla",
+  "fails": 0,
+  "T": 114
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c01/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c01/spec.pla",
+  "fails": 0,
+  "T": 102
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c02/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c02/spec.pla",
+  "fails": 0,
+  "T": 125
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c03/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c03/spec.pla",
+  "fails": 0,
+  "T": 101
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c04/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c04/spec.pla",
+  "fails": 0,
+  "T": 107
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c05/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c05/spec.pla",
+  "fails": 0,
+  "T": 107
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c06/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c06/spec.pla",
+  "fails": 0,
+  "T": 99
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c07/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c07/spec.pla",
+  "fails": 0,
+  "T": 111
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c08/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c08/spec.pla",
+  "fails": 0,
+  "T": 109
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c09/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c09/spec.pla",
+  "fails": 0,
+  "T": 113
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c10/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c10/spec.pla",
+  "fails": 0,
+  "T": 107
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c11/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c11/spec.pla",
+  "fails": 0,
+  "T": 103
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c12/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c12/spec.pla",
+  "fails": 0,
+  "T": 128
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-c14/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-c14/spec.pla",
+  "fails": 0,
+  "T": 93
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3codes/D27-p4-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D27-p4-full-orig/spec.pla",
+  "fails": 0,
+  "T": 117
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c01/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c01/spec.pla",
+  "fails": 0,
+  "T": 113
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c02/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c02/spec.pla",
+  "fails": 0,
+  "T": 120
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c03/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c03/spec.pla",
+  "fails": 0,
+  "T": 131
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c04/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c04/spec.pla",
+  "fails": 0,
+  "T": 119
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c05/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c05/spec.pla",
+  "fails": 0,
+  "T": 128
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c06/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c06/spec.pla",
+  "fails": 0,
+  "T": 127
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c07/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c07/spec.pla",
+  "fails": 0,
+  "T": 111
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c08/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c08/spec.pla",
+  "fails": 0,
+  "T": 134
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c09/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c09/spec.pla",
+  "fails": 0,
+  "T": 128
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c10/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c10/spec.pla",
+  "fails": 0,
+  "T": 107
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c11/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c11/spec.pla",
+  "fails": 0,
+  "T": 117
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c12/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c12/spec.pla",
+  "fails": 0,
+  "T": 129
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c13/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c13/spec.pla",
+  "fails": 0,
+  "T": 126
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-c14/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-c14/spec.pla",
+  "fails": 0,
+  "T": 124
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3codes/D27-p5-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D27-p5-full-orig/spec.pla",
+  "fails": 0,
+  "T": 118
+ },
+ {
+  "name": "D27-t1-full",
+  "src": "su3codes/D27-t1-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D27-t1-full-orig/spec.pla",
+  "fails": 0,
+  "T": 62
+ },
+ {
+  "name": "D27-t2-full",
+  "src": "su3codes/D27-t2-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D27-t2-full-orig/spec.pla",
+  "fails": 0,
+  "T": 62
+ },
+ {
+  "name": "D27-t3-full",
+  "src": "su3codes/D27-t3-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D27-t3-full-orig/spec.pla",
+  "fails": 0,
+  "T": 62
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c01/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c01/spec.pla",
+  "fails": 0,
+  "T": 147
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c02/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c02/spec.pla",
+  "fails": 0,
+  "T": 165
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c03/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c03/spec.pla",
+  "fails": 0,
+  "T": 152
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c04/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c04/spec.pla",
+  "fails": 0,
+  "T": 136
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c05/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c05/spec.pla",
+  "fails": 0,
+  "T": 254
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c06/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c06/spec.pla",
+  "fails": 0,
+  "T": 154
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c07/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c07/spec.pla",
+  "fails": 0,
+  "T": 175
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c08/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c08/spec.pla",
+  "fails": 0,
+  "T": 190
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c09/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c09/spec.pla",
+  "fails": 0,
+  "T": 139
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c10/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c10/spec.pla",
+  "fails": 0,
+  "T": 163
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c11/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c11/spec.pla",
+  "fails": 0,
+  "T": 154
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c12/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c12/spec.pla",
+  "fails": 0,
+  "T": 150
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c13/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c13/spec.pla",
+  "fails": 0,
+  "T": 166
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c14/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c14/spec.pla",
+  "fails": 0,
+  "T": 183
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c15/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c15/spec.pla",
+  "fails": 0,
+  "T": 141
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c16/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c16/spec.pla",
+  "fails": 0,
+  "T": 187
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c17/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c17/spec.pla",
+  "fails": 0,
+  "T": 141
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c18/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c18/spec.pla",
+  "fails": 0,
+  "T": 142
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c19/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c19/spec.pla",
+  "fails": 0,
+  "T": 206
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c20/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c20/spec.pla",
+  "fails": 0,
+  "T": 164
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c21/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c21/spec.pla",
+  "fails": 0,
+  "T": 133
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c22/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c22/spec.pla",
+  "fails": 0,
+  "T": 158
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c23/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c23/spec.pla",
+  "fails": 0,
+  "T": 157
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c24/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c24/spec.pla",
+  "fails": 0,
+  "T": 124
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c25/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c25/spec.pla",
+  "fails": 0,
+  "T": 182
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c26/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c26/spec.pla",
+  "fails": 0,
+  "T": 182
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c27/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c27/spec.pla",
+  "fails": 0,
+  "T": 133
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c28/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c28/spec.pla",
+  "fails": 0,
+  "T": 173
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-c29/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-c29/spec.pla",
+  "fails": 0,
+  "T": 134
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3codes/D54-eig-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-full-orig/spec.pla",
+  "fails": 0,
+  "T": 134
+ },
+ {
+  "name": "D54-eig-select",
+  "src": "su3codes/D54-eig-select-c00/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-select-c00/spec.pla",
+  "fails": 0,
+  "T": 94
+ },
+ {
+  "name": "D54-eig-select",
+  "src": "su3codes/D54-eig-select-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-eig-select-orig/spec.pla",
+  "fails": 0,
+  "T": 112
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-orig/spec.pla",
+  "fails": 0,
+  "T": 244
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r00/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r00/spec.pla",
+  "fails": 0,
+  "T": 239
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r01/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r01/spec.pla",
+  "fails": 0,
+  "T": 230
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r02/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r02/spec.pla",
+  "fails": 0,
+  "T": 189
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r03/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r03/spec.pla",
+  "fails": 0,
+  "T": 222
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r04/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r04/spec.pla",
+  "fails": 0,
+  "T": 254
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r05/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r05/spec.pla",
+  "fails": 0,
+  "T": 247
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r06/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r06/spec.pla",
+  "fails": 0,
+  "T": 247
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r07/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r07/spec.pla",
+  "fails": 0,
+  "T": 210
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r08/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r08/spec.pla",
+  "fails": 0,
+  "T": 198
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r09/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r09/spec.pla",
+  "fails": 0,
+  "T": 221
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r10/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r10/spec.pla",
+  "fails": 0,
+  "T": 217
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r11/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r11/spec.pla",
+  "fails": 0,
+  "T": 179
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r12/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r12/spec.pla",
+  "fails": 0,
+  "T": 196
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r13/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r13/spec.pla",
+  "fails": 0,
+  "T": 192
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r14/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r14/spec.pla",
+  "fails": 0,
+  "T": 214
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r15/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r15/spec.pla",
+  "fails": 0,
+  "T": 198
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r16/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r16/spec.pla",
+  "fails": 0,
+  "T": 235
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r17/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r17/spec.pla",
+  "fails": 0,
+  "T": 167
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r18/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r18/spec.pla",
+  "fails": 0,
+  "T": 163
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r19/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r19/spec.pla",
+  "fails": 0,
+  "T": 224
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r20/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r20/spec.pla",
+  "fails": 0,
+  "T": 205
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r21/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r21/spec.pla",
+  "fails": 0,
+  "T": 227
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r22/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r22/spec.pla",
+  "fails": 0,
+  "T": 202
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r23/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r23/spec.pla",
+  "fails": 0,
+  "T": 263
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r24/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r24/spec.pla",
+  "fails": 0,
+  "T": 172
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r25/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r25/spec.pla",
+  "fails": 0,
+  "T": 230
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r26/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r26/spec.pla",
+  "fails": 0,
+  "T": 203
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r27/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r27/spec.pla",
+  "fails": 0,
+  "T": 185
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r28/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r28/spec.pla",
+  "fails": 0,
+  "T": 215
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r29/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r29/spec.pla",
+  "fails": 0,
+  "T": 198
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r30/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r30/spec.pla",
+  "fails": 0,
+  "T": 217
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r31/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r31/spec.pla",
+  "fails": 0,
+  "T": 202
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r32/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r32/spec.pla",
+  "fails": 0,
+  "T": 242
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r33/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r33/spec.pla",
+  "fails": 0,
+  "T": 236
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r34/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r34/spec.pla",
+  "fails": 0,
+  "T": 169
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r35/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r35/spec.pla",
+  "fails": 0,
+  "T": 203
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r36/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r36/spec.pla",
+  "fails": 0,
+  "T": 245
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r37/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r37/spec.pla",
+  "fails": 0,
+  "T": 199
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r38/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r38/spec.pla",
+  "fails": 0,
+  "T": 207
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r39/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r39/spec.pla",
+  "fails": 0,
+  "T": 196
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r40/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r40/spec.pla",
+  "fails": 0,
+  "T": 188
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r41/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r41/spec.pla",
+  "fails": 0,
+  "T": 193
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r42/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r42/spec.pla",
+  "fails": 0,
+  "T": 250
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r43/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r43/spec.pla",
+  "fails": 0,
+  "T": 222
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r44/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r44/spec.pla",
+  "fails": 0,
+  "T": 197
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r45/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r45/spec.pla",
+  "fails": 0,
+  "T": 189
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r46/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r46/spec.pla",
+  "fails": 0,
+  "T": 182
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r47/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r47/spec.pla",
+  "fails": 0,
+  "T": 198
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r48/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r48/spec.pla",
+  "fails": 0,
+  "T": 195
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r49/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r49/spec.pla",
+  "fails": 0,
+  "T": 228
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r50/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r50/spec.pla",
+  "fails": 0,
+  "T": 230
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r51/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r51/spec.pla",
+  "fails": 0,
+  "T": 215
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r52/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r52/spec.pla",
+  "fails": 0,
+  "T": 238
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r53/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r53/spec.pla",
+  "fails": 0,
+  "T": 260
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r54/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r54/spec.pla",
+  "fails": 0,
+  "T": 206
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r55/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r55/spec.pla",
+  "fails": 0,
+  "T": 211
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r56/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r56/spec.pla",
+  "fails": 0,
+  "T": 223
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r57/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r57/spec.pla",
+  "fails": 0,
+  "T": 223
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r58/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r58/spec.pla",
+  "fails": 0,
+  "T": 238
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3codes/D54-p2-full-r59/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-full-r59/spec.pla",
+  "fails": 0,
+  "T": 255
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-orig/spec.pla",
+  "fails": 0,
+  "T": 106
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r00/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r00/spec.pla",
+  "fails": 0,
+  "T": 130
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r01/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r01/spec.pla",
+  "fails": 0,
+  "T": 94
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r02/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r02/spec.pla",
+  "fails": 0,
+  "T": 120
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r03/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r03/spec.pla",
+  "fails": 0,
+  "T": 95
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r04/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r04/spec.pla",
+  "fails": 0,
+  "T": 94
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r05/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r05/spec.pla",
+  "fails": 0,
+  "T": 115
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r06/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r06/spec.pla",
+  "fails": 0,
+  "T": 128
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r07/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r07/spec.pla",
+  "fails": 0,
+  "T": 78
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r08/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r08/spec.pla",
+  "fails": 0,
+  "T": 95
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r09/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r09/spec.pla",
+  "fails": 0,
+  "T": 113
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r10/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r10/spec.pla",
+  "fails": 0,
+  "T": 126
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r11/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r11/spec.pla",
+  "fails": 0,
+  "T": 111
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r12/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r12/spec.pla",
+  "fails": 0,
+  "T": 111
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r13/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r13/spec.pla",
+  "fails": 0,
+  "T": 86
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r14/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r14/spec.pla",
+  "fails": 0,
+  "T": 96
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r15/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r15/spec.pla",
+  "fails": 0,
+  "T": 79
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r16/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r16/spec.pla",
+  "fails": 0,
+  "T": 100
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r17/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r17/spec.pla",
+  "fails": 0,
+  "T": 87
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r18/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r18/spec.pla",
+  "fails": 0,
+  "T": 102
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r19/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r19/spec.pla",
+  "fails": 0,
+  "T": 99
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r20/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r20/spec.pla",
+  "fails": 0,
+  "T": 96
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r21/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r21/spec.pla",
+  "fails": 0,
+  "T": 98
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r22/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r22/spec.pla",
+  "fails": 0,
+  "T": 91
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r23/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r23/spec.pla",
+  "fails": 0,
+  "T": 117
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r24/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r24/spec.pla",
+  "fails": 0,
+  "T": 103
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r25/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r25/spec.pla",
+  "fails": 0,
+  "T": 94
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r26/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r26/spec.pla",
+  "fails": 0,
+  "T": 91
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r27/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r27/spec.pla",
+  "fails": 0,
+  "T": 87
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r28/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r28/spec.pla",
+  "fails": 0,
+  "T": 102
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r29/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r29/spec.pla",
+  "fails": 0,
+  "T": 119
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r30/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r30/spec.pla",
+  "fails": 0,
+  "T": 117
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r31/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r31/spec.pla",
+  "fails": 0,
+  "T": 117
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r32/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r32/spec.pla",
+  "fails": 0,
+  "T": 100
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r33/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r33/spec.pla",
+  "fails": 0,
+  "T": 86
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r34/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r34/spec.pla",
+  "fails": 0,
+  "T": 103
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r35/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r35/spec.pla",
+  "fails": 0,
+  "T": 115
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r36/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r36/spec.pla",
+  "fails": 0,
+  "T": 103
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r37/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r37/spec.pla",
+  "fails": 0,
+  "T": 110
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r38/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r38/spec.pla",
+  "fails": 0,
+  "T": 101
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r39/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r39/spec.pla",
+  "fails": 0,
+  "T": 100
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r40/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r40/spec.pla",
+  "fails": 0,
+  "T": 103
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r41/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r41/spec.pla",
+  "fails": 0,
+  "T": 107
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r42/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r42/spec.pla",
+  "fails": 0,
+  "T": 115
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r43/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r43/spec.pla",
+  "fails": 0,
+  "T": 99
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r44/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r44/spec.pla",
+  "fails": 0,
+  "T": 110
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r45/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r45/spec.pla",
+  "fails": 0,
+  "T": 114
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r46/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r46/spec.pla",
+  "fails": 0,
+  "T": 93
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r47/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r47/spec.pla",
+  "fails": 0,
+  "T": 103
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r48/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r48/spec.pla",
+  "fails": 0,
+  "T": 110
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r49/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r49/spec.pla",
+  "fails": 0,
+  "T": 95
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r50/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r50/spec.pla",
+  "fails": 0,
+  "T": 112
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r51/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r51/spec.pla",
+  "fails": 0,
+  "T": 113
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r52/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r52/spec.pla",
+  "fails": 0,
+  "T": 103
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r53/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r53/spec.pla",
+  "fails": 0,
+  "T": 100
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r54/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r54/spec.pla",
+  "fails": 0,
+  "T": 95
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r55/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r55/spec.pla",
+  "fails": 0,
+  "T": 111
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r56/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r56/spec.pla",
+  "fails": 0,
+  "T": 97
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r57/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r57/spec.pla",
+  "fails": 0,
+  "T": 102
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r58/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r58/spec.pla",
+  "fails": 0,
+  "T": 105
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3codes/D54-p2-select-r59/best.qasm",
+  "spec": "final/stage/su3codes/D54-p2-select-r59/spec.pla",
+  "fails": 0,
+  "T": 90
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-orig/spec.pla",
+  "fails": 0,
+  "T": 256
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r00/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r00/spec.pla",
+  "fails": 0,
+  "T": 317
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r01/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r01/spec.pla",
+  "fails": 0,
+  "T": 284
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r02/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r02/spec.pla",
+  "fails": 0,
+  "T": 250
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r03/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r03/spec.pla",
+  "fails": 0,
+  "T": 292
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r04/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r04/spec.pla",
+  "fails": 0,
+  "T": 254
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r05/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r05/spec.pla",
+  "fails": 0,
+  "T": 323
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r06/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r06/spec.pla",
+  "fails": 0,
+  "T": 333
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r07/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r07/spec.pla",
+  "fails": 0,
+  "T": 285
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r08/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r08/spec.pla",
+  "fails": 0,
+  "T": 298
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r09/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r09/spec.pla",
+  "fails": 0,
+  "T": 310
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r10/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r10/spec.pla",
+  "fails": 0,
+  "T": 270
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r11/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r11/spec.pla",
+  "fails": 0,
+  "T": 286
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r12/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r12/spec.pla",
+  "fails": 0,
+  "T": 267
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r13/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r13/spec.pla",
+  "fails": 0,
+  "T": 246
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r14/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r14/spec.pla",
+  "fails": 0,
+  "T": 280
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r15/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r15/spec.pla",
+  "fails": 0,
+  "T": 258
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r16/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r16/spec.pla",
+  "fails": 0,
+  "T": 307
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r17/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r17/spec.pla",
+  "fails": 0,
+  "T": 244
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r18/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r18/spec.pla",
+  "fails": 0,
+  "T": 246
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r19/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r19/spec.pla",
+  "fails": 0,
+  "T": 298
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r20/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r20/spec.pla",
+  "fails": 0,
+  "T": 285
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r21/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r21/spec.pla",
+  "fails": 0,
+  "T": 273
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r22/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r22/spec.pla",
+  "fails": 0,
+  "T": 260
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r23/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r23/spec.pla",
+  "fails": 0,
+  "T": 320
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r24/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r24/spec.pla",
+  "fails": 0,
+  "T": 309
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r25/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r25/spec.pla",
+  "fails": 0,
+  "T": 291
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r26/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r26/spec.pla",
+  "fails": 0,
+  "T": 296
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r27/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r27/spec.pla",
+  "fails": 0,
+  "T": 324
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r28/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r28/spec.pla",
+  "fails": 0,
+  "T": 307
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r29/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r29/spec.pla",
+  "fails": 0,
+  "T": 322
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r30/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r30/spec.pla",
+  "fails": 0,
+  "T": 275
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r31/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r31/spec.pla",
+  "fails": 0,
+  "T": 265
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r32/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r32/spec.pla",
+  "fails": 0,
+  "T": 320
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r33/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r33/spec.pla",
+  "fails": 0,
+  "T": 296
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r34/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r34/spec.pla",
+  "fails": 0,
+  "T": 309
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r35/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r35/spec.pla",
+  "fails": 0,
+  "T": 296
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r36/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r36/spec.pla",
+  "fails": 0,
+  "T": 284
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r37/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r37/spec.pla",
+  "fails": 0,
+  "T": 302
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r38/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r38/spec.pla",
+  "fails": 0,
+  "T": 334
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r39/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r39/spec.pla",
+  "fails": 0,
+  "T": 282
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r40/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r40/spec.pla",
+  "fails": 0,
+  "T": 301
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r41/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r41/spec.pla",
+  "fails": 0,
+  "T": 284
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r42/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r42/spec.pla",
+  "fails": 0,
+  "T": 237
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r43/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r43/spec.pla",
+  "fails": 0,
+  "T": 311
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r44/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r44/spec.pla",
+  "fails": 0,
+  "T": 291
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r45/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r45/spec.pla",
+  "fails": 0,
+  "T": 298
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r46/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r46/spec.pla",
+  "fails": 0,
+  "T": 300
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r47/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r47/spec.pla",
+  "fails": 0,
+  "T": 302
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r48/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r48/spec.pla",
+  "fails": 0,
+  "T": 282
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r49/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r49/spec.pla",
+  "fails": 0,
+  "T": 294
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r50/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r50/spec.pla",
+  "fails": 0,
+  "T": 299
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r51/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r51/spec.pla",
+  "fails": 0,
+  "T": 273
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r52/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r52/spec.pla",
+  "fails": 0,
+  "T": 237
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r53/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r53/spec.pla",
+  "fails": 0,
+  "T": 278
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r54/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r54/spec.pla",
+  "fails": 0,
+  "T": 336
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r55/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r55/spec.pla",
+  "fails": 0,
+  "T": 270
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r56/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r56/spec.pla",
+  "fails": 0,
+  "T": 270
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r57/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r57/spec.pla",
+  "fails": 0,
+  "T": 292
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r58/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r58/spec.pla",
+  "fails": 0,
+  "T": 303
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3codes/D54-p4-full-r59/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r59/spec.pla",
+  "fails": 0,
+  "T": 319
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-orig/spec.pla",
+  "fails": 0,
+  "T": 134
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r00/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r00/spec.pla",
+  "fails": 0,
+  "T": 125
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r01/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r01/spec.pla",
+  "fails": 0,
+  "T": 158
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r02/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r02/spec.pla",
+  "fails": 0,
+  "T": 134
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r03/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r03/spec.pla",
+  "fails": 0,
+  "T": 158
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r04/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r04/spec.pla",
+  "fails": 0,
+  "T": 155
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r05/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r05/spec.pla",
+  "fails": 0,
+  "T": 127
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r06/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r06/spec.pla",
+  "fails": 0,
+  "T": 145
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r07/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r07/spec.pla",
+  "fails": 0,
+  "T": 104
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r08/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r08/spec.pla",
+  "fails": 0,
+  "T": 158
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r09/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r09/spec.pla",
+  "fails": 0,
+  "T": 123
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r10/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r10/spec.pla",
+  "fails": 0,
+  "T": 140
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r11/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r11/spec.pla",
+  "fails": 0,
+  "T": 157
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r12/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r12/spec.pla",
+  "fails": 0,
+  "T": 150
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r13/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r13/spec.pla",
+  "fails": 0,
+  "T": 157
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r14/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r14/spec.pla",
+  "fails": 0,
+  "T": 158
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r15/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r15/spec.pla",
+  "fails": 0,
+  "T": 134
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r16/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r16/spec.pla",
+  "fails": 0,
+  "T": 114
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r17/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r17/spec.pla",
+  "fails": 0,
+  "T": 167
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r18/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r18/spec.pla",
+  "fails": 0,
+  "T": 126
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r19/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r19/spec.pla",
+  "fails": 0,
+  "T": 157
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r20/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r20/spec.pla",
+  "fails": 0,
+  "T": 141
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r21/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r21/spec.pla",
+  "fails": 0,
+  "T": 127
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r22/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r22/spec.pla",
+  "fails": 0,
+  "T": 146
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r23/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r23/spec.pla",
+  "fails": 0,
+  "T": 131
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r24/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r24/spec.pla",
+  "fails": 0,
+  "T": 140
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r25/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r25/spec.pla",
+  "fails": 0,
+  "T": 128
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r26/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r26/spec.pla",
+  "fails": 0,
+  "T": 125
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r27/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r27/spec.pla",
+  "fails": 0,
+  "T": 141
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r28/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r28/spec.pla",
+  "fails": 0,
+  "T": 146
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r29/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r29/spec.pla",
+  "fails": 0,
+  "T": 138
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r30/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r30/spec.pla",
+  "fails": 0,
+  "T": 139
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r31/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r31/spec.pla",
+  "fails": 0,
+  "T": 143
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r32/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r32/spec.pla",
+  "fails": 0,
+  "T": 156
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r33/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r33/spec.pla",
+  "fails": 0,
+  "T": 120
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r34/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r34/spec.pla",
+  "fails": 0,
+  "T": 147
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r35/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r35/spec.pla",
+  "fails": 0,
+  "T": 155
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r36/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r36/spec.pla",
+  "fails": 0,
+  "T": 140
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r37/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r37/spec.pla",
+  "fails": 0,
+  "T": 158
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r38/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r38/spec.pla",
+  "fails": 0,
+  "T": 147
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r39/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r39/spec.pla",
+  "fails": 0,
+  "T": 147
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r40/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r40/spec.pla",
+  "fails": 0,
+  "T": 145
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r41/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r41/spec.pla",
+  "fails": 0,
+  "T": 151
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r42/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r42/spec.pla",
+  "fails": 0,
+  "T": 139
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r43/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r43/spec.pla",
+  "fails": 0,
+  "T": 140
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r44/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r44/spec.pla",
+  "fails": 0,
+  "T": 146
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r45/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r45/spec.pla",
+  "fails": 0,
+  "T": 119
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r46/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r46/spec.pla",
+  "fails": 0,
+  "T": 122
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r47/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r47/spec.pla",
+  "fails": 0,
+  "T": 125
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r48/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r48/spec.pla",
+  "fails": 0,
+  "T": 144
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r49/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r49/spec.pla",
+  "fails": 0,
+  "T": 146
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r50/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r50/spec.pla",
+  "fails": 0,
+  "T": 135
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r51/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r51/spec.pla",
+  "fails": 0,
+  "T": 119
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r52/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r52/spec.pla",
+  "fails": 0,
+  "T": 143
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r53/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r53/spec.pla",
+  "fails": 0,
+  "T": 147
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r54/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r54/spec.pla",
+  "fails": 0,
+  "T": 134
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r55/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r55/spec.pla",
+  "fails": 0,
+  "T": 158
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r56/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r56/spec.pla",
+  "fails": 0,
+  "T": 157
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r57/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r57/spec.pla",
+  "fails": 0,
+  "T": 141
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r58/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r58/spec.pla",
+  "fails": 0,
+  "T": 149
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3codes/D54-p4-select-r59/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-select-r59/spec.pla",
+  "fails": 0,
+  "T": 128
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-orig/spec.pla",
+  "fails": 0,
+  "T": 340
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r00/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r00/spec.pla",
+  "fails": 0,
+  "T": 342
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r01/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r01/spec.pla",
+  "fails": 0,
+  "T": 320
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r02/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r02/spec.pla",
+  "fails": 0,
+  "T": 311
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r03/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r03/spec.pla",
+  "fails": 0,
+  "T": 331
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r04/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r04/spec.pla",
+  "fails": 0,
+  "T": 342
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r05/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r05/spec.pla",
+  "fails": 0,
+  "T": 313
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r06/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r06/spec.pla",
+  "fails": 0,
+  "T": 286
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r07/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r07/spec.pla",
+  "fails": 0,
+  "T": 326
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r08/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r08/spec.pla",
+  "fails": 0,
+  "T": 284
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r09/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r09/spec.pla",
+  "fails": 0,
+  "T": 333
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r10/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r10/spec.pla",
+  "fails": 0,
+  "T": 356
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r11/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r11/spec.pla",
+  "fails": 0,
+  "T": 315
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r12/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r12/spec.pla",
+  "fails": 0,
+  "T": 344
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r13/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r13/spec.pla",
+  "fails": 0,
+  "T": 332
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r14/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r14/spec.pla",
+  "fails": 0,
+  "T": 318
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r15/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r15/spec.pla",
+  "fails": 0,
+  "T": 370
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r16/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r16/spec.pla",
+  "fails": 0,
+  "T": 363
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r17/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r17/spec.pla",
+  "fails": 0,
+  "T": 329
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r18/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r18/spec.pla",
+  "fails": 0,
+  "T": 309
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r19/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r19/spec.pla",
+  "fails": 0,
+  "T": 261
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r20/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r20/spec.pla",
+  "fails": 0,
+  "T": 353
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r21/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r21/spec.pla",
+  "fails": 0,
+  "T": 296
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r22/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r22/spec.pla",
+  "fails": 0,
+  "T": 273
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r23/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r23/spec.pla",
+  "fails": 0,
+  "T": 333
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r24/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r24/spec.pla",
+  "fails": 0,
+  "T": 273
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r25/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r25/spec.pla",
+  "fails": 0,
+  "T": 317
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r26/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r26/spec.pla",
+  "fails": 0,
+  "T": 321
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r27/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r27/spec.pla",
+  "fails": 0,
+  "T": 321
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r28/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r28/spec.pla",
+  "fails": 0,
+  "T": 350
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r29/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r29/spec.pla",
+  "fails": 0,
+  "T": 300
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r30/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r30/spec.pla",
+  "fails": 0,
+  "T": 357
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r31/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r31/spec.pla",
+  "fails": 0,
+  "T": 271
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r32/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r32/spec.pla",
+  "fails": 0,
+  "T": 256
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r33/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r33/spec.pla",
+  "fails": 0,
+  "T": 354
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r34/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r34/spec.pla",
+  "fails": 0,
+  "T": 306
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r35/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r35/spec.pla",
+  "fails": 0,
+  "T": 309
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r36/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r36/spec.pla",
+  "fails": 0,
+  "T": 300
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r37/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r37/spec.pla",
+  "fails": 0,
+  "T": 301
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r38/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r38/spec.pla",
+  "fails": 0,
+  "T": 297
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r39/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r39/spec.pla",
+  "fails": 0,
+  "T": 365
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r40/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r40/spec.pla",
+  "fails": 0,
+  "T": 356
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r41/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r41/spec.pla",
+  "fails": 0,
+  "T": 258
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r42/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r42/spec.pla",
+  "fails": 0,
+  "T": 298
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r43/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r43/spec.pla",
+  "fails": 0,
+  "T": 325
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r44/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r44/spec.pla",
+  "fails": 0,
+  "T": 292
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r45/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r45/spec.pla",
+  "fails": 0,
+  "T": 336
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r46/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r46/spec.pla",
+  "fails": 0,
+  "T": 366
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r47/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r47/spec.pla",
+  "fails": 0,
+  "T": 328
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r48/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r48/spec.pla",
+  "fails": 0,
+  "T": 325
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r49/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r49/spec.pla",
+  "fails": 0,
+  "T": 325
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r50/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r50/spec.pla",
+  "fails": 0,
+  "T": 352
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r51/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r51/spec.pla",
+  "fails": 0,
+  "T": 338
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r52/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r52/spec.pla",
+  "fails": 0,
+  "T": 362
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r53/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r53/spec.pla",
+  "fails": 0,
+  "T": 276
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r54/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r54/spec.pla",
+  "fails": 0,
+  "T": 278
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r55/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r55/spec.pla",
+  "fails": 0,
+  "T": 314
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r56/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r56/spec.pla",
+  "fails": 0,
+  "T": 320
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r57/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r57/spec.pla",
+  "fails": 0,
+  "T": 255
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r58/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r58/spec.pla",
+  "fails": 0,
+  "T": 319
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3codes/D54-p5-full-r59/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r59/spec.pla",
+  "fails": 0,
+  "T": 308
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-orig/spec.pla",
+  "fails": 0,
+  "T": 243
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r00/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r00/spec.pla",
+  "fails": 0,
+  "T": 211
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r01/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r01/spec.pla",
+  "fails": 0,
+  "T": 215
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r02/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r02/spec.pla",
+  "fails": 0,
+  "T": 229
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r03/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r03/spec.pla",
+  "fails": 0,
+  "T": 222
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r04/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r04/spec.pla",
+  "fails": 0,
+  "T": 214
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r05/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r05/spec.pla",
+  "fails": 0,
+  "T": 208
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r06/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r06/spec.pla",
+  "fails": 0,
+  "T": 194
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r07/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r07/spec.pla",
+  "fails": 0,
+  "T": 208
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r08/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r08/spec.pla",
+  "fails": 0,
+  "T": 215
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r09/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r09/spec.pla",
+  "fails": 0,
+  "T": 218
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r10/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r10/spec.pla",
+  "fails": 0,
+  "T": 225
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r11/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r11/spec.pla",
+  "fails": 0,
+  "T": 234
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r12/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r12/spec.pla",
+  "fails": 0,
+  "T": 214
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r13/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r13/spec.pla",
+  "fails": 0,
+  "T": 233
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r14/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r14/spec.pla",
+  "fails": 0,
+  "T": 210
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r15/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r15/spec.pla",
+  "fails": 0,
+  "T": 217
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r16/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r16/spec.pla",
+  "fails": 0,
+  "T": 227
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r17/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r17/spec.pla",
+  "fails": 0,
+  "T": 220
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r18/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r18/spec.pla",
+  "fails": 0,
+  "T": 238
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r19/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r19/spec.pla",
+  "fails": 0,
+  "T": 187
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r20/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r20/spec.pla",
+  "fails": 0,
+  "T": 226
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r21/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r21/spec.pla",
+  "fails": 0,
+  "T": 231
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r22/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r22/spec.pla",
+  "fails": 0,
+  "T": 183
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r23/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r23/spec.pla",
+  "fails": 0,
+  "T": 223
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r24/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r24/spec.pla",
+  "fails": 0,
+  "T": 192
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r25/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r25/spec.pla",
+  "fails": 0,
+  "T": 215
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r26/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r26/spec.pla",
+  "fails": 0,
+  "T": 226
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r27/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r27/spec.pla",
+  "fails": 0,
+  "T": 207
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r28/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r28/spec.pla",
+  "fails": 0,
+  "T": 240
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r29/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r29/spec.pla",
+  "fails": 0,
+  "T": 214
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r30/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r30/spec.pla",
+  "fails": 0,
+  "T": 252
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r31/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r31/spec.pla",
+  "fails": 0,
+  "T": 218
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r32/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r32/spec.pla",
+  "fails": 0,
+  "T": 226
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r33/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r33/spec.pla",
+  "fails": 0,
+  "T": 220
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r34/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r34/spec.pla",
+  "fails": 0,
+  "T": 219
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r35/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r35/spec.pla",
+  "fails": 0,
+  "T": 206
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r36/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r36/spec.pla",
+  "fails": 0,
+  "T": 227
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r37/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r37/spec.pla",
+  "fails": 0,
+  "T": 228
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r38/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r38/spec.pla",
+  "fails": 0,
+  "T": 216
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r39/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r39/spec.pla",
+  "fails": 0,
+  "T": 215
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r40/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r40/spec.pla",
+  "fails": 0,
+  "T": 222
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r41/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r41/spec.pla",
+  "fails": 0,
+  "T": 226
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r42/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r42/spec.pla",
+  "fails": 0,
+  "T": 211
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r43/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r43/spec.pla",
+  "fails": 0,
+  "T": 228
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r44/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r44/spec.pla",
+  "fails": 0,
+  "T": 227
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r45/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r45/spec.pla",
+  "fails": 0,
+  "T": 201
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r46/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r46/spec.pla",
+  "fails": 0,
+  "T": 200
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r47/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r47/spec.pla",
+  "fails": 0,
+  "T": 186
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r48/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r48/spec.pla",
+  "fails": 0,
+  "T": 213
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r49/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r49/spec.pla",
+  "fails": 0,
+  "T": 212
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r50/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r50/spec.pla",
+  "fails": 0,
+  "T": 189
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r51/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r51/spec.pla",
+  "fails": 0,
+  "T": 234
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r52/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r52/spec.pla",
+  "fails": 0,
+  "T": 235
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r53/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r53/spec.pla",
+  "fails": 0,
+  "T": 216
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r54/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r54/spec.pla",
+  "fails": 0,
+  "T": 211
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r55/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r55/spec.pla",
+  "fails": 0,
+  "T": 201
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r56/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r56/spec.pla",
+  "fails": 0,
+  "T": 243
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r57/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r57/spec.pla",
+  "fails": 0,
+  "T": 211
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r58/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r58/spec.pla",
+  "fails": 0,
+  "T": 224
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3codes/D54-p5-select-r59/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-select-r59/spec.pla",
+  "fails": 0,
+  "T": 216
+ },
+ {
+  "name": "D54-t1-full",
+  "src": "su3codes/D54-t1-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-t1-full-orig/spec.pla",
+  "fails": 0,
+  "T": 134
+ },
+ {
+  "name": "D54-t1-select",
+  "src": "su3codes/D54-t1-select-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-t1-select-orig/spec.pla",
+  "fails": 0,
+  "T": 119
+ },
+ {
+  "name": "D54-t2-full",
+  "src": "su3codes/D54-t2-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-t2-full-orig/spec.pla",
+  "fails": 0,
+  "T": 147
+ },
+ {
+  "name": "D54-t2-select",
+  "src": "su3codes/D54-t2-select-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-t2-select-orig/spec.pla",
+  "fails": 0,
+  "T": 83
+ },
+ {
+  "name": "D54-t3-full",
+  "src": "su3codes/D54-t3-full-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-t3-full-orig/spec.pla",
+  "fails": 0,
+  "T": 126
+ },
+ {
+  "name": "D54-t3-select",
+  "src": "su3codes/D54-t3-select-orig/best.qasm",
+  "spec": "final/stage/su3codes/D54-t3-select-orig/spec.pla",
+  "fails": 0,
+  "T": 105
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3dc/D27-p2-full/best.qasm",
+  "spec": "final/dc_pla/D27-p2-full.pla",
+  "fails": 0,
+  "T": 23
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3dc/D27-p4-full/best.qasm",
+  "spec": "final/dc_pla/D27-p4-full.pla",
+  "fails": 0,
+  "T": 37
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3dc/D27-p5-full/best.qasm",
+  "spec": "final/dc_pla/D27-p5-full.pla",
+  "fails": 0,
+  "T": 66
+ },
+ {
+  "name": "D27-t1-full",
+  "src": "su3dc/D27-t1-full/best.qasm",
+  "spec": "final/dc_pla/D27-t1-full.pla",
+  "fails": 0,
+  "T": 23
+ },
+ {
+  "name": "D27-t2-full",
+  "src": "su3dc/D27-t2-full/best.qasm",
+  "spec": "final/dc_pla/D27-t2-full.pla",
+  "fails": 0,
+  "T": 23
+ },
+ {
+  "name": "D27-t3-full",
+  "src": "su3dc/D27-t3-full/best.qasm",
+  "spec": "final/dc_pla/D27-t3-full.pla",
+  "fails": 0,
+  "T": 31
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3dc/D54-p2-full/best.qasm",
+  "spec": "final/dc_pla/D54-p2-full.pla",
+  "fails": 0,
+  "T": 62
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3dc/D54-p2-select/best.qasm",
+  "spec": "final/dc_pla/D54-p2-select.pla",
+  "fails": 0,
+  "T": 46
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3dc/D54-p4-full/best.qasm",
+  "spec": "final/dc_pla/D54-p4-full.pla",
+  "fails": 0,
+  "T": 256
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3dc/D54-p4-select/best.qasm",
+  "spec": "final/dc_pla/D54-p4-select.pla",
+  "fails": 0,
+  "T": 134
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3dc/D54-p5-full/best.qasm",
+  "spec": "final/dc_pla/D54-p5-full.pla",
+  "fails": 0,
+  "T": 340
+ },
+ {
+  "name": "D54-t1-full",
+  "src": "su3dc/D54-t1-full/best.qasm",
+  "spec": "final/dc_pla/D54-t1-full.pla",
+  "fails": 0,
+  "T": 86
+ },
+ {
+  "name": "D54-t1-select",
+  "src": "su3dc/D54-t1-select/best.qasm",
+  "spec": "final/dc_pla/D54-t1-select.pla",
+  "fails": 0,
+  "T": 47
+ },
+ {
+  "name": "D54-t2-full",
+  "src": "su3dc/D54-t2-full/best.qasm",
+  "spec": "final/dc_pla/D54-t2-full.pla",
+  "fails": 0,
+  "T": 37
+ },
+ {
+  "name": "D54-t2-select",
+  "src": "su3dc/D54-t2-select/best.qasm",
+  "spec": "final/dc_pla/D54-t2-select.pla",
+  "fails": 0,
+  "T": 8
+ },
+ {
+  "name": "D54-t3-full",
+  "src": "su3dc/D54-t3-full/best.qasm",
+  "spec": "final/dc_pla/D54-t3-full.pla",
+  "fails": 0,
+  "T": 68
+ },
+ {
+  "name": "S108-p2-full",
+  "src": "su3dc/S108-p2-full/best.qasm",
+  "spec": "final/dc_pla/S108-p2-full.pla",
+  "fails": 0,
+  "T": 553
+ },
+ {
+  "name": "S108-p2-select",
+  "src": "su3dc/S108-p2-select/best.qasm",
+  "spec": "final/dc_pla/S108-p2-select.pla",
+  "fails": 0,
+  "T": 299
+ },
+ {
+  "name": "S108-p4-full",
+  "src": "su3dc/S108-p4-full/best.qasm",
+  "spec": "final/dc_pla/S108-p4-full.pla",
+  "fails": 0,
+  "T": 598
+ },
+ {
+  "name": "S108-p5-full",
+  "src": "su3dc/S108-p5-full/best.qasm",
+  "spec": "final/dc_pla/S108-p5-full.pla",
+  "fails": 0,
+  "T": 572
+ },
+ {
+  "name": "S108-t1-full",
+  "src": "su3dc/S108-t1-full/best.qasm",
+  "spec": "final/dc_pla/S108-t1-full.pla",
+  "fails": 0,
+  "T": 454
+ },
+ {
+  "name": "S108-t2-full",
+  "src": "su3dc/S108-t2-full/best.qasm",
+  "spec": "final/dc_pla/S108-t2-full.pla",
+  "fails": 0,
+  "T": 487
+ },
+ {
+  "name": "S108-t3-full",
+  "src": "su3dc/S108-t3-full/best.qasm",
+  "spec": "final/dc_pla/S108-t3-full.pla",
+  "fails": 0,
+  "T": 421
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3deep/D27-p2-full-r18/best.qasm",
+  "spec": "final/stage/su3deep/D27-p2-full-r18/spec.pla",
+  "fails": 0,
+  "T": 21
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3deep/D27-p2-full-r24/best.qasm",
+  "spec": "final/stage/su3deep/D27-p2-full-r24/spec.pla",
+  "fails": 0,
+  "T": 20
+ },
+ {
+  "name": "D27-p2-full",
+  "src": "su3deep/D27-p2-full-r26/best.qasm",
+  "spec": "final/stage/su3deep/D27-p2-full-r26/spec.pla",
+  "fails": 0,
+  "T": 21
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3deep/D27-p4-full-c03/best.qasm",
+  "spec": "final/stage/su3deep/D27-p4-full-c03/spec.pla",
+  "fails": 0,
+  "T": 48
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3deep/D27-p4-full-c06/best.qasm",
+  "spec": "final/stage/su3deep/D27-p4-full-c06/spec.pla",
+  "fails": 0,
+  "T": 37
+ },
+ {
+  "name": "D27-p4-full",
+  "src": "su3deep/D27-p4-full-c14/best.qasm",
+  "spec": "final/stage/su3deep/D27-p4-full-c14/spec.pla",
+  "fails": 0,
+  "T": 34
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3deep/D27-p5-full-c01/best.qasm",
+  "spec": "final/stage/su3deep/D27-p5-full-c01/spec.pla",
+  "fails": 0,
+  "T": 55
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3deep/D27-p5-full-c07/best.qasm",
+  "spec": "final/stage/su3deep/D27-p5-full-c07/spec.pla",
+  "fails": 0,
+  "T": 62
+ },
+ {
+  "name": "D27-p5-full",
+  "src": "su3deep/D27-p5-full-c10/best.qasm",
+  "spec": "final/stage/su3deep/D27-p5-full-c10/spec.pla",
+  "fails": 0,
+  "T": 70
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3deep/D54-eig-full-c21/best.qasm",
+  "spec": "final/stage/su3deep/D54-eig-full-c21/spec.pla",
+  "fails": 0,
+  "T": 133
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3deep/D54-eig-full-c24/best.qasm",
+  "spec": "final/stage/su3deep/D54-eig-full-c24/spec.pla",
+  "fails": 0,
+  "T": 124
+ },
+ {
+  "name": "D54-eig-full",
+  "src": "su3deep/D54-eig-full-c27/best.qasm",
+  "spec": "final/stage/su3deep/D54-eig-full-c27/spec.pla",
+  "fails": 0,
+  "T": 133
+ },
+ {
+  "name": "D54-eig-select",
+  "src": "su3deep/D54-eig-select-c00/best.qasm",
+  "spec": "final/stage/su3deep/D54-eig-select-c00/spec.pla",
+  "fails": 0,
+  "T": 94
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3deep/D54-p2-full-r17/best.qasm",
+  "spec": "final/stage/su3deep/D54-p2-full-r17/spec.pla",
+  "fails": 0,
+  "T": 59
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3deep/D54-p2-full-r18/best.qasm",
+  "spec": "final/stage/su3deep/D54-p2-full-r18/spec.pla",
+  "fails": 0,
+  "T": 54
+ },
+ {
+  "name": "D54-p2-full",
+  "src": "su3deep/D54-p2-full-r34/best.qasm",
+  "spec": "final/stage/su3deep/D54-p2-full-r34/spec.pla",
+  "fails": 0,
+  "T": 72
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3deep/D54-p2-select-r07/best.qasm",
+  "spec": "final/stage/su3deep/D54-p2-select-r07/spec.pla",
+  "fails": 0,
+  "T": 24
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3deep/D54-p2-select-r13/best.qasm",
+  "spec": "final/stage/su3deep/D54-p2-select-r13/spec.pla",
+  "fails": 0,
+  "T": 40
+ },
+ {
+  "name": "D54-p2-select",
+  "src": "su3deep/D54-p2-select-r15/best.qasm",
+  "spec": "final/stage/su3deep/D54-p2-select-r15/spec.pla",
+  "fails": 0,
+  "T": 40
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3deep/D54-p4-full-r17/best.qasm",
+  "spec": "final/stage/su3deep/D54-p4-full-r17/spec.pla",
+  "fails": 0,
+  "T": 244
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3deep/D54-p4-full-r42/best.qasm",
+  "spec": "final/stage/su3deep/D54-p4-full-r42/spec.pla",
+  "fails": 0,
+  "T": 237
+ },
+ {
+  "name": "D54-p4-full",
+  "src": "su3deep/D54-p4-full-r52/best.qasm",
+  "spec": "final/stage/su3deep/D54-p4-full-r52/spec.pla",
+  "fails": 0,
+  "T": 237
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3deep/D54-p4-select-r07/best.qasm",
+  "spec": "final/stage/su3deep/D54-p4-select-r07/spec.pla",
+  "fails": 0,
+  "T": 84
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3deep/D54-p4-select-r16/best.qasm",
+  "spec": "final/stage/su3deep/D54-p4-select-r16/spec.pla",
+  "fails": 0,
+  "T": 111
+ },
+ {
+  "name": "D54-p4-select",
+  "src": "su3deep/D54-p4-select-r45/best.qasm",
+  "spec": "final/stage/su3deep/D54-p4-select-r45/spec.pla",
+  "fails": 0,
+  "T": 103
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3deep/D54-p5-full-r32/best.qasm",
+  "spec": "final/stage/su3deep/D54-p5-full-r32/spec.pla",
+  "fails": 0,
+  "T": 256
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3deep/D54-p5-full-r41/best.qasm",
+  "spec": "final/stage/su3deep/D54-p5-full-r41/spec.pla",
+  "fails": 0,
+  "T": 258
+ },
+ {
+  "name": "D54-p5-full",
+  "src": "su3deep/D54-p5-full-r57/best.qasm",
+  "spec": "final/stage/su3deep/D54-p5-full-r57/spec.pla",
+  "fails": 0,
+  "T": 255
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3deep/D54-p5-select-r19/best.qasm",
+  "spec": "final/stage/su3deep/D54-p5-select-r19/spec.pla",
+  "fails": 0,
+  "T": 187
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3deep/D54-p5-select-r22/best.qasm",
+  "spec": "final/stage/su3deep/D54-p5-select-r22/spec.pla",
+  "fails": 0,
+  "T": 183
+ },
+ {
+  "name": "D54-p5-select",
+  "src": "su3deep/D54-p5-select-r47/best.qasm",
+  "spec": "final/stage/su3deep/D54-p5-select-r47/spec.pla",
+  "fails": 0,
+  "T": 186
+ }
+]

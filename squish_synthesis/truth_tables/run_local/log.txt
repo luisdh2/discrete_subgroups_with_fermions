@@ -1,0 +1,14 @@
+BEST S216-t2-select T=400 from exor/S216-t2-select.pla
+BEST S216-t3-select T=572 from exor/S216-t3-select.pla
+BEST S216-t1-select T=449 from exor/S216-t1-select.pla
+BEST D54-eig-full T=220 from cand/D54-eig-full-sat.pla
+BEST D54-p2-full T=392 from exor/D54-p2-full.pla
+BEST D54-p4-full T=370 from exor/D54-p4-full.pla
+BEST S216-p5-select T=751 from exor/S216-p5-select.pla
+Terminated
+Terminated
+Terminated
+Terminated
+LOCAL FINISHED
+BEST S108-p5-full T=645 from exor/S108-p5-full.pla
+LOCAL2 FINISHED

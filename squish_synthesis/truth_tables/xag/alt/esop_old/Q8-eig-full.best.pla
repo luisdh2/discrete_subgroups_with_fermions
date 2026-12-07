@@ -1,0 +1,9 @@
+# from pla/Q8-eig-full.pla: 3 cubes (optimal), 5 literals, 0s
+.i 3
+.o 2
+.type esop
+.p 3
+-00 11
+--- 10
+000 01
+.e

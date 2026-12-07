@@ -1,0 +1,12 @@
+# from pla/BT-eig-full.pla: 6 cubes (optimal), 14 literals, 1s
+.i 5
+.o 3
+.type esop
+.p 6
+---00 100
+----- 100
+1--0- 010
+0---0 010
+-00-0 010
+10000 001
+.e

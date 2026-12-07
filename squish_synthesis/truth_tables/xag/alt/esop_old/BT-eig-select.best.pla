@@ -1,0 +1,11 @@
+# from pla/BT-eig-select.pla: 5 cubes (optimal), 9 literals, 1s
+.i 5
+.o 3
+.type esop
+.p 5
+---00 100
+----- 100
+1---1 010
+0--1- 010
+-001- 010
+.e

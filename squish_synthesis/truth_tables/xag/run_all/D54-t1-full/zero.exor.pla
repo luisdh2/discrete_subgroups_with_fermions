@@ -1,0 +1,30 @@
+# EXORCISM-4 output for command line arguments: "-Q 2 -V 0"
+# Minimization performed Thu Dec  3 07:34:40 2026
+# Initial statistics: Cubes = 22  Literals = 124  QCost = 918
+# Final   statistics: Cubes = 18  Literals = 83  QCost = 538
+# File reading and reordering time = 0.00 sec
+# Starting cover generation time   = 0.00 sec
+# Pure ESOP minimization time      = 0.00 sec
+.i 7
+.o 2
+.p 18
+.type esop
+10110-0 11
+10--0-0 11
+0-0-0-0 11
+0-10010 11
+---00-- 10
+11-00-- 10
+01010-- 10
+-00101- 10
+0-0--00 01
+11--101 10
+----101 10
+1111101 10
+--11101 10
+-001001 11
+-0-0-01 01
+10---0- 01
+1011-0- 01
+0-1010- 01
+.e

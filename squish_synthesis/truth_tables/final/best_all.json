@@ -1,0 +1,390 @@
+{
+ "BO-be-full": {
+  "T": 28,
+  "src": "su2deep/BO-be-full-dcc01/best.qasm",
+  "spec": "final/stage/su2deep/BO-be-full-dcc01/spec.pla"
+ },
+ "BO-be-select": {
+  "T": 32,
+  "src": "su2deep/BO-be-select-dcbin/best.qasm",
+  "spec": "final/stage/su2deep/BO-be-select-dcbin/spec.pla",
+  "how": "pyzx"
+ },
+ "BO-eig-full": {
+  "T": 66,
+  "src": "su2sweep/BO-eig-full-c21/best.qasm",
+  "spec": "final/stage/su2sweep/BO-eig-full-c21/spec.pla",
+  "how": "pyzx"
+ },
+ "BO-eig-select": {
+  "T": 44,
+  "src": "su2sweep/BO-eig-select-c01/best.qasm",
+  "spec": "final/stage/su2sweep/BO-eig-select-c01/spec.pla"
+ },
+ "BO-th-full": {
+  "T": 97,
+  "src": "su2deep/BO-th-full-c19/best.qasm",
+  "spec": "final/stage/su2deep/BO-th-full-c19/spec.pla",
+  "how": "pyzx"
+ },
+ "BO-th-select": {
+  "T": 48,
+  "src": "su2deep/BO-th-select-c03/best.qasm",
+  "spec": "final/stage/su2deep/BO-th-select-c03/spec.pla",
+  "how": "pyzx"
+ },
+ "BT-be-full": {
+  "T": 15,
+  "src": "su2sweep/BT-be-full-c01/best.qasm",
+  "spec": "final/stage/su2sweep/BT-be-full-c01/spec.pla"
+ },
+ "BT-be-select": {
+  "T": 26,
+  "src": "consolidation"
+ },
+ "BT-eig-full": {
+  "T": 35,
+  "src": "consolidation"
+ },
+ "BT-eig-select": {
+  "T": 23,
+  "src": "consolidation"
+ },
+ "BT-th-full": {
+  "T": 37,
+  "src": "su2sweep/BT-th-full-c04/best.qasm",
+  "spec": "final/stage/su2sweep/BT-th-full-c04/spec.pla",
+  "how": "pyzx"
+ },
+ "BT-th-select": {
+  "T": 20,
+  "src": "su2sweep/BT-th-select-orig/best.qasm",
+  "spec": "final/stage/su2sweep/BT-th-select-orig/spec.pla"
+ },
+ "D27-eig-full": {
+  "T": 20,
+  "src": "hand/D27-eig-full/best.qasm",
+  "spec": "final/stage/hand/D27-eig-full/spec.pla",
+  "how": "hand-built, verified on all care rows"
+ },
+ "D27-p2-full": {
+  "T": 16,
+  "src": "su3deep/D27-p2-full-r18/best.qasm",
+  "spec": "final/stage/su3deep/D27-p2-full-r18/spec.pla",
+  "how": "pyzx"
+ },
+ "D27-p4-full": {
+  "T": 31,
+  "src": "su3deep/D27-p4-full-c14/best.qasm",
+  "spec": "final/stage/su3deep/D27-p4-full-c14/spec.pla",
+  "how": "pyzx"
+ },
+ "D27-p5-full": {
+  "T": 55,
+  "src": "su3deep/D27-p5-full-c01/best.qasm",
+  "spec": "final/stage/su3deep/D27-p5-full-c01/spec.pla"
+ },
+ "D27-t1-full": {
+  "T": 23,
+  "src": "su3dc/D27-t1-full/best.qasm",
+  "spec": "final/dc_pla/D27-t1-full.pla"
+ },
+ "D27-t2-full": {
+  "T": 23,
+  "src": "su3dc/D27-t2-full/best.qasm",
+  "spec": "final/dc_pla/D27-t2-full.pla"
+ },
+ "D27-t3-full": {
+  "T": 31,
+  "src": "consolidation"
+ },
+ "D54-eig-full": {
+  "T": 106,
+  "src": "ls1deep/D54-eig-full-an08/best.qasm",
+  "spec": "final/stage/ls1deep/D54-eig-full-an08/spec.pla",
+  "how": "pyzx"
+ },
+ "D54-eig-select": {
+  "T": 65,
+  "src": "consolidation"
+ },
+ "D54-p2-full": {
+  "T": 50,
+  "src": "su3dc/D54-p2-full/best.qasm",
+  "spec": "final/dc_pla/D54-p2-full.pla",
+  "how": "pyzx"
+ },
+ "D54-p2-select": {
+  "T": 24,
+  "src": "su3deep/D54-p2-select-r07/best.qasm",
+  "spec": "final/stage/su3deep/D54-p2-select-r07/spec.pla"
+ },
+ "D54-p4-full": {
+  "T": 235,
+  "src": "su3codes/D54-p4-full-r42/best.qasm",
+  "spec": "final/stage/su3codes/D54-p4-full-r42/spec.pla",
+  "how": "pyzx"
+ },
+ "D54-p4-select": {
+  "T": 84,
+  "src": "su3deep/D54-p4-select-r07/best.qasm",
+  "spec": "final/stage/su3deep/D54-p4-select-r07/spec.pla"
+ },
+ "D54-p5-full": {
+  "T": 252,
+  "src": "su3codes/D54-p5-full-r57/best.qasm",
+  "spec": "final/stage/su3codes/D54-p5-full-r57/spec.pla",
+  "how": "pyzx"
+ },
+ "D54-p5-select": {
+  "T": 171,
+  "src": "ls1deep/D54-p5-select-an03/best.qasm",
+  "spec": "final/stage/ls1deep/D54-p5-select-an03/spec.pla",
+  "how": "pyzx"
+ },
+ "D54-t1-full": {
+  "T": 69,
+  "src": "consolidation"
+ },
+ "D54-t1-select": {
+  "T": 47,
+  "src": "consolidation"
+ },
+ "D54-t2-full": {
+  "T": 37,
+  "src": "su3dc/D54-t2-full/best.qasm",
+  "spec": "final/dc_pla/D54-t2-full.pla"
+ },
+ "D54-t2-select": {
+  "T": 8,
+  "src": "su3dc/D54-t2-select/best.qasm",
+  "spec": "final/dc_pla/D54-t2-select.pla"
+ },
+ "D54-t3-full": {
+  "T": 68,
+  "src": "su3dc/D54-t3-full/best.qasm",
+  "spec": "final/dc_pla/D54-t3-full.pla"
+ },
+ "D54-t3-select": {
+  "T": 56,
+  "src": "consolidation"
+ },
+ "Q8-be-full": {
+  "T": 7,
+  "src": "su2sweep/Q8-be-full-orig/best.qasm",
+  "spec": "final/stage/su2sweep/Q8-be-full-orig/spec.pla"
+ },
+ "Q8-eig-full": {
+  "T": 15,
+  "src": "consolidation"
+ },
+ "Q8-th-full": {
+  "T": 15,
+  "src": "consolidation"
+ },
+ "S108-eig-full": {
+  "T": 214,
+  "src": "consolidation"
+ },
+ "S108-eig-select": {
+  "T": 104,
+  "src": "s108deep/S108-eig-select-r15/best.qasm",
+  "spec": "final/stage/s108deep/S108-eig-select-r15/spec.pla"
+ },
+ "S108-p2-full": {
+  "T": 442,
+  "src": "s108deep/S108-p2-full-r28/best.qasm",
+  "spec": "final/stage/s108deep/S108-p2-full-r28/spec.pla",
+  "how": "pyzx"
+ },
+ "S108-p2-select": {
+  "T": 223,
+  "src": "s108deep/S108-p2-select-r00/best.qasm",
+  "spec": "final/stage/s108deep/S108-p2-select-r00/spec.pla"
+ },
+ "S108-p4-full": {
+  "T": 588,
+  "src": "s108deep/S108-p4-full-r16/best.qasm",
+  "spec": "final/stage/s108deep/S108-p4-full-r16/spec.pla"
+ },
+ "S108-p4-select": {
+  "T": 363,
+  "src": "s108deep/S108-p4-select-r13/best.qasm",
+  "spec": "final/stage/s108deep/S108-p4-select-r13/spec.pla",
+  "how": "pyzx"
+ },
+ "S108-p5-full": {
+  "T": 449,
+  "src": "s108deep/S108-p5-full-r00/best.qasm",
+  "spec": "final/stage/s108deep/S108-p5-full-r00/spec.pla"
+ },
+ "S108-p5-select": {
+  "T": 328,
+  "src": "s108deep/S108-p5-select-r13/best.qasm",
+  "spec": "final/stage/s108deep/S108-p5-select-r13/spec.pla"
+ },
+ "S108-t1-full": {
+  "T": 315,
+  "src": "s108deep/S108-t1-full-c12/best.qasm",
+  "spec": "final/stage/s108deep/S108-t1-full-c12/spec.pla"
+ },
+ "S108-t1-select": {
+  "T": 122,
+  "src": "s108deep/S108-t1-select-c15/best.qasm",
+  "spec": "final/stage/s108deep/S108-t1-select-c15/spec.pla"
+ },
+ "S108-t2-full": {
+  "T": 381,
+  "src": "s108deep/S108-t2-full-c05/best.qasm",
+  "spec": "final/stage/s108deep/S108-t2-full-c05/spec.pla"
+ },
+ "S108-t2-select": {
+  "T": 181,
+  "src": "s108deep/S108-t2-select-c02/best.qasm",
+  "spec": "final/stage/s108deep/S108-t2-select-c02/spec.pla",
+  "how": "pyzx"
+ },
+ "S108-t3-full": {
+  "T": 225,
+  "src": "s108deep/S108-t3-full-c19/best.qasm",
+  "spec": "final/stage/s108deep/S108-t3-full-c19/spec.pla",
+  "how": "pyzx"
+ },
+ "S108-t3-select": {
+  "T": 115,
+  "src": "s108deep/S108-t3-select-c11/best.qasm",
+  "spec": "final/stage/s108deep/S108-t3-select-c11/spec.pla"
+ },
+ "S216-eig-full": {
+  "T": 343,
+  "src": "consolidation"
+ },
+ "S216-eig-select": {
+  "T": 211,
+  "src": "consolidation"
+ },
+ "S216-p2-full": {
+  "T": 1047,
+  "src": "consolidation"
+ },
+ "S216-p2-select": {
+  "T": 591,
+  "src": "s216/dc-S216-p2-select/best.qasm",
+  "spec": "final/dc_pla/S216-p2-select.pla"
+ },
+ "S216-p4-full": {
+  "T": 1200,
+  "src": "consolidation"
+ },
+ "S216-p4-select": {
+  "T": 674,
+  "src": "consolidation"
+ },
+ "S216-p5-full": {
+  "T": 1131,
+  "src": "consolidation"
+ },
+ "S216-p5-select": {
+  "T": 649,
+  "src": "consolidation"
+ },
+ "S216-t1-full": {
+  "T": 526,
+  "src": "s216/S216-t1-full-c27/best.qasm",
+  "spec": "final/stage/s216/S216-t1-full-c27/spec.pla"
+ },
+ "S216-t1-select": {
+  "T": 240,
+  "src": "s216/S216-t1-select-c13/best.qasm",
+  "spec": "final/stage/s216/S216-t1-select-c13/spec.pla"
+ },
+ "S216-t2-full": {
+  "T": 689,
+  "src": "s216/S216-t2-full-c18/best.qasm",
+  "spec": "final/stage/s216/S216-t2-full-c18/spec.pla"
+ },
+ "S216-t2-select": {
+  "T": 350,
+  "src": "consolidation"
+ },
+ "S216-t3-full": {
+  "T": 651,
+  "src": "s216/S216-t3-full-c18/best.qasm",
+  "spec": "final/stage/s216/S216-t3-full-c18/spec.pla"
+ },
+ "S216-t3-select": {
+  "T": 171,
+  "src": "s216/S216-t3-select-c00/best.qasm",
+  "spec": "final/stage/s216/S216-t3-select-c00/spec.pla"
+ },
+ "S648-eig-full": {
+  "T": 2252,
+  "src": "s648/S648-eig-full/best.qasm",
+  "spec": "run_local/pla/S648-eig-full.pla"
+ },
+ "S648-eig-select": {
+  "T": 1602,
+  "src": "s648/S648-eig-select/best.qasm",
+  "spec": "run_local/pla/S648-eig-select.pla"
+ },
+ "S648-p2-full": {
+  "T": 3208,
+  "src": "s648/dc-S648-p2-full/best.qasm",
+  "spec": "final/dc_pla/S648-p2-full.pla"
+ },
+ "S648-p2-select": {
+  "T": 1755,
+  "src": "s648/dc-S648-p2-select/best.qasm",
+  "spec": "final/dc_pla/S648-p2-select.pla"
+ },
+ "S648-p4-full": {
+  "T": 3070,
+  "src": "s648/dc-S648-p4-full/best.qasm",
+  "spec": "final/dc_pla/S648-p4-full.pla"
+ },
+ "S648-p4-select": {
+  "T": 1954,
+  "src": "s648/S648-p4-select/best.qasm",
+  "spec": "run_local/pla/S648-p4-select.pla"
+ },
+ "S648-p5-full": {
+  "T": 3065,
+  "src": "s648/S648-p5-full/best.qasm",
+  "spec": "run_local/pla/S648-p5-full.pla"
+ },
+ "S648-p5-select": {
+  "T": 1596,
+  "src": "s648/dc-S648-p5-select/best.qasm",
+  "spec": "final/dc_pla/S648-p5-select.pla"
+ },
+ "S648-t1-full": {
+  "T": 2716,
+  "src": "s648/dc-S648-t1-full/best.qasm",
+  "spec": "final/dc_pla/S648-t1-full.pla"
+ },
+ "S648-t1-select": {
+  "T": 1596,
+  "src": "s648/S648-t1-select/best.qasm",
+  "spec": "run_local/pla/S648-t1-select.pla"
+ },
+ "S648-t2-full": {
+  "T": 2471,
+  "src": "s648/S648-t2-full/best.qasm",
+  "spec": "run_local/pla/S648-t2-full.pla"
+ },
+ "S648-t2-select": {
+  "T": 1639,
+  "src": "s648/S648-t2-select/best.qasm",
+  "spec": "run_local/pla/S648-t2-select.pla"
+ },
+ "S648-t3-full": {
+  "T": 2573,
+  "src": "s648/S648-t3-full/best.qasm",
+  "spec": "run_local/pla/S648-t3-full.pla"
+ },
+ "S648-t3-select": {
+  "T": 1691,
+  "src": "s648/S648-t3-select/best.qasm",
+  "spec": "run_local/pla/S648-t3-select.pla"
+ }
+}

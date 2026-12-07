@@ -1,0 +1,3 @@
+pla/S216-p5-select.pla: 48 cubes (timeout, parallel x4), 339 literals, 1207s
+exor/S216-p5-select.pla: S216-p5-select-0,tcount_zx=751,tcount_in=1519,cse=True,multi=direct,seed=None,via=full_optimize,variants=28,deterministic_teleport={(True, 'direct'): 763, (True, 'anc'): 850, (False, 'direct'): 2171, (False, 'anc'): 2276},secs=7858
+BEST S216-p5-select T=751 from exor/S216-p5-select.pla

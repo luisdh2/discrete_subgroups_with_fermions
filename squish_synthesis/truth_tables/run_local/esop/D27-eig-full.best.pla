@@ -1,0 +1,9 @@
+# from pla/D27-eig-full.pla: 3 cubes (optimal), 10 literals, 0s
+.i 6
+.o 2
+.type esop
+.p 3
+------ 11
+-00000 10
+0-0000 01
+.e

@@ -1,0 +1,638 @@
+{
+ "BO-be-select": {
+  "starts": {
+   "esop-cse": {
+    "ands": 10,
+    "secs": 0.12202668190002441,
+    "line": "ands_in=12 ands=10 xors=12 secs=0.116623"
+   },
+   "esop-aig": {
+    "ands": 9,
+    "secs": 0.691551685333252,
+    "line": "ands_in=22 ands=9 xors=13 secs=0.685867"
+   },
+   "esop-exor": {
+    "ands": 12,
+    "secs": 0.3698689937591553,
+    "line": "ands_in=12 ands=12 xors=7 secs=0.364565"
+   },
+   "zero-aig": {
+    "ands": 10,
+    "secs": 0.4971652030944824,
+    "line": "ands_in=24 ands=10 xors=20 secs=0.491433"
+   },
+   "zero-exor": {
+    "ands": 13,
+    "secs": 0.15422749519348145,
+    "line": "ands_in=14 ands=13 xors=9 secs=0.148706"
+   }
+  },
+  "cheap": {
+   "esop-cse/d0": 80,
+   "esop-aig/d1": 67,
+   "esop-cse/d99": 68,
+   "esop-aig/d0": 72,
+   "esop-cse/d1": 74,
+   "zero-aig/d0": 80,
+   "zero-aig/d1": 72
+  },
+  "full": {
+   "esop-aig/d1": 64,
+   "esop-cse/d99": 68
+  },
+  "best_cheap": [
+   67,
+   "esop-aig/d1"
+  ],
+  "best_full": [
+   64,
+   "esop-aig/d1"
+  ]
+ },
+ "BO-eig-select": {
+  "starts": {
+   "esop-cse": {
+    "ands": 8,
+    "secs": 0.4076521396636963,
+    "line": "ands_in=9 ands=8 xors=4 secs=0.402763"
+   },
+   "esop-aig": {
+    "ands": 11,
+    "secs": 0.34233617782592773,
+    "line": "ands_in=17 ands=11 xors=8 secs=0.337929"
+   },
+   "esop-exor": {
+    "ands": 8,
+    "secs": 0.11921954154968262,
+    "line": "ands_in=9 ands=8 xors=6 secs=0.114434"
+   },
+   "zero-aig": {
+    "ands": 12,
+    "secs": 0.46552538871765137,
+    "line": "ands_in=16 ands=12 xors=8 secs=0.460264"
+   },
+   "zero-exor": {
+    "ands": 6,
+    "secs": 0.8674130439758301,
+    "line": "ands_in=9 ands=6 xors=7 secs=0.862066"
+   }
+  },
+  "cheap": {
+   "zero-exor/d0": 48,
+   "zero-exor/d1": 47
+  },
+  "full": {
+   "zero-exor/d1": 47,
+   "zero-exor/d0": 48
+  },
+  "best_cheap": [
+   47,
+   "zero-exor/d1"
+  ],
+  "best_full": [
+   47,
+   "zero-exor/d1"
+  ]
+ },
+ "BO-th-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 25,
+    "secs": 2.572410821914673,
+    "line": "ands_in=33 ands=25 xors=46 secs=2.5663"
+   },
+   "esop-aig": {
+    "ands": 36,
+    "secs": 13.086148500442505,
+    "line": "ands_in=60 ands=36 xors=57 secs=13.0795"
+   },
+   "esop-exor": {
+    "ands": 22,
+    "secs": 1.3399991989135742,
+    "line": "ands_in=28 ands=22 xors=32 secs=1.33402"
+   },
+   "zero-aig": {
+    "ands": 22,
+    "secs": 1.774151086807251,
+    "line": "ands_in=39 ands=22 xors=28 secs=1.76828"
+   },
+   "zero-exor": {
+    "ands": 17,
+    "secs": 0.5255382061004639,
+    "line": "ands_in=24 ands=17 xors=23 secs=0.519891"
+   }
+  },
+  "cheap": {
+   "zero-exor/d1": 125,
+   "zero-exor/d0": 136,
+   "zero-exor/d99": 115
+  },
+  "full": {
+   "zero-exor/d99": 115,
+   "zero-exor/d1": 123
+  },
+  "best_cheap": [
+   115,
+   "zero-exor/d99"
+  ],
+  "best_full": [
+   115,
+   "zero-exor/d99"
+  ]
+ },
+ "BO-th-select": {
+  "starts": {
+   "esop-cse": {
+    "ands": 11,
+    "secs": 0.4229614734649658,
+    "line": "ands_in=13 ands=11 xors=9 secs=0.41912"
+   },
+   "esop-aig": {
+    "ands": 14,
+    "secs": 0.5560545921325684,
+    "line": "ands_in=26 ands=14 xors=12 secs=0.551838"
+   },
+   "esop-exor": {
+    "ands": 11,
+    "secs": 0.19566869735717773,
+    "line": "ands_in=13 ands=11 xors=10 secs=0.190727"
+   },
+   "zero-aig": {
+    "ands": 11,
+    "secs": 1.2469325065612793,
+    "line": "ands_in=22 ands=11 xors=13 secs=1.24104"
+   },
+   "zero-exor": {
+    "ands": 11,
+    "secs": 0.6024200916290283,
+    "line": "ands_in=15 ands=11 xors=15 secs=0.596678"
+   }
+  },
+  "cheap": {
+   "esop-cse/d1": 83,
+   "esop-cse/d99": 84,
+   "esop-cse/d0": 88,
+   "esop-exor/d1": 83,
+   "esop-exor/d0": 88,
+   "esop-exor/d99": 80,
+   "zero-exor/d1": 75,
+   "zero-aig/d99": 84,
+   "zero-aig/d0": 88,
+   "zero-aig/d1": 86,
+   "zero-exor/d0": 88
+  },
+  "full": {
+   "zero-exor/d1": 75,
+   "esop-exor/d99": 75
+  },
+  "best_cheap": [
+   75,
+   "zero-exor/d1"
+  ],
+  "best_full": [
+   75,
+   "zero-exor/d1"
+  ]
+ },
+ "BT-be-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 7,
+    "secs": 0.2601602077484131,
+    "line": "ands_in=8 ands=7 xors=12 secs=0.256298"
+   },
+   "esop-aig": {
+    "ands": 10,
+    "secs": 0.8490242958068848,
+    "line": "ands_in=26 ands=10 xors=19 secs=0.84393"
+   },
+   "esop-exor": {
+    "ands": 6,
+    "secs": 0.18753933906555176,
+    "line": "ands_in=10 ands=6 xors=16 secs=0.18263"
+   },
+   "zero-aig": {
+    "ands": 6,
+    "secs": 0.07129597663879395,
+    "line": "ands_in=20 ands=6 xors=11 secs=0.0662388"
+   },
+   "zero-exor": {
+    "ands": 7,
+    "secs": 0.49268460273742676,
+    "line": "ands_in=12 ands=7 xors=15 secs=0.486974"
+   }
+  },
+  "cheap": {
+   "esop-cse/d0": 56,
+   "esop-cse/d99": 49,
+   "esop-exor/d0": 48,
+   "esop-cse/d1": 51,
+   "esop-exor/d1": 41,
+   "zero-exor/d1": 49,
+   "zero-aig/d1": 46,
+   "zero-aig/d0": 48,
+   "zero-exor/d0": 56
+  },
+  "full": {
+   "esop-exor/d1": 41,
+   "zero-aig/d1": 43
+  },
+  "best_cheap": [
+   41,
+   "esop-exor/d1"
+  ],
+  "best_full": [
+   41,
+   "esop-exor/d1"
+  ]
+ },
+ "BT-be-select": {
+  "starts": {
+   "esop-cse": {
+    "ands": 5,
+    "secs": 0.36705541610717773,
+    "line": "ands_in=7 ands=5 xors=9 secs=0.36228"
+   },
+   "esop-aig": {
+    "ands": 9,
+    "secs": 0.44696760177612305,
+    "line": "ands_in=23 ands=9 xors=16 secs=0.44203"
+   },
+   "esop-exor": {
+    "ands": 5,
+    "secs": 0.16193032264709473,
+    "line": "ands_in=7 ands=5 xors=7 secs=0.157666"
+   },
+   "zero-aig": {
+    "ands": 5,
+    "secs": 0.05245828628540039,
+    "line": "ands_in=17 ands=5 xors=11 secs=0.0476774"
+   },
+   "zero-exor": {
+    "ands": 6,
+    "secs": 0.05037236213684082,
+    "line": "ands_in=8 ands=6 xors=10 secs=0.0453665"
+   }
+  },
+  "cheap": {
+   "esop-cse/d0": 40,
+   "esop-cse/d99": 32,
+   "esop-cse/d1": 38,
+   "esop-exor/d1": 33,
+   "esop-exor/d0": 40,
+   "esop-exor/d99": 31,
+   "zero-aig/d1": 36,
+   "zero-aig/d0": 40,
+   "zero-exor/d0": 48,
+   "zero-exor/d1": 44,
+   "zero-exor/d99": 38
+  },
+  "full": {
+   "esop-exor/d99": 28,
+   "esop-cse/d99": 29
+  },
+  "best_cheap": [
+   31,
+   "esop-exor/d99"
+  ],
+  "best_full": [
+   28,
+   "esop-exor/d99"
+  ]
+ },
+ "BT-eig-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 5,
+    "secs": 0.022288084030151367,
+    "line": "ands_in=6 ands=5 xors=3 secs=0.017133"
+   },
+   "esop-aig": {
+    "ands": 5,
+    "secs": 0.13686156272888184,
+    "line": "ands_in=11 ands=5 xors=2 secs=0.131659"
+   },
+   "esop-exor": {
+    "ands": 5,
+    "secs": 0.019110679626464844,
+    "line": "ands_in=6 ands=5 xors=3 secs=0.0146248"
+   },
+   "zero-aig": {
+    "ands": 5,
+    "secs": 0.13759732246398926,
+    "line": "ands_in=11 ands=5 xors=2 secs=0.132964"
+   },
+   "zero-exor": {
+    "ands": 5,
+    "secs": 0.021372318267822266,
+    "line": "ands_in=6 ands=5 xors=3 secs=0.0164406"
+   }
+  },
+  "cheap": {
+   "esop-cse/d1": 38,
+   "esop-cse/d0": 40,
+   "esop-aig/d0": 40,
+   "esop-aig/d1": 39
+  },
+  "full": {
+   "esop-cse/d1": 36,
+   "esop-aig/d1": 39
+  },
+  "best_cheap": [
+   38,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   36,
+   "esop-cse/d1"
+  ]
+ },
+ "BT-eig-select": {
+  "starts": {
+   "esop-cse": {
+    "ands": 4,
+    "secs": 0.030342817306518555,
+    "line": "ands_in=5 ands=4 xors=4 secs=0.0266344"
+   },
+   "esop-aig": {
+    "ands": 4,
+    "secs": 0.04053306579589844,
+    "line": "ands_in=9 ands=4 xors=4 secs=0.0354449"
+   },
+   "esop-exor": {
+    "ands": 4,
+    "secs": 0.03613924980163574,
+    "line": "ands_in=5 ands=4 xors=4 secs=0.0311025"
+   },
+   "zero-aig": {
+    "ands": 3,
+    "secs": 0.02115607261657715,
+    "line": "ands_in=9 ands=3 xors=5 secs=0.0163155"
+   },
+   "zero-exor": {
+    "ands": 3,
+    "secs": 0.017110347747802734,
+    "line": "ands_in=6 ands=3 xors=4 secs=0.012887"
+   }
+  },
+  "cheap": {
+   "zero-aig/d0": 24,
+   "esop-cse/d1": 23,
+   "esop-cse/d0": 32,
+   "zero-aig/d1": 23,
+   "zero-exor/d1": 23,
+   "zero-exor/d0": 24
+  },
+  "full": {
+   "esop-cse/d1": 23,
+   "zero-aig/d1": 23
+  },
+  "best_cheap": [
+   23,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   23,
+   "esop-cse/d1"
+  ]
+ },
+ "BT-th-select": {
+  "starts": {
+   "esop-cse": {
+    "ands": 4,
+    "secs": 0.04145979881286621,
+    "line": "ands_in=7 ands=4 xors=6 secs=0.0365325"
+   },
+   "esop-aig": {
+    "ands": 5,
+    "secs": 0.27736926078796387,
+    "line": "ands_in=16 ands=5 xors=7 secs=0.271974"
+   },
+   "esop-exor": {
+    "ands": 4,
+    "secs": 0.10272932052612305,
+    "line": "ands_in=7 ands=4 xors=6 secs=0.0978047"
+   },
+   "zero-aig": {
+    "ands": 4,
+    "secs": 0.16547441482543945,
+    "line": "ands_in=15 ands=4 xors=10 secs=0.160599"
+   },
+   "zero-exor": {
+    "ands": 3,
+    "secs": 0.03961586952209473,
+    "line": "ands_in=9 ands=3 xors=5 secs=0.0345841"
+   }
+  },
+  "cheap": {
+   "esop-cse/d0": 32,
+   "esop-cse/d1": 23,
+   "esop-exor/d1": 23,
+   "zero-aig/d0": 32,
+   "esop-exor/d0": 32,
+   "zero-exor/d0": 24,
+   "zero-aig/d1": 28,
+   "zero-exor/d1": 23
+  },
+  "full": {
+   "esop-exor/d1": 23,
+   "esop-cse/d1": 23
+  },
+  "best_cheap": [
+   23,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   23,
+   "esop-exor/d1"
+  ]
+ },
+ "D27-p2-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 9,
+    "secs": 0.02778315544128418,
+    "line": "ands_in=9 ands=9 xors=8 secs=0.0229881"
+   },
+   "esop-aig": {
+    "ands": 11,
+    "secs": 0.5309066772460938,
+    "line": "ands_in=22 ands=11 xors=17 secs=0.525794"
+   },
+   "esop-exor": {
+    "ands": 9,
+    "secs": 0.04171562194824219,
+    "line": "ands_in=9 ands=9 xors=11 secs=0.0366755"
+   },
+   "zero-aig": {
+    "ands": 16,
+    "secs": 1.0112106800079346,
+    "line": "ands_in=24 ands=16 xors=19 secs=1.00544"
+   },
+   "zero-exor": {
+    "ands": 19,
+    "secs": 1.0078682899475098,
+    "line": "ands_in=25 ands=19 xors=21 secs=1.00237"
+   }
+  },
+  "cheap": {
+   "esop-cse/d1": 71,
+   "esop-cse/d99": 69,
+   "esop-exor/d0": 72,
+   "esop-cse/d0": 72,
+   "esop-exor/d99": 69,
+   "esop-exor/d1": 71
+  },
+  "full": {
+   "esop-exor/d99": 68,
+   "esop-cse/d99": 68
+  },
+  "best_cheap": [
+   69,
+   "esop-cse/d99"
+  ],
+  "best_full": [
+   68,
+   "esop-exor/d99"
+  ]
+ },
+ "Q8-be-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 2,
+    "secs": 0.01365518569946289,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00875138"
+   },
+   "esop-aig": {
+    "ands": 2,
+    "secs": 0.013212919235229492,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00860205"
+   },
+   "esop-exor": {
+    "ands": 2,
+    "secs": 0.012447595596313477,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00791876"
+   },
+   "zero-aig": {
+    "ands": 2,
+    "secs": 0.013011932373046875,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00843811"
+   },
+   "zero-exor": {
+    "ands": 2,
+    "secs": 0.01302480697631836,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.0083675"
+   }
+  },
+  "cheap": {
+   "esop-cse/d0": 16,
+   "esop-cse/d1": 12
+  },
+  "full": {
+   "esop-cse/d1": 12,
+   "esop-cse/d0": 12
+  },
+  "best_cheap": [
+   12,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   12,
+   "esop-cse/d1"
+  ]
+ },
+ "Q8-eig-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 2,
+    "secs": 0.011142730712890625,
+    "line": "ands_in=2 ands=2 xors=1 secs=0.0073065"
+   },
+   "esop-aig": {
+    "ands": 2,
+    "secs": 0.01047372817993164,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00667179"
+   },
+   "esop-exor": {
+    "ands": 2,
+    "secs": 0.010428905487060547,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00684392"
+   },
+   "zero-aig": {
+    "ands": 2,
+    "secs": 0.010505437850952148,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00665018"
+   },
+   "zero-exor": {
+    "ands": 2,
+    "secs": 0.011543750762939453,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00759244"
+   }
+  },
+  "cheap": {
+   "esop-cse/d0": 16,
+   "esop-aig/d1": 15,
+   "esop-cse/d1": 15,
+   "esop-aig/d0": 16
+  },
+  "full": {
+   "esop-aig/d1": 15,
+   "esop-cse/d1": 15
+  },
+  "best_cheap": [
+   15,
+   "esop-aig/d1"
+  ],
+  "best_full": [
+   15,
+   "esop-aig/d1"
+  ]
+ },
+ "Q8-th-full": {
+  "starts": {
+   "esop-cse": {
+    "ands": 2,
+    "secs": 0.010956048965454102,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00704616"
+   },
+   "esop-aig": {
+    "ands": 2,
+    "secs": 0.01098775863647461,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00692781"
+   },
+   "esop-exor": {
+    "ands": 2,
+    "secs": 0.01133275032043457,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00748878"
+   },
+   "zero-aig": {
+    "ands": 2,
+    "secs": 0.011362075805664062,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.00728983"
+   },
+   "zero-exor": {
+    "ands": 2,
+    "secs": 0.010182857513427734,
+    "line": "ands_in=2 ands=2 xors=0 secs=0.0065177"
+   }
+  },
+  "cheap": {
+   "esop-cse/d1": 15,
+   "esop-cse/d0": 16,
+   "esop-aig/d0": 16,
+   "esop-aig/d1": 15
+  },
+  "full": {
+   "esop-cse/d1": 15,
+   "esop-aig/d1": 15
+  },
+  "best_cheap": [
+   15,
+   "esop-cse/d1"
+  ],
+  "best_full": [
+   15,
+   "esop-cse/d1"
+  ]
+ }
+}

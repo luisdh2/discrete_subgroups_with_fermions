@@ -1,0 +1,4 @@
+pla/BO-eig-full.pla: exorcism best 11 cubes 36 lits (zero); all: [(11, 36, 'zero'), (18, 69, 'rand0'), (19, 75, 'rand1')]
+pla/BO-eig-full.pla: no solution with K<=11 (None)
+exor/BO-eig-full.pla: BO-eig-full-0,tcount_zx=109,tcount_in=217,qubits=17,cse=True,multi=direct,seed=None,deterministic={(True, 'direct'): 109, (True, 'anc'): 109, (False, 'direct'): 151, (False, 'anc'): 156},secs=366
+BEST BO-eig-full T=109 from exor/BO-eig-full.pla

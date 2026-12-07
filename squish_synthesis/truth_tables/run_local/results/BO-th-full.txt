@@ -1,0 +1,4 @@
+pla/BO-th-full.pla: exorcism best 15 cubes 52 lits (zero); all: [(15, 52, 'zero'), (21, 80, 'rand1'), (22, 89, 'rand0')]
+pla/BO-th-full.pla: no solution with K<=15 (None)
+exor/BO-th-full.pla: BO-th-full-0,tcount_zx=126,tcount_in=273,qubits=19,cse=True,multi=direct,seed=None,deterministic={(True, 'direct'): 126, (True, 'anc'): 142, (False, 'direct'): 225, (False, 'anc'): 251},secs=1108
+BEST BO-th-full T=126 from exor/BO-th-full.pla

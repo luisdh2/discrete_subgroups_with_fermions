@@ -1,0 +1,14 @@
+# exorcism -Q 4 from pla/BT-th-full.pla: 8 cubes, 20 literals (fill zero)
+.i 5
+.o 3
+.type esop
+.p 8
+----1 100
+---1- 100
+-1-0- 001
+--001 001
+1---1 001
+1--1- 001
+-1010 001
+10100 010
+.e

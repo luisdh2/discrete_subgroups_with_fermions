@@ -1,0 +1,11 @@
+# from pla/D27-t2-full.pla: 5 cubes (optimal), 15 literals, 0s
+.i 6
+.o 2
+.type esop
+.p 5
+----00 11
+------ 10
+001-00 01
+00-100 01
+--0-00 01
+.e

@@ -1,0 +1,10 @@
+# from pla/D54-t3-select.pla: 4 cubes (optimal), 15 literals, 0s
+.i 7
+.o 2
+.type esop
+.p 4
+-----11 10
+00--001 01
+0-0-1-1 01
+-0-01-1 01
+.e

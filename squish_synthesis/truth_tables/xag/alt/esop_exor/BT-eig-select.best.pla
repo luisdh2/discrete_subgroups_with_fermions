@@ -1,0 +1,11 @@
+# exorcism -Q 4 from pla/BT-eig-select.pla: 5 cubes, 12 literals (fill zero)
+.i 5
+.o 3
+.type esop
+.p 5
+0--10 010
+---1- 100
+----1 100
+1--01 010
+-0010 010
+.e

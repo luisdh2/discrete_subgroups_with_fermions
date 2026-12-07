@@ -1,0 +1,12 @@
+# exorcism -Q 4 from pla/D54-t2-select.pla: 6 cubes, 22 literals (fill from:D54-t2-select.pla)
+.i 7
+.o 2
+.type esop
+.p 6
+-----01 10
+00---01 10
+-00--11 01
+0--0-11 01
+-0-11-1 10
+0-1-1-1 10
+.e

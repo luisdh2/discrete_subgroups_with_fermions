@@ -1,0 +1,3 @@
+exor/D54-eig-full.pla: D54-eig-full-0,tcount_zx=281,tcount_in=539,cse=True,multi=direct,seed=10,via=teleport,variants=28,deterministic_teleport={(True, 'direct'): 309, (True, 'anc'): 331, (False, 'direct'): 596, (False, 'anc'): 628},secs=230
+cand/D54-eig-full-sat.pla: D54-eig-full-1,tcount_zx=220,tcount_in=399,cse=True,multi=direct,seed=4,via=full_optimize,variants=14,deterministic_teleport={(True, 'direct'): 247, (False, 'direct'): 490},secs=86
+BEST D54-eig-full T=220 from cand/D54-eig-full-sat.pla

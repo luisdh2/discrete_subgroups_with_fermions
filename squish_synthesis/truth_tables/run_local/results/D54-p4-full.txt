@@ -1,0 +1,2 @@
+exor/D54-p4-full.pla: D54-p4-full-0,tcount_zx=370,tcount_in=742,cse=True,multi=direct,seed=10,via=full_optimize,variants=28,deterministic_teleport={(True, 'direct'): 407, (True, 'anc'): 425, (False, 'direct'): 843, (False, 'anc'): 868},secs=515
+BEST D54-p4-full T=370 from exor/D54-p4-full.pla
