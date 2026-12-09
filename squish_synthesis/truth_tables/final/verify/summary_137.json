@@ -1,0 +1,584 @@
+{
+ "status": {
+  "D54-t2-select": "zx-identity",
+  "Q8-eig-full": "zx-identity",
+  "Q8-be-full": "zx-identity",
+  "basis:Q8-be-full-b0": "zx-identity",
+  "basis:dc-D54-t2-select-b0": "zx-identity",
+  "Q8-th-full": "zx-identity",
+  "basis:dc-D27-p2-full-b0": "zx-identity",
+  "basis:Q8-th-full-b0": "zx-identity",
+  "D27-p2-full": "rows-statevector",
+  "BT-eig-select": "rows-statevector",
+  "BT-be-full": "zx-identity",
+  "basis:dc-D27-t2-full-b0": "zx-identity",
+  "D27-eig-full": "zx-identity",
+  "D27-t2-full": "zx-identity",
+  "D27-t1-full": "zx-identity",
+  "D27-t3-full": "zx-identity",
+  "BT-th-select": "zx-identity",
+  "basis:dc-D27-t1-full-b0": "zx-identity",
+  "BT-be-select": "zx-identity",
+  "D54-p2-select": "zx-identity",
+  "BO-be-select": "rows-statevector",
+  "basis:BT-th-select-b0": "zx-identity",
+  "basis:D27-t3-full-b0": "zx-identity",
+  "BT-eig-full": "rows-statevector",
+  "BO-be-full": "zx-identity",
+  "D27-p4-full": "rows-statevector",
+  "basis:D27-t2-full-b0": "zx-identity",
+  "basis:dc-D54-p2-select-b0": "zx-identity",
+  "basis:BT-be-select-b0": "zx-identity",
+  "basis:dc-D27-t3-full-b0": "zx-identity",
+  "basis:D27-t1-full-b0": "zx-identity",
+  "basis:dc-D54-p2-select-b2": "zx-identity",
+  "basis:BT-be-full-b0": "zx-identity",
+  "BT-th-full": "rows-statevector",
+  "D54-t2-full": "zx-identity",
+  "basis:dc-D54-t2-full-b0": "zx-identity",
+  "basis:dc-D54-p2-select-b1": "zx-identity",
+  "basis:dc-D27-p4-full-b0": "zx-identity",
+  "basis:BT-th-full-b0": "zx-identity",
+  "D54-t1-select": "zx-identity",
+  "basis:D54-t1-select-b0": "zx-identity",
+  "basis:dc-D54-t1-select-b0": "zx-identity",
+  "basis:D54-t3-select-b0": "zx-identity",
+  "basis:dc-D54-t3-select-b0": "zx-identity",
+  "BO-eig-select": "zx-identity",
+  "BO-th-select": "rows-statevector",
+  "D27-p5-full": "zx-identity",
+  "basis:D27-p2-full-b0": "zx-identity",
+  "basis:dc-D27-p4-full-b1": "zx-identity",
+  "D54-t3-full": "zx-identity",
+  "basis:D54-t2-select-b0": "zx-identity",
+  "basis:dc-D54-t3-full-b0": "zx-identity",
+  "basis:dc-D54-p2-full-b0": "zx-identity",
+  "D54-t1-full": "rows-statevector",
+  "basis:BO-th-select-b1": "zx-identity",
+  "D54-t3-select": "rows-statevector",
+  "BO-eig-full": "rows-statevector",
+  "basis:dc-D27-p5-full-b0": "zx-identity",
+  "D54-eig-select": "rows-statevector",
+  "D54-p2-full": "rows-statevector",
+  "basis:D54-t3-full-b0": "zx-identity",
+  "basis:BO-be-select-b0": "zx-identity",
+  "basis:D54-t1-full-b0": "zx-identity",
+  "basis:dc-D54-p2-full-b2": "zx-identity",
+  "basis:dc-D54-p2-full-b1": "zx-identity",
+  "basis:dc-D54-t1-full-b0": "zx-identity",
+  "D54-p4-select": "zx-identity",
+  "S108-t3-select": "zx-identity",
+  "basis:dc-D54-p4-select-b0": "zx-identity",
+  "basis:D54-t2-full-b2": "zx-identity",
+  "basis:dc-D54-p4-select-b1": "zx-identity",
+  "basis:D27-p4-full-b2": "zx-identity",
+  "S108-eig-select": "zx-identity",
+  "basis:BO-be-full-b0": "zx-identity",
+  "D54-eig-full": "rows-statevector",
+  "BO-th-full": "rows-statevector",
+  "S108-t1-select": "zx-identity",
+  "basis:dc-D54-p4-select-b2": "zx-identity",
+  "S216-t3-select": "zx-identity",
+  "basis:D27-p5-full-b0": "zx-identity",
+  "basis:BO-th-full-b1": "zx-identity",
+  "S108-p2-select": "zx-identity",
+  "basis:dc-D54-p5-select-b0": "zx-identity",
+  "basis:D54-p2-select-b1": "zx-identity",
+  "S108-t2-select": "rows-statevector",
+  "D54-p5-select": "rows-statevector",
+  "S216-t1-select": "zx-identity",
+  "basis:D54-p4-select-b0": "zx-identity",
+  "basis:dc-D54-p5-select-b2": "zx-identity",
+  "S108-t3-full": "rows-statevector",
+  "basis:D54-p5-select-b2": "zx-identity",
+  "S108-eig-full": "rows-statevector",
+  "S216-eig-select": "zx-identity",
+  "basis:dc-D54-p4-full-b0": "zx-identity",
+  "basis:dc-D54-p4-full-b2": "zx-identity",
+  "basis:dc-D54-p5-select-b1": "zx-identity",
+  "S108-t1-full": "zx-identity",
+  "basis:dc-D54-p4-full-b1": "zx-identity",
+  "S108-p5-select": "zx-identity",
+  "D54-p4-full": "rows-zx-scalar",
+  "basis:D54-p4-full-b0": "zx-identity",
+  "S108-t2-full": "zx-identity",
+  "basis:dc-D54-p5-full-b2": "zx-identity",
+  "D54-p5-full": "rows-statevector",
+  "basis:dc-D54-p5-full-b0": "zx-identity",
+  "basis:D54-p2-full-b2": "zx-identity",
+  "basis:dc-D54-p5-full-b1": "zx-identity",
+  "S216-eig-full": "zx-identity",
+  "S216-t2-select": "rows-zx-scalar",
+  "basis:D54-p5-full-b2": "zx-identity",
+  "S216-t3-full": "zx-identity",
+  "S108-p4-select": "rows-zx-scalar",
+  "S216-p5-select": "zx-identity",
+  "S216-t1-full": "zx-identity",
+  "S108-p5-full": "rows-zx-scalar",
+  "S216-p4-select": "rows-zx-scalar",
+  "S216-p2-select": "rows-zx-scalar",
+  "S216-t2-full": "rows-zx-scalar",
+  "S108-p4-full": "rows-zx-scalar",
+  "S108-p2-full": "rows-zx-scalar",
+  "S216-p5-full": "rows-zx-scalar",
+  "S216-p4-full": "rows-zx-scalar",
+  "S216-p2-full": "rows-zx-scalar",
+  "S648-eig-select": "rows-zx-scalar",
+  "S648-t3-select": "rows-zx-scalar",
+  "S648-t1-select": "rows-zx-scalar",
+  "S648-p2-select": "rows-zx-scalar",
+  "S648-eig-full": "rows-zx-scalar",
+  "S648-p5-select": "rows-zx-scalar",
+  "S648-p4-select": "rows-zx-scalar",
+  "S648-t2-select": "rows-zx-scalar",
+  "S648-t3-full": "rows-zx-scalar",
+  "S648-t2-full": "rows-zx-scalar",
+  "S648-t1-full": "rows-zx-scalar",
+  "S648-p4-full": "rows-zx-scalar",
+  "S648-p2-full": "rows-zx-scalar",
+  "S648-p5-full": "rows-zx-scalar"
+ },
+ "row": {
+  "D54-p4-full": {
+   "quizx": [
+    128,
+    0
+   ]
+  },
+  "S108-p2-full": {
+   "quizx": [
+    256,
+    0
+   ],
+   "pyzx": [
+    256,
+    0
+   ]
+  },
+  "S108-p4-full": {
+   "quizx": [
+    256,
+    0
+   ],
+   "pyzx": [
+    256,
+    0
+   ]
+  },
+  "S108-p4-select": {
+   "quizx": [
+    256,
+    0
+   ]
+  },
+  "S108-p5-full": {
+   "quizx": [
+    256,
+    0
+   ],
+   "pyzx": [
+    256,
+    0
+   ]
+  },
+  "S216-p2-full": {
+   "quizx": [
+    512,
+    0
+   ]
+  },
+  "S216-p2-select": {
+   "quizx": [
+    512,
+    0
+   ],
+   "pyzx": [
+    512,
+    0
+   ]
+  },
+  "S216-p4-full": {
+   "quizx": [
+    512,
+    0
+   ]
+  },
+  "S216-p4-select": {
+   "quizx": [
+    512,
+    0
+   ],
+   "pyzx": [
+    512,
+    0
+   ]
+  },
+  "S216-p5-full": {
+   "quizx": [
+    512,
+    0
+   ],
+   "pyzx": [
+    512,
+    0
+   ]
+  },
+  "S216-t2-full": {
+   "quizx": [
+    512,
+    0
+   ],
+   "pyzx": [
+    512,
+    0
+   ]
+  },
+  "S216-t2-select": {
+   "quizx": [
+    512,
+    0
+   ],
+   "pyzx": [
+    512,
+    0
+   ]
+  },
+  "S648-eig-full": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-eig-select": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-p2-full": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-p2-select": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-p4-full": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-p4-select": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-p5-full": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-p5-select": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-t1-full": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-t1-select": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-t2-full": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-t2-select": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-t3-full": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "S648-t3-select": {
+   "quizx": [
+    2048,
+    0
+   ]
+  },
+  "D27-p2-full": {
+   "sparse": [
+    64,
+    0
+   ]
+  },
+  "BT-eig-select": {
+   "sparse": [
+    32,
+    0
+   ]
+  },
+  "BO-be-select": {
+   "sparse": [
+    64,
+    0
+   ]
+  },
+  "BT-eig-full": {
+   "sparse": [
+    32,
+    0
+   ]
+  },
+  "D27-p4-full": {
+   "sparse": [
+    64,
+    0
+   ]
+  },
+  "BT-th-full": {
+   "sparse": [
+    32,
+    0
+   ]
+  },
+  "BO-th-select": {
+   "sparse": [
+    64,
+    0
+   ]
+  },
+  "D54-t1-full": {
+   "sparse": [
+    128,
+    0
+   ]
+  },
+  "D54-t3-select": {
+   "sparse": [
+    128,
+    0
+   ]
+  },
+  "BO-eig-full": {
+   "sparse": [
+    64,
+    0
+   ]
+  },
+  "D54-eig-select": {
+   "sparse": [
+    128,
+    0
+   ]
+  },
+  "D54-p2-full": {
+   "sparse": [
+    128,
+    0
+   ]
+  },
+  "D54-eig-full": {
+   "sparse": [
+    128,
+    0
+   ]
+  },
+  "BO-th-full": {
+   "sparse": [
+    64,
+    0
+   ]
+  },
+  "S108-t2-select": {
+   "sparse": [
+    256,
+    0
+   ]
+  },
+  "D54-p5-select": {
+   "sparse": [
+    128,
+    0
+   ]
+  },
+  "S108-t3-full": {
+   "sparse": [
+    256,
+    0
+   ]
+  },
+  "S108-eig-full": {
+   "sparse": [
+    256,
+    0
+   ]
+  },
+  "D54-p5-full": {
+   "sparse": [
+    128,
+    0
+   ]
+  }
+ },
+ "zx": {
+  "D54-t2-select": "True",
+  "Q8-eig-full": "True",
+  "Q8-be-full": "True",
+  "basis:Q8-be-full-b0": "True",
+  "basis:dc-D54-t2-select-b0": "True",
+  "Q8-th-full": "True",
+  "basis:dc-D27-p2-full-b0": "True",
+  "basis:Q8-th-full-b0": "True",
+  "D27-p2-full": "False",
+  "BT-eig-select": "False",
+  "BT-be-full": "True",
+  "basis:dc-D27-t2-full-b0": "True",
+  "D27-eig-full": "True",
+  "D27-t2-full": "True",
+  "D27-t1-full": "True",
+  "D27-t3-full": "True",
+  "BT-th-select": "True",
+  "basis:dc-D27-t1-full-b0": "True",
+  "BT-be-select": "True",
+  "D54-p2-select": "True",
+  "BO-be-select": "False",
+  "basis:BT-th-select-b0": "True",
+  "basis:D27-t3-full-b0": "True",
+  "BT-eig-full": "False",
+  "BO-be-full": "True",
+  "D27-p4-full": "False",
+  "basis:D27-t2-full-b0": "True",
+  "basis:dc-D54-p2-select-b0": "True",
+  "basis:BT-be-select-b0": "True",
+  "basis:dc-D27-t3-full-b0": "True",
+  "basis:D27-t1-full-b0": "True",
+  "basis:dc-D54-p2-select-b2": "True",
+  "basis:BT-be-full-b0": "True",
+  "BT-th-full": "False",
+  "D54-t2-full": "True",
+  "basis:dc-D54-t2-full-b0": "True",
+  "basis:dc-D54-p2-select-b1": "True",
+  "basis:dc-D27-p4-full-b0": "True",
+  "basis:BT-th-full-b0": "True",
+  "D54-t1-select": "True",
+  "basis:D54-t1-select-b0": "True",
+  "basis:dc-D54-t1-select-b0": "True",
+  "basis:D54-t3-select-b0": "True",
+  "basis:dc-D54-t3-select-b0": "True",
+  "BO-eig-select": "True",
+  "BO-th-select": "False",
+  "D27-p5-full": "True",
+  "basis:D27-p2-full-b0": "True",
+  "basis:dc-D27-p4-full-b1": "True",
+  "D54-t3-full": "True",
+  "basis:D54-t2-select-b0": "True",
+  "basis:dc-D54-t3-full-b0": "True",
+  "basis:dc-D54-p2-full-b0": "True",
+  "D54-t1-full": "False",
+  "basis:BO-th-select-b1": "True",
+  "D54-t3-select": "False",
+  "BO-eig-full": "False",
+  "basis:dc-D27-p5-full-b0": "True",
+  "D54-eig-select": "False",
+  "D54-p2-full": "False",
+  "basis:D54-t3-full-b0": "True",
+  "basis:BO-be-select-b0": "True",
+  "basis:D54-t1-full-b0": "True",
+  "basis:dc-D54-p2-full-b2": "True",
+  "basis:dc-D54-p2-full-b1": "True",
+  "basis:dc-D54-t1-full-b0": "True",
+  "D54-p4-select": "True",
+  "S108-t3-select": "True",
+  "basis:dc-D54-p4-select-b0": "True",
+  "basis:D54-t2-full-b2": "True",
+  "basis:dc-D54-p4-select-b1": "True",
+  "basis:D27-p4-full-b2": "True",
+  "S108-eig-select": "True",
+  "basis:BO-be-full-b0": "True",
+  "D54-eig-full": "False",
+  "BO-th-full": "False",
+  "S108-t1-select": "True",
+  "basis:dc-D54-p4-select-b2": "True",
+  "S216-t3-select": "True",
+  "basis:D27-p5-full-b0": "True",
+  "basis:BO-th-full-b1": "True",
+  "S108-p2-select": "True",
+  "basis:dc-D54-p5-select-b0": "True",
+  "basis:D54-p2-select-b1": "True",
+  "S108-t2-select": "False",
+  "D54-p5-select": "False",
+  "S216-t1-select": "True",
+  "basis:D54-p4-select-b0": "True",
+  "basis:dc-D54-p5-select-b2": "True",
+  "S108-t3-full": "False",
+  "basis:D54-p5-select-b2": "True",
+  "S108-eig-full": "False",
+  "S216-eig-select": "True",
+  "basis:dc-D54-p4-full-b0": "True",
+  "basis:dc-D54-p4-full-b2": "True",
+  "basis:dc-D54-p5-select-b1": "True",
+  "S108-t1-full": "True",
+  "basis:dc-D54-p4-full-b1": "True",
+  "S108-p5-select": "True",
+  "D54-p4-full": "False",
+  "basis:D54-p4-full-b0": "True",
+  "S108-t2-full": "True",
+  "basis:dc-D54-p5-full-b2": "True",
+  "D54-p5-full": "False",
+  "basis:dc-D54-p5-full-b0": "True",
+  "basis:D54-p2-full-b2": "True",
+  "basis:dc-D54-p5-full-b1": "True",
+  "S216-eig-full": "True",
+  "S216-t2-select": "False",
+  "basis:D54-p5-full-b2": "True",
+  "S216-t3-full": "True",
+  "S108-p4-select": "False",
+  "S216-p5-select": "True",
+  "S216-t1-full": "True",
+  "S108-p5-full": "TIMEOUT",
+  "S216-p4-select": "TIMEOUT",
+  "S216-p2-select": "TIMEOUT",
+  "S216-t2-full": "TIMEOUT",
+  "S108-p4-full": "TIMEOUT",
+  "S108-p2-full": "TIMEOUT",
+  "S216-p5-full": "TIMEOUT",
+  "S216-p4-full": "TIMEOUT",
+  "S216-p2-full": "TIMEOUT",
+  "S648-eig-select": "TIMEOUT",
+  "S648-t3-select": "TIMEOUT",
+  "S648-t1-select": "TIMEOUT",
+  "S648-p2-select": "TIMEOUT",
+  "S648-eig-full": "TIMEOUT",
+  "S648-p5-select": "TIMEOUT",
+  "S648-p4-select": "TIMEOUT",
+  "S648-t2-select": "TIMEOUT",
+  "S648-t3-full": "TIMEOUT",
+  "S648-t2-full": "TIMEOUT",
+  "S648-t1-full": "TIMEOUT",
+  "S648-p4-full": "TIMEOUT",
+  "S648-p2-full": "TIMEOUT",
+  "S648-p5-full": "TIMEOUT"
+ }
+}

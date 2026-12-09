@@ -3,7 +3,7 @@
 Element (Luis notebook ordered product):  g = w^p C^q E^r [V2^s | V^s] X^t D^u
 Input variables (pla column j = x_{j+1}):   p0 p1 q0 q1 r0 r1 [s0 [s1]] [t] [u0 u1]   (each field binary, LSB first;
     value 3 of a 3-valued field is an invalid encoding -> don't care).  D54: s is one bit (power of V2 = V^2).
-Outputs: register codes from the paper tables (section_su3map.tex angles, section_hopping.tex eigenvalues), MSB first,
+Outputs: register codes from the paper tables (su3map_codes_source.tex angles, section_hopping.tex eigenvalues), MSB first,
     width = highest bit any element of the group uses.  Angles = notebook Euler angles (verified to diagonalize g).
 Paper-table fixes applied (see TODO.md E.x):  theta_3 |0100> was listed twice -> 1.2199 moved to T3_CODE_12199;
     eig |11000> {-i,-i,1} -> {-i,i,1}.

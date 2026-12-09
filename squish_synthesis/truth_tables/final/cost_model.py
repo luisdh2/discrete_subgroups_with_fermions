@@ -3,7 +3,7 @@
 Paper model (reproduces the paper's equations): per angle value (zero included, N from tab:su3gaugerots / SU(2) register
 tables) R Rz rotations, each Rz = 1.15 log2(1/eps) + 9.2 T; flags = paper Toffoli counts x 7 T; squish = paper value.
   SU(3): R = 2 per value, flags from tab:su3flagcomp.   SU(2): R = 4 per value, flags = paper's "extra Toffolis".
-(A) paper rotations + flags, our best squish (best_all.json, select variant: the paper's chain construction).
+(A) paper rotations + flags, our best squish (best_all.json, full tables; the select variant alone undercounts, see TODO).
 (B) one rotation per NONZERO value (value 0 needs no rotation), paper flag rates, our best squish.
 (C) base-angle codes (rot_basis.py): R Rz per base angle, no flag computation (each rotation is controlled directly
     on its register bit); angles without a useful basis stay as in (B).  Squish = best basis-coded circuit
@@ -27,9 +27,9 @@ FIRST = {'Q8', 'D27'}
 
 def angles(G): return ['th', 'be'] if G in ('Q8', 'BT', 'BO') else ['t1', 't2', 't3', 'p2', 'p4', 'p5']
 def kidx(G, a): return {'th': 0, 'be': 2}[a] if G in ('Q8', 'BT', 'BO') else angles(G).index(a)
-def sq(G, a, src): m = 'full' if G in FIRST else 'select'; return src.get(f'{G}-{a}-{m}')
+def sq(G, a, src): return src.get(f'{G}-{a}-full')      # full tables: valid standalone (select needs the subgroup circuit silenced on new elements)
 
-rows = []
+rows = []; DETAIL = {}
 for G in ['Q8', 'BT', 'BO', 'D27', 'D54', 'S108', 'S216', 'S648']:
     su2 = G in ('Q8', 'BT', 'BO'); R = 4 if su2 else 2
     data = json.load(open(f'{G}_numeric.json'))
@@ -53,9 +53,10 @@ for G in ['Q8', 'BT', 'BO', 'D27', 'D54', 'S108', 'S216', 'S648']:
         bc = sum(nz[a] * (R * RZC + TOF * flag_rate[a]) for a in angles(G)); bl = sum(nz[a] for a in angles(G)) * R * RZL
     B_ = (bc + ours_sq, bl)
     # (C): base angles where they reduce the rotation count, else as (B)
-    cc = cl = 0; csq = 0; missing = []
+    cc = cl = 0; csq = 0; missing = []; detail = {}
     for a in angles(G):
         use = basis[a] is not None and len(basis[a]) <= nz[a]
+        if use and sq(G, a, BB) is None: use = False        # no basis-coded squish yet: a value-coded squish cannot drive base-angle rotations
         if use and sq(G, a, BB) is not None:          # both schemes measured: keep the cheaper one for this angle (at eps = 1e-10)
             fr = (TOF * tof_su2 / max(1, round(ROT_PAPER_SU2[G][1] / RZL / R))) if su2 else TOF * flag_rate[a]
             Lr = math.log2(1e10)
@@ -66,17 +67,19 @@ for G in ['Q8', 'BT', 'BO', 'D27', 'D54', 'S108', 'S216', 'S648']:
             cc += len(basis[a]) * R * RZC; cl += len(basis[a]) * R * RZL
             s = sq(G, a, BB)
             if s is None: missing.append(a); s = sq(G, a, B)
-            csq += s
+            csq += s; detail[a] = dict(scheme='basis', basis=basis[a], nrot=len(basis[a]), sq=s, flagT=0)
         else:
             fr = (TOF * tof_su2 / max(1, round(ROT_PAPER_SU2[G][1] / RZL / R))) if su2 else TOF * flag_rate[a]
             cc += nz[a] * (R * RZC + fr); cl += nz[a] * R * RZL; csq += sq(G, a, B)
-    C_ = (cc + csq, cl)
+            detail[a] = dict(scheme='value', nrot=nz[a], sq=sq(G, a, B), flagT=nz[a] * fr)
+    C_ = (cc + csq, cl); DETAIL[G] = dict(R=R, angles=detail, C=C_, eig_full=B.get(f'{G}-eig-full'))
     rows.append((G, paper, A_, B_, C_, sum(nz.values()), sum(len(basis[a]) if basis[a] is not None and len(basis[a]) <= nz[a] else nz[a] for a in angles(G)), missing))
 
 f = lambda c: f'{c[0]:.0f} + {c[1]:.1f} L  ({c[0] + c[1] * math.log2(1e10):.0f})'
-print('L = log2(1/eps); value in parentheses at eps = 1e-10.  Squish = select variant (chain construction).\n')
+print('L = log2(1/eps); value in parentheses at eps = 1e-10.  Squish = full-table circuits.\n')
 print(f'| group | paper | (A) paper rot. + our squish | (B) nonzero values only | (C) base-angle codes | rotations B -> C |')
 print('|---|---|---|---|---|---|')
 for G, p, a, b, c, nb, nc, miss in rows:
     note = f' (squish for {",".join(miss)} not yet synthesized: uses (B) squish)' if miss else ''
     print(f'| {G} | {f(p)} | {f(a)} | {f(b)} | {f(c)}{note} | {nb} -> {nc} |')
+json.dump(DETAIL, open('final/cost_model_C.json', 'w'), indent=1, default=float)

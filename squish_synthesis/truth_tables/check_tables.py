@@ -1,6 +1,6 @@
 """Cross-check the three sources for the SU(3) squish maps, element by element:
   (1) Luis's notebook (euler_angles.nb -> <G>_numeric.json): per-element Euler angles and ordered eigenvalues
-  (2) the paper's register tables (section_su3map.tex for angles, section_hopping.tex for eigenvalues)
+  (2) the paper's register tables (su3map_codes_source.tex, the original appendix code tables, for angles, section_hopping.tex for eigenvalues)
   (3) Luis's hand polynomials (binary_polynomials.py, parsed statically) and Edison's minimized ESOPs (.pla)
 
 Builds the truth table (1)+(2) -> element -> register bits, then finds the input-bit layout under which
@@ -77,7 +77,7 @@ def parse_eig_table(path):
     rows = []
     for m in re.finditer(r'\\ket\{([01]+)\}\$\s*&\s*\$(.*?)\$\s*\\\\', txt):
         body = m.group(2).replace(r'\left', '').replace(r'\right', '').replace(chr(92), '').replace(' ', '')
-        tok = re.compile(r'-?e\^\{-?frac\{\d*ipi\}\{\d+\}\}|-?omega_3(?:\^\{-1\}|\^2)?|-?i|-?1')
+        tok = re.compile(r'-?e\^\{-?frac\{\d*ipi\}\{\d+\}\}|-?omega_\{18\}(?:\^\{-?\d+\})?|-?omega_3(?:\^\{-1\}|\^2)?|-?i|-?1')
         parts = tok.findall(body)
         vals = []
         for p in parts:
@@ -88,6 +88,8 @@ def parse_eig_table(path):
             elif p == 'omega_3': a = w3
             elif p == 'omega_3^2': a = 2*w3
             elif p in ('omega_3^{-1}','omega_3^{-1'): a = -w3
+            elif p.startswith('omega_{18}'):   # omega_18 = e^{i pi/9}
+                mm = re.fullmatch(r'omega_\{18\}(?:\^\{(-?\d+)\})?', p); a = int(mm.group(1) or 1) / 18
             else:
                 mm = re.fullmatch(r'e\^\{(-?)frac\{(\d*)ipi\}\{(\d+)\}\}', p)
                 if not mm: raise ValueError(p)
@@ -97,10 +99,10 @@ def parse_eig_table(path):
     return rows
 
 
-ang_tables = parse_angle_tables(f'{paper}/section_su3map.tex')
+ang_tables = parse_angle_tables('su3map_codes_source.tex')  # original appendix code tables (paper now prints a compact form)
 eig_table = parse_eig_table(f'{paper}/section_hopping.tex')
 import os
-if os.environ.get('T3FIX'):   # paper theta_3 table lists |0100> twice (1.2199 and 0.6319); override one of them
+if os.environ.get('T3FIX') and sum(b == '0100' for b, v in ang_tables['t3']) > 1:   # old paper theta_3 table listed |0100> twice (1.2199 and 0.6319); fixed in the paper since
     c12, c06 = os.environ['T3FIX'].split(',')
     dup = {round(v, 4): v for b, v in ang_tables['t3'] if b == '0100'}
     ang_tables['t3'] = [(b, v) for b, v in ang_tables['t3'] if b != '0100'] + [(c12, dup[1.2199]), (c06, dup[0.6319])]
