@@ -1,0 +1,91 @@
+rowqz/D54-p4-full.log|128 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/driver.log|
+rowqz/S108-p2-full.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p4-full.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p4-select.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p5-full.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p2-full.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p2-select.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p4-full.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p4-select.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p5-full.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-t2-full.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-t2-select.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-eig-full.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-eig-select.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-p2-full.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-p2-select.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-p4-full.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-p4-select.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-p5-full.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-p5-select.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-t1-full.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-t1-select.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-t2-full.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-t2-select.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-t3-full.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-t3-select.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowzx/driver.log|Terminated
+rowzx/S108-p2-full.log|256 rows, ref failing 0, opt failing 0, max deviation 1.67e-15
+rowzx/S108-p4-full.log|256 rows, ref failing 0, opt failing 0, max deviation 1.67e-15
+rowzx/S108-p5-full.log|256 rows, ref failing 0, opt failing 0, max deviation 1.22e-15
+rowzx/S216-p2-full.log|
+rowzx/S216-p2-select.log|512 rows, ref failing 0, opt failing 0, max deviation 5.44e-15
+rowzx/S216-p4-full.log|
+rowzx/S216-p4-select.log|512 rows, ref failing 0, opt failing 0, max deviation 2.78e-15
+rowzx/S216-p5-full.log|512 rows, ref failing 0, opt failing 0, max deviation 3.55e-15
+rowzx/S216-t2-full.log|512 rows, ref failing 0, opt failing 0, max deviation 2.33e-15
+rowzx/S216-t2-select.log|512 rows, ref failing 0, opt failing 0, max deviation 1.65e-15
+rowzx/S648-eig-full.log|
+rowzx/S648-eig-select.log|
+rowzx/S648-p2-select.log|
+rowzx/S648-p4-select.log|
+rowzx/S648-p5-select.log|
+rowzx/S648-t1-full.log|
+rowzx/S648-t1-select.log|
+rowzx/S648-t2-full.log|
+rowzx/S648-t2-select.log|
+rowzx/S648-t3-full.log|
+rowzx/S648-t3-select.log|
+== D27-p2-full
+64 rows, 0 failing, peak terms 16
+== BT-eig-select
+32 rows, 0 failing, peak terms 8
+== BO-be-select
+64 rows, 0 failing, peak terms 16
+== BT-eig-full
+32 rows, 0 failing, peak terms 16
+== D27-p4-full
+64 rows, 0 failing, peak terms 8
+== BT-th-full
+32 rows, 0 failing, peak terms 16
+== BO-th-select
+64 rows, 0 failing, peak terms 64
+== D54-t1-full
+128 rows, 0 failing, peak terms 128
+== D54-t3-select
+128 rows, 0 failing, peak terms 128
+== BO-eig-full
+64 rows, 0 failing, peak terms 32
+== D54-eig-select
+128 rows, 0 failing, peak terms 256
+== D54-p2-full
+128 rows, 0 failing, peak terms 1024
+== D54-eig-full
+128 rows, 0 failing, peak terms 512
+== BO-th-full
+64 rows, 0 failing, peak terms 1024
+== S108-t2-select
+256 rows, 0 failing, peak terms 16384
+== D54-p5-select
+128 rows, 0 failing, peak terms 1024
+== S108-t3-full
+256 rows, 0 failing, peak terms 16384
+== S108-eig-full
+256 rows, 0 failing, peak terms 131072
+== D54-p4-full
+CAP 0000000 2097152
+== D54-p5-full
+128 rows, 0 failing, peak terms 32768
+== S216-t2-select
+CAP 000000000 2097152

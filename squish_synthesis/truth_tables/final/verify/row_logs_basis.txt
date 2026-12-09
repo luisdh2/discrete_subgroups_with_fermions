@@ -1,0 +1,59 @@
+rowqz/S108-p2-full-b0.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p2-full-b1.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p2-full-b2.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p2-select-b0.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p2-select-b1.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p2-select-b2.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p4-full-b0.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p4-full-b1.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p4-full-b2.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p4-select-b0.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p4-select-b1.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p4-select-b2.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p5-full-b0.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p5-full-b1.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p5-full-b2.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p5-select-b0.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p5-select-b1.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-p5-select-b2.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-t3-full-b0.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-t3-full-b1.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-t3-full-b2.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-t3-select-b0.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-t3-select-b1.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S108-t3-select-b2.log|256 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p2-full-b0.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p2-full-b1.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p2-full-b2.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p2-select-b0.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p2-select-b1.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p2-select-b2.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p4-full-b0.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p4-full-b1.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p4-full-b2.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p4-select-b0.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p4-select-b1.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p4-select-b2.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p5-full-b0.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p5-full-b1.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p5-full-b2.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p5-select-b0.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p5-select-b1.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-p5-select-b2.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-t3-full-b0.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-t3-full-b1.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-t3-full-b2.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-t3-select-b0.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-t3-select-b1.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S216-t3-select-b2.log|512 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-p2-full-b0.log|note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+rowqz/S648-p2-full-b1.log|note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+rowqz/S648-p2-full-b2.log|note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+rowqz/S648-p2-select-b0.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-p2-select-b1.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-p2-select-b2.log|2048 rows, ref failing 0, opt failing 0, max deviation 0.00e+00
+rowqz/S648-p4-full-b0.log|note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+rowqz/S648-p4-full-b1.log|note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+rowqz/S648-p2-full-b1.log|2048 rows, ref failing 0, opt failing 0, max deviation 0
+rowqz/S648-p4-full-b0.log|2048 rows, ref failing 0, opt failing 0, max deviation 0
+rowqz/S648-p5-full-b0.log|2048 rows, ref failing 0, opt failing 0, max deviation 0

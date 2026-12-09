@@ -1,0 +1,830 @@
+{
+ "t1": [
+  {
+   "code": "0000",
+   "label": "0",
+   "k36": 0,
+   "group": "D27"
+  },
+  {
+   "code": "0001",
+   "label": "arcsec($\\sqrt{3}$)",
+   "k36": null,
+   "group": "D27"
+  },
+  {
+   "code": "0010",
+   "label": "$\\frac{\\pi}{2}$",
+   "k36": 18,
+   "group": "D27"
+  },
+  {
+   "code": "0011",
+   "label": "$\\frac{\\pi}{4}$",
+   "k36": 9,
+   "group": "D54"
+  },
+  {
+   "code": "0100",
+   "label": "arcsec($\\alpha_1$)",
+   "k36": null,
+   "group": "S108"
+  },
+  {
+   "code": "0101",
+   "label": "arcsec($\\alpha_2$)",
+   "k36": null,
+   "group": "S108"
+  },
+  {
+   "code": "0110",
+   "label": "arcsec($\\alpha_3$)",
+   "k36": null,
+   "group": "S108"
+  },
+  {
+   "code": "0111",
+   "label": "arcsec($\\alpha_4$)",
+   "k36": null,
+   "group": "S108"
+  },
+  {
+   "code": "1000",
+   "label": "$\\eta_1$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "1001",
+   "label": "$\\eta_2$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "1010",
+   "label": "$\\eta_3$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "1011",
+   "label": "arcsec($\\sqrt{3/2}$)",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "1100",
+   "label": "arcsec($\\sqrt{6}$)",
+   "k36": null,
+   "group": "S648"
+  }
+ ],
+ "t2": [
+  {
+   "code": "00000",
+   "label": "0",
+   "k36": 0,
+   "group": "D27"
+  },
+  {
+   "code": "00001",
+   "label": "$\\frac{\\pi}{2}$",
+   "k36": 18,
+   "group": "D27"
+  },
+  {
+   "code": "00010",
+   "label": "$\\frac{\\pi}{4}$",
+   "k36": 9,
+   "group": "D27"
+  },
+  {
+   "code": "00100",
+   "label": "arctan($\\sqrt{2 + \\sqrt{3}}$)",
+   "k36": null,
+   "group": "S108"
+  },
+  {
+   "code": "00101",
+   "label": "arctan($\\sqrt{2 - \\sqrt{3}}$)",
+   "k36": null,
+   "group": "S108"
+  },
+  {
+   "code": "00110",
+   "label": "arctan($\\sqrt{3 + \\sqrt{3}}$)",
+   "k36": null,
+   "group": "S108"
+  },
+  {
+   "code": "00111",
+   "label": "arctan($\\sqrt{3 - \\sqrt{3}}$)",
+   "k36": null,
+   "group": "S108"
+  },
+  {
+   "code": "01000",
+   "label": "arctan($\\sqrt{3/2}$)",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "01001",
+   "label": "arctan($\\sqrt{2/3}$)",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "01010",
+   "label": "arctan($\\sqrt{2}$)",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "01011",
+   "label": "arccot($\\sqrt{2}$)",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "01100",
+   "label": "$\\tau_1$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "01101",
+   "label": "$\\tau_2$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "01110",
+   "label": "$\\tau_3$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "01111",
+   "label": "$\\frac{\\pi}{3}$",
+   "k36": 12,
+   "group": "S648"
+  },
+  {
+   "code": "11100",
+   "label": "$\\kappa_1$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "11101",
+   "label": "$\\kappa_2$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "11110",
+   "label": "$\\kappa_3$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "11111",
+   "label": "$\\frac{\\pi}{6}$",
+   "k36": 6,
+   "group": "S648"
+  }
+ ],
+ "t3": [
+  {
+   "code": "0000",
+   "label": "0",
+   "k36": 0,
+   "group": "D27"
+  },
+  {
+   "code": "0001",
+   "label": "$\\frac{\\pi}{2}$",
+   "k36": 18,
+   "group": "D27"
+  },
+  {
+   "code": "0010",
+   "label": "$\\frac{\\pi}{4}$",
+   "k36": 9,
+   "group": "D27"
+  },
+  {
+   "code": "0011",
+   "label": "arctan($\\sqrt{3}+1$)",
+   "k36": null,
+   "group": "S108"
+  },
+  {
+   "code": "0100",
+   "label": "arctan($\\sqrt{3}-1$)",
+   "k36": null,
+   "group": "S108"
+  },
+  {
+   "code": "0110",
+   "label": "arccot($\\sqrt{3}+1$)",
+   "k36": null,
+   "group": "S108"
+  },
+  {
+   "code": "0111",
+   "label": "arccot($\\sqrt{3}-1$)",
+   "k36": null,
+   "group": "S108"
+  },
+  {
+   "code": "1000",
+   "label": "$\\tau_1$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "1001",
+   "label": "$\\tau_2$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "1010",
+   "label": "$\\tau_3$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "1011",
+   "label": "arctan(2)",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "1100",
+   "label": "$\\kappa_1$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "1101",
+   "label": "$\\kappa_2$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "1110",
+   "label": "$\\kappa_3$",
+   "k36": null,
+   "group": "S648"
+  },
+  {
+   "code": "1111",
+   "label": "arccot(2)",
+   "k36": null,
+   "group": "S648"
+  }
+ ],
+ "p2": [
+  {
+   "code": "00000",
+   "label": "0",
+   "k36": 0,
+   "group": "D27"
+  },
+  {
+   "code": "00001",
+   "label": "$-\\frac{3\\pi}{4}$",
+   "k36": -27,
+   "group": "D27"
+  },
+  {
+   "code": "00010",
+   "label": "$-\\frac{7\\pi}{12}$",
+   "k36": -21,
+   "group": "D27"
+  },
+  {
+   "code": "00011",
+   "label": "$\\frac{7\\pi}{12}$",
+   "k36": 21,
+   "group": "D27"
+  },
+  {
+   "code": "00100",
+   "label": "$-\\frac{\\pi}{2}$",
+   "k36": -18,
+   "group": "D27"
+  },
+  {
+   "code": "00101",
+   "label": "$-\\frac{11\\pi}{12}$",
+   "k36": -33,
+   "group": "D27"
+  },
+  {
+   "code": "00110",
+   "label": "$\\frac{11\\pi}{12}$",
+   "k36": 33,
+   "group": "D27"
+  },
+  {
+   "code": "00111",
+   "label": "$\\frac{\\pi}{2}$",
+   "k36": 18,
+   "group": "D27"
+  },
+  {
+   "code": "01000",
+   "label": "$\\frac{\\pi}{3}$",
+   "k36": 12,
+   "group": "D27"
+  },
+  {
+   "code": "01001",
+   "label": "$\\frac{3\\pi}{4}$",
+   "k36": 27,
+   "group": "D27"
+  },
+  {
+   "code": "01010",
+   "label": "$-\\frac{5\\pi}{12}$",
+   "k36": -15,
+   "group": "D54"
+  },
+  {
+   "code": "01011",
+   "label": "$\\frac{2\\pi}{3}$",
+   "k36": 24,
+   "group": "D54"
+  },
+  {
+   "code": "01100",
+   "label": "$-\\frac{\\pi}{3}$",
+   "k36": -12,
+   "group": "D54"
+  },
+  {
+   "code": "01101",
+   "label": "$-\\frac{8\\pi}{9}$",
+   "k36": -32,
+   "group": "D54"
+  },
+  {
+   "code": "01110",
+   "label": "$\\frac{\\pi}{4}$",
+   "k36": 9,
+   "group": "D54"
+  },
+  {
+   "code": "01111",
+   "label": "$\\frac{7\\pi}{18}$",
+   "k36": 14,
+   "group": "D54"
+  },
+  {
+   "code": "10000",
+   "label": "$\\frac{5\\pi}{12}$",
+   "k36": 15,
+   "group": "D54"
+  },
+  {
+   "code": "10001",
+   "label": "$-\\frac{7\\pi}{9}$",
+   "k36": -28,
+   "group": "D54"
+  },
+  {
+   "code": "10010",
+   "label": "$\\frac{7\\pi}{9}$",
+   "k36": 28,
+   "group": "D54"
+  },
+  {
+   "code": "10011",
+   "label": "$\\pi$",
+   "k36": 36,
+   "group": "D54"
+  },
+  {
+   "code": "10100",
+   "label": "$-\\frac{7\\pi}{18}$",
+   "k36": -14,
+   "group": "D54"
+  },
+  {
+   "code": "10101",
+   "label": "$\\frac{8\\pi}{9}$",
+   "k36": 32,
+   "group": "D54"
+  },
+  {
+   "code": "10110",
+   "label": "$-\\frac{5\\pi}{6}$",
+   "k36": -30,
+   "group": "S216"
+  },
+  {
+   "code": "10111",
+   "label": "$-\\frac{2\\pi}{3}$",
+   "k36": -24,
+   "group": "S216"
+  },
+  {
+   "code": "11000",
+   "label": "$\\frac{5\\pi}{6}$",
+   "k36": 30,
+   "group": "S216"
+  },
+  {
+   "code": "11001",
+   "label": "$-\\frac{4\\pi}{9}$",
+   "k36": -16,
+   "group": "S648"
+  },
+  {
+   "code": "11010",
+   "label": "$\\frac{4\\pi}{9}$",
+   "k36": 16,
+   "group": "S648"
+  },
+  {
+   "code": "11011",
+   "label": "$-\\frac{4\\pi}{3}$",
+   "k36": -48,
+   "group": "S648"
+  },
+  {
+   "code": "11100",
+   "label": "$\\frac{4\\pi}{3}$",
+   "k36": 48,
+   "group": "S648"
+  },
+  {
+   "code": "11101",
+   "label": "$-\\pi$",
+   "k36": -36,
+   "group": "S648"
+  }
+ ],
+ "p4": [
+  {
+   "code": "000000",
+   "label": "0",
+   "k36": 0,
+   "group": "D27"
+  },
+  {
+   "code": "000001",
+   "label": "$-\\frac{\\pi}{2}$",
+   "k36": -18,
+   "group": "D27"
+  },
+  {
+   "code": "000010",
+   "label": "$\\frac{\\pi}{6}$",
+   "k36": 6,
+   "group": "D27"
+  },
+  {
+   "code": "000011",
+   "label": "$\\frac{\\pi}{2}$",
+   "k36": 18,
+   "group": "D27"
+  },
+  {
+   "code": "000100",
+   "label": "$-\\frac{\\pi}{6}$",
+   "k36": -6,
+   "group": "D27"
+  },
+  {
+   "code": "000101",
+   "label": "$-\\frac{5\\pi}{6}$",
+   "k36": -30,
+   "group": "D27"
+  },
+  {
+   "code": "000110",
+   "label": "$\\frac{\\pi}{3}$",
+   "k36": 12,
+   "group": "D27"
+  },
+  {
+   "code": "000111",
+   "label": "$\\frac{5\\pi}{6}$",
+   "k36": 30,
+   "group": "D27"
+  },
+  {
+   "code": "001000",
+   "label": "$\\frac{11\\pi}{18}$",
+   "k36": 22,
+   "group": "D54"
+  },
+  {
+   "code": "001001",
+   "label": "$-\\frac{\\pi}{3}$",
+   "k36": -12,
+   "group": "D54"
+  },
+  {
+   "code": "001010",
+   "label": "$\\frac{\\pi}{9}$",
+   "k36": 4,
+   "group": "D54"
+  },
+  {
+   "code": "001011",
+   "label": "$\\frac{\\pi}{18}$",
+   "k36": 2,
+   "group": "D54"
+  },
+  {
+   "code": "001100",
+   "label": "$-\\frac{\\pi}{18}$",
+   "k36": -2,
+   "group": "D54"
+  },
+  {
+   "code": "001101",
+   "label": "$\\frac{7\\pi}{18}$",
+   "k36": 14,
+   "group": "D54"
+  },
+  {
+   "code": "001110",
+   "label": "$\\pi$",
+   "k36": 36,
+   "group": "D54"
+  },
+  {
+   "code": "001111",
+   "label": "$-\\frac{7\\pi}{18}$",
+   "k36": -14,
+   "group": "D54"
+  },
+  {
+   "code": "010000",
+   "label": "$-\\frac{\\pi}{9}$",
+   "k36": -4,
+   "group": "D54"
+  },
+  {
+   "code": "010001",
+   "label": "$-\\frac{11\\pi}{18}$",
+   "k36": -22,
+   "group": "D54"
+  },
+  {
+   "code": "010010",
+   "label": "$\\frac{2\\pi}{9}$",
+   "k36": 8,
+   "group": "S108"
+  },
+  {
+   "code": "100000",
+   "label": "$-\\frac{4\\pi}{9}$",
+   "k36": -16,
+   "group": "S108"
+  },
+  {
+   "code": "100001",
+   "label": "$\\frac{2\\pi}{3}$",
+   "k36": 24,
+   "group": "S108"
+  },
+  {
+   "code": "100010",
+   "label": "$-\\frac{2\\pi}{9}$",
+   "k36": -8,
+   "group": "S108"
+  },
+  {
+   "code": "100011",
+   "label": "$\\frac{4\\pi}{9}$",
+   "k36": 16,
+   "group": "S108"
+  },
+  {
+   "code": "100100",
+   "label": "$-\\frac{5\\pi}{9}$",
+   "k36": -20,
+   "group": "S216"
+  },
+  {
+   "code": "100101",
+   "label": "$\\frac{5\\pi}{9}$",
+   "k36": 20,
+   "group": "S216"
+  },
+  {
+   "code": "100110",
+   "label": "$-\\frac{2\\pi}{3}$",
+   "k36": -24,
+   "group": "S216"
+  },
+  {
+   "code": "100111",
+   "label": "$-\\frac{8\\pi}{9}$",
+   "k36": -32,
+   "group": "S216"
+  },
+  {
+   "code": "101000",
+   "label": "$\\frac{7\\pi}{9}$",
+   "k36": 28,
+   "group": "S216"
+  },
+  {
+   "code": "101001",
+   "label": "$-\\frac{7\\pi}{9}$",
+   "k36": -28,
+   "group": "S216"
+  },
+  {
+   "code": "101010",
+   "label": "$\\frac{8\\pi}{9}$",
+   "k36": 32,
+   "group": "S216"
+  },
+  {
+   "code": "101011",
+   "label": "$\\frac{4\\pi}{3}$",
+   "k36": 48,
+   "group": "S648"
+  },
+  {
+   "code": "101100",
+   "label": "$-\\frac{7\\pi}{6}$",
+   "k36": -42,
+   "group": "S648"
+  },
+  {
+   "code": "101101",
+   "label": "$-\\frac{4\\pi}{3}$",
+   "k36": -48,
+   "group": "S648"
+  },
+  {
+   "code": "101110",
+   "label": "$\\frac{7\\pi}{6}$",
+   "k36": 42,
+   "group": "S648"
+  }
+ ],
+ "p5": [
+  {
+   "code": "00000",
+   "label": "0",
+   "k36": 0,
+   "group": "D27"
+  },
+  {
+   "code": "00001",
+   "label": "$-\\frac{\\pi}{3}$",
+   "k36": -12,
+   "group": "D27"
+  },
+  {
+   "code": "00010",
+   "label": "$-\\frac{\\pi}{2}$",
+   "k36": -18,
+   "group": "D27"
+  },
+  {
+   "code": "00011",
+   "label": "$\\frac{\\pi}{6}$",
+   "k36": 6,
+   "group": "D27"
+  },
+  {
+   "code": "00100",
+   "label": "$\\frac{\\pi}{2}$",
+   "k36": 18,
+   "group": "D27"
+  },
+  {
+   "code": "00101",
+   "label": "$-\\frac{\\pi}{6}$",
+   "k36": -6,
+   "group": "D27"
+  },
+  {
+   "code": "00110",
+   "label": "$-\\frac{5\\pi}{6}$",
+   "k36": -30,
+   "group": "D27"
+  },
+  {
+   "code": "00111",
+   "label": "$\\frac{5\\pi}{6}$",
+   "k36": 30,
+   "group": "D27"
+  },
+  {
+   "code": "01000",
+   "label": "$\\frac{2\\pi}{3}$",
+   "k36": 24,
+   "group": "D54"
+  },
+  {
+   "code": "01001",
+   "label": "$-\\frac{2\\pi}{3}$",
+   "k36": -24,
+   "group": "D54"
+  },
+  {
+   "code": "01010",
+   "label": "$\\frac{\\pi}{18}$",
+   "k36": 2,
+   "group": "D54"
+  },
+  {
+   "code": "01011",
+   "label": "$-\\frac{\\pi}{18}$",
+   "k36": -2,
+   "group": "D54"
+  },
+  {
+   "code": "01100",
+   "label": "$\\frac{7\\pi}{18}$",
+   "k36": 14,
+   "group": "D54"
+  },
+  {
+   "code": "01101",
+   "label": "$\\frac{\\pi}{3}$",
+   "k36": 12,
+   "group": "D54"
+  },
+  {
+   "code": "01110",
+   "label": "$-\\frac{7\\pi}{18}$",
+   "k36": -14,
+   "group": "D54"
+  },
+  {
+   "code": "10000",
+   "label": "$-\\frac{4\\pi}{9}$",
+   "k36": -16,
+   "group": "S648"
+  },
+  {
+   "code": "10001",
+   "label": "$\\frac{11\\pi}{18}$",
+   "k36": 22,
+   "group": "S648"
+  },
+  {
+   "code": "10011",
+   "label": "$\\frac{5\\pi}{18}$",
+   "k36": 10,
+   "group": "S648"
+  },
+  {
+   "code": "10100",
+   "label": "$\\frac{\\pi}{9}$",
+   "k36": 4,
+   "group": "S648"
+  },
+  {
+   "code": "10101",
+   "label": "$-\\frac{13\\pi}{18}$",
+   "k36": -26,
+   "group": "S648"
+  },
+  {
+   "code": "10111",
+   "label": "$\\frac{13\\pi}{18}$",
+   "k36": 26,
+   "group": "S648"
+  },
+  {
+   "code": "11000",
+   "label": "$-\\frac{5\\pi}{18}$",
+   "k36": -10,
+   "group": "S648"
+  },
+  {
+   "code": "11001",
+   "label": "$\\frac{4\\pi}{9}$",
+   "k36": 16,
+   "group": "S648"
+  },
+  {
+   "code": "11010",
+   "label": "$-\\frac{\\pi}{9}$",
+   "k36": -4,
+   "group": "S648"
+  },
+  {
+   "code": "11011",
+   "label": "$-\\frac{11\\pi}{18}$",
+   "k36": -22,
+   "group": "S648"
+  }
+ ]
+}

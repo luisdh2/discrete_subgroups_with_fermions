@@ -1,0 +1,32 @@
+% Shared colors and gategroup styles for the circuit figures of the paper.
+% \input from every standalone circuit source; see circuit_colors.md for the map.
+% Okabe-Ito palette (plus Tol purple and a neutral grey).
+\providecolor{oiblue}{RGB}{0,114,178}
+\providecolor{skyblu}{RGB}{86,180,233}
+\providecolor{blugrn}{RGB}{0,158,115}
+\providecolor{corange}{RGB}{230,159,0}
+\providecolor{vermil}{RGB}{213,94,0}
+\providecolor{oipurple}{RGB}{204,121,167}
+\providecolor{tolpurple}{RGB}{170,68,153}
+\providecolor{flaggrey}{RGB}{140,140,140}
+% Primitive -> fill color. Use these names, never raw colors, in the circuits.
+\colorlet{cColorDiag}{oiblue!20}   % color diagonalization V_C, V_G, V_{SU(3)}, R(theta), Phi(beta)
+\colorlet{cSpinDiag}{blugrn!20}    % spinor diagonalization V_S, W blocks, Givens blocks (incl. JW parity CZ strings)
+\colorlet{cHopDiag}{tolpurple!20}  % hopping diagonalization V_H, \mathfrak{T}_{diag}, "Hopping Diag."
+\colorlet{cPhasing}{corange!25}    % phasing / diagonal evolution U_P(theta), "Phasing"
+\colorlet{cSquish}{vermil!20}      % squish S, S^dagger, U_{sq}, U^S, Eig. Squish, group -> angle/eigen register maps
+\colorlet{cWblock}{blugrn!50}      % spinor sub-blocks W (1d-2d Givens W_{X,Y}, 3d-4d W): own shade, same in its own figure and as a gate inside V_S
+\colorlet{cTdiag}{tolpurple!45}    % hopping sub-block \mathfrak{T}_{diag}: own shade, same in its own figure and as a gate inside V_H
+\colorlet{cVrot}{oiblue!45}       % color rotation block V (Fig. CV_C) = V_g (SU(3)): own shade, same in its own figure and as a gate inside CV_C
+\colorlet{cNeutral}{flaggrey!15}   % generic sub-decompositions with no primitive color
+\colorlet{cRtheta}{skyblu!45}      % SU(2) color rotation R(theta) (gate and its decomposition)
+\colorlet{cPhibeta}{oipurple!35}   % SU(2) color phase Phi(beta) (gate and its decomposition)
+% Gategroup styles: \gategroup[k,steps=n,style={cgroup=cColorDiag},background,label style=cglabel]{label}
+\tikzset{
+  cgroup/.style={rounded corners=3pt, draw=black!75, line width=0.4pt, fill=#1, inner xsep=3pt, inner ysep=1pt},
+  cgroup/.default=white,
+  cgroupdash/.style={cgroup=#1, dashed},
+  cgroupdash/.default=white,
+  cglabel/.style={label position=below, anchor=north, yshift=-0.2cm},
+  cgate/.style={fill=#1},
+}
