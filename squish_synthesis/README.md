@@ -36,7 +36,7 @@ Table names are `GROUP-OUTPUT-full|select`: `eig` = eigenvalue register, `t1..t3
 | D27 | 20 | — |
 | D54 | 106 | 65 |
 | S108 | 214 | 104 |
-| S216 | 343 | 211 |
+| S216 | 340 | 211 |
 | S648 | 2252 | 1602 |
 
 All 78 tables are in `circuits/manifest.json`.

@@ -107,7 +107,7 @@
   "basis:dc-D54-p5-full-b0": "zx-identity",
   "basis:D54-p2-full-b2": "zx-identity",
   "basis:dc-D54-p5-full-b1": "zx-identity",
-  "S216-eig-full": "zx-identity",
+  "S216-eig-full": "rows-zx-scalar",
   "S216-t2-select": "rows-zx-scalar",
   "basis:D54-p5-full-b2": "zx-identity",
   "S216-t3-full": "zx-identity",
@@ -818,6 +818,12 @@
     2048,
     0
    ]
+  },
+  "S216-eig-full": {
+   "quizx": [
+    512,
+    0
+   ]
   }
  },
  "zx": {
@@ -928,7 +934,7 @@
   "basis:dc-D54-p5-full-b0": "True",
   "basis:D54-p2-full-b2": "True",
   "basis:dc-D54-p5-full-b1": "True",
-  "S216-eig-full": "True",
+  "S216-eig-full": "False",
   "S216-t2-select": "False",
   "basis:D54-p5-full-b2": "True",
   "S216-t3-full": "True",
