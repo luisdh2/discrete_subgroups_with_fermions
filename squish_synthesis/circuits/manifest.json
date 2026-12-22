@@ -250,9 +250,9 @@
   "origin": "s108deep/S108-t3-select-c11/best.qasm"
  },
  "S216-eig-full": {
-  "T": 343,
-  "method": "min(quizx,pyzx)",
-  "origin": "consolidation"
+  "T": 340,
+  "method": "pyzx",
+  "origin": "lenore_run4/S216-eig-full/best.qasm"
  },
  "S216-eig-select": {
   "T": 211,

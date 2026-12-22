@@ -256,8 +256,10 @@
   "spec": "final/stage/s108deep/S108-t3-select-c11/spec.pla"
  },
  "S216-eig-full": {
-  "T": 343,
-  "src": "consolidation"
+  "T": 340,
+  "src": "lenore_run4/S216-eig-full/best.qasm",
+  "spec": "final/stage/lenore_run4/S216-eig-full/spec.pla",
+  "how": "pyzx"
  },
  "S216-eig-select": {
   "T": 211,
